@@ -32,7 +32,7 @@ Symbol: minimal arched doorway/tent entrance with a small star or lantern inside
 
 Brand category: do not force the label publisher, editorial house or bookstore. The brand may sell services, digital products, affiliate products and physical goods under one coherent customer experience.
 
-Typography: expressive editorial serif for wordmark/headlines; highly legible sans-serif for body, captions and checkout. Verify commercial font licenses.
+Typography: expressive serif with a refined, distinctive character for the wordmark and headlines; highly legible sans-serif for body, captions and checkout. Verify commercial font licenses.
 
 Art direction: warm lantern light, velvet/woven textures, antique paper, old books, card spreads, wood, brass objects and clean editorial still lifes.
 
@@ -52,7 +52,7 @@ Lecturas personales con Sandra y recursos para explorar tu mundo interior.
 Entra a nuestra tienda ↓**
 
 ## Pinned introduction
-**Bienvenidos a La Tienda Lunar.** Un espacio editorial para explorar el tarot, la astrología, los símbolos y herramientas de autoconocimiento. Aquí encontrarás contenido, recursos digitales, productos seleccionados y lecturas personales realizadas por profesionales colaboradores, incluida Sandra. Cada servicio indica qué incluye, quién lo realiza, cómo se entrega y cuánto cuesta.
+**Bienvenidos a La Tienda Lunar.** Una marca y punto de encuentro para explorar el tarot, la astrología, los símbolos y herramientas de autoconocimiento. Aquí encontrarás contenido, recursos digitales, productos seleccionados y lecturas personales realizadas por profesionales colaboradores, incluida Sandra. Cada servicio indica qué incluye, quién lo realiza, cómo se entrega y cuánto cuesta.
 
 ## Name clearance checklist
 1. Search exact and similar marks, including "La Tienda Lunar", "Tienda Lunar", "Luna Tienda" and phonetic/design variants.

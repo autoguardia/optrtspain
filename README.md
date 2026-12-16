@@ -104,6 +104,8 @@ A creator is not automatically a reader or a person responsible for product fulf
 - `docs/29-source-study-yoav-ben-dov-marseille.md` — original study notes for the new Marseille reference and implications for Diario Lunar.
 - `docs/30-first-publication-wave-plan.md` — staggered release plan for the first 13 Sandra/Pacha cuts.
 - `docs/31-product-positioning-portfolio-conversion-strategy.md` — buyer segments, product promise, competitive snapshot, pricing hypotheses, ethical conversion strategy and themed journal roadmap.
+- `docs/32-research-source-register-and-provenance.md` — bibliographic register of supplied books, pages studied, concepts extracted and product decisions informed.
+- `docs/33-integrated-commercial-operating-roadmap.md` — operating roles, website/product priorities, content workflow, automation and AI presenter roadmap.
 - `QUESTS.md` — prioritized launch board.
 - `templates/` — blank tracking schemas only. Customer data stays outside Git.
 

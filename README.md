@@ -101,6 +101,8 @@ A creator is not automatically a reader or a person responsible for product fulf
 - `docs/25-comparative-tarot-study-notes.md` — original synthesis of the two user-provided study references and deck-system distinctions.
 - `docs/26-creator-partner-screening-tarot-de-mabel.md` — preliminary screening of @tarotmabel5; not a confirmed partnership.
 - `docs/28-creator-prospects-no-facebook.md` — founder-reviewed shortlist; MUYCAPRI and El Tarot de Laura are leading prospects, and SoylaTarotista may be the same operation as MUYCAPRI.
+- `docs/29-source-study-yoav-ben-dov-marseille.md` — original study notes for the new Marseille reference and implications for Diario Lunar.
+- `docs/30-first-publication-wave-plan.md` — staggered release plan for the first 13 Sandra/Pacha cuts.
 - `QUESTS.md` — prioritized launch board.
 - `templates/` — blank tracking schemas only. Customer data stays outside Git.
 
@@ -109,7 +111,7 @@ A creator is not automatically a reader or a person responsible for product fulf
 - **Content inventory (founder-reported, 16 Dec 2026): 13 cuts total from Sandra and Pachatarotspiritual are selected in OpusClip. They are prepared for CapCut editing/export and are not yet counted as published posts.**
 
 - Lovable project La Tienda Lunar exists, frontend-only and unpublished.
-- The 80-page Diario Lunar exists as an educational prototype; redesign and expert/editorial review are still required.
+- The 80-page Diario Lunar exists as an educational prototype; Marseille is the recommended primary system for Edition 1, pending confirmation of the exact deck/edition; design and editorial review are still required.
 - Six video briefs/scripts exist and need aligning to the selected mix of presenter-led and hands/cards styles, then recording/source delivery, QA and publication.
 - Affiliate products are research candidates, not yet a live catalog.
 - Checkout and product delivery have not been proven end-to-end.

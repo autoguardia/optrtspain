@@ -1,78 +1,77 @@
 # QUEST BOARD — LA TIENDA LUNAR
 
-**Main campaign:** turn the existing Spanish-speaking audience into a repeatable, ethical commerce operation.
+**Main campaign:** turn three distinct content styles into a repeatable traffic engine that sells original digital products and curated affiliate products.
 
 Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evidence.
 
-## P0 — Launch foundations
+## P0 — first products and traffic engine
 
 | ID | Quest | Owner | Status | Acceptance criteria |
 |---|---|---|---|---|
-| Q00 | Establish independent command center | Founder + AI | DONE | Dedicated repo exists; no Blany code, secrets or customer data reused. |
-| Q01 | Clear La Tienda Lunar name | Founder | IN PROGRESS | Exact/similar marks, domains and handles checked; Argentina clothing-store overlap reviewed; relevant registers checked before permanent public rename. |
-| Q02 | Approve brand identity | Founder + design | IN PROGRESS | Founder approves avatar, cover, crop, bio and templates after name clearance. |
-| Q03 | Lock first reading offer | Founder + Sandra | TODO | Scope, deliverable, format, SLA, price, reader, capacity, refund terms and unit economics confirmed. |
-| Q04 | Standardize WhatsApp sales | Sales owner | TODO | Welcome, qualification, offer, payment, objections, follow-up and handoff scripts approved; every lead has owner and next action. |
-| Q05 | Validate payment and fulfilment | Founder + Sandra | TODO | One real controlled test order per live offer; provider-side payment verification; reader assignment and delivery tested. |
-| Q06 | Activate CRM | Founder / sales | TODO | Every lead recorded with source, country, interest, stage, owner, next action and consent; private data stays outside Git. |
-| Q07 | Build diversified content batch | Editorial owner | IN PROGRESS | 12–15 human-reviewed drafts across presenter, hands-only, explainers, reader/process and offer/product demos. Include the Virgo reference as one control; record rights, CTA and QA. |
-| Q08 | Publish TikTok pilot | Editorial owner | TODO | Three reviewed posts/drafts with status, URL and date recorded; no unapproved third-party footage. |
-| Q09 | Build and prepare landing/catalog MVP | Founder + Lovable | IN PROGRESS | Frontend built in separate Lovable project; before launch, real offers, prices, contact, policies and checkout are supplied and tested. |
-| Q10 | Instrument funnel | Founder / engineering | TODO | Views → profile visits → clicks → leads → qualified → checkout → paid → delivered tracked by country and content ID. |
+| Q00 | Establish independent command center | Founder + AI | DONE | Dedicated repository, no Blany code, secrets or customer data reused. |
+| Q01 | Clear La Tienda Lunar name | Founder | IN PROGRESS | Similar marks, domains and social handles reviewed; relevant registrations checked before permanent public use. |
+| Q02 | Approve brand identity | Founder + design | IN PROGRESS | Final avatar, cover, crop, bio, templates and storefront direction approved. |
+| Q03 | Finalize first own digital product | Founder + editorial/design | IN PROGRESS | Diario Lunar content, design, expert review, Spanish proofread, price, terms and downloadable file approved. |
+| Q04 | Build central product storefront | Founder + Lovable | TODO | Mobile storefront with product pages, correct prices, real availability, support and valid product destinations. |
+| Q05 | Validate product checkout and fulfillment | Founder + commerce | TODO | Own PDF purchase verified and file delivered; affiliate destination, tracking and terms checked for each promoted item. |
+| Q06 | Activate product and content tracking | Founder / analytics | TODO | Creator/content ID, profile visits, store clicks, product views, own purchases and affiliate commission tracked. |
+| Q07 | Build first content batch across three creators | Editorial owner | IN PROGRESS | Six human-reviewed videos/briefs across Sandra, Irish Gypsy and Pachatarotspiritual styles; rights, captions, product fit and CTA recorded. |
+| Q08 | Publish social pilot | Editorial owner | TODO | First three or more approved posts published across relevant channels with URLs, dates and content IDs. |
+| Q09 | Complete link-in-bio path | Founder + Lovable | TODO | One canonical mobile destination links only to available products, with product-specific pages. |
+| Q10 | Launch product demonstration content | Content + commerce | TODO | Real Diario Lunar pages and/or validated products demonstrated accurately; destination checkout is working. |
 
-## P1 — Repeatable operations and growth
-
-| ID | Quest | Owner | Status | Acceptance criteria |
-|---|---|---|---|---|
-| Q11 | Automate safely | Engineering | TODO | Payment event creates order/task; idempotency, retries, logs, alerts and human escalation tested. |
-| Q12 | Complete first 10 paid orders | Founder + team | TODO | Ten verified paid orders; delivery SLA, refunds and support reasons reviewed. |
-| Q13 | Validate digital product #1 | Editorial + founder | TODO | Original Diario Lunar / reflection workbook tested with paid cohort or preorders before full production. |
-| Q14 | Expand selected catalog | Founder | TODO | Five vetted partner products with commission, territory, delivery, returns and promotion rights documented. |
-| Q15 | Rebrand and launch social profiles | Founder + content | TODO | Name clearance completed; avatar, cover, bio, category, pinned post and support link applied consistently where accounts exist. |
-| Q16 | Prepare country-aware paid traffic | Founder + media | TODO | Platform policy, landing, offer, checkout, conversion events, UTMs and creative QA checked by target country before budget is spent. |
-| Q17 | Onboard second reader | Founder + candidate reader | TODO | Written agreement; authentic bio/photo/approach, formats, capacity, SLA, compensation, rights and QA trial confirmed before listing. |
-| Q18 | Test diversified content formats | Content owner | IN PROGRESS | 15-post test across Sandra, new presenter format only if licensed, original hands/cards, education, process and offer demos; track retention, saves, shares, qualified leads and paid orders. |
-| Q19 | Confirm Etsy Creator Collective eligibility | Founder | TODO | Ask Etsy in writing about tarot/astrology/spirituality eligibility; obtain written response and verify channel, commission and payout rules before using affiliate links. |
-| Q20 | Curate first 20 affiliate products | Content + founder | TODO | Review 20 relevant listings for quality, seller, destination shipping, returns, commission and content rights; reject restricted claims. |
-| Q21 | Document and approve the Virgo master video template | Editorial owner | IN PROGRESS | Reference breakdown documented; lock zodiac header, presenter area, caption treatment, CTA panel, safe zones and export specification; test with one original/authorized clean source. |
-| Q22 | Benchmark video automation | Editorial + engineering | TODO | Only after six manual approved videos: compare at least three equivalent source examples; prove improvement in approved exports/hour without worse caption accuracy or quality. |
-| Q25 | Finalize and validate Diario Lunar | Founder + editorial | IN PROGRESS | 80-page educational PDF and Spanish product copy drafted; Sandra/experienced reader review, Spanish proofread, visual approval, price, country checkout and download test completed before sale. |
-| Q26 | Produce first six-video batch | Editorial owner | IN PROGRESS | Six original scripts documented; footage recorded, human-reviewed, exported and queued with one CTA each. |
-| Q27 | Redesign Diario Lunar editorial system | Founder + design | TODO | Approve three representative sample pages and 6–8 reusable templates; final 80-page PDF has strong typography, original/cleared visuals, readable exercises, embedded fonts and full-page QA. |
-| Q28 | Prepare profile conversion hub | Founder + Lovable | TODO | One canonical website destination links only to live products/services; mobile QA; product pages, support and legal links are real. |
-| Q29 | Complete launch rehearsal | Founder + team | TODO | Test digital purchase/download and paid reading/order assignment end-to-end; social links, pinned posts, UTMs, support and delivery all work before public launch. |
-
-## P2 — Scale only after evidence
+## P1 — optimize and expand
 
 | ID | Quest | Owner | Status | Acceptance criteria |
 |---|---|---|---|---|
-| Q23 | Add recurring product or membership | Founder | TODO | Demonstrated repeat demand and a defined recurring value proposition, support model and contribution margin. |
-| Q24 | Expand multi-reader catalogue | Founder + readers | TODO | Reader onboarding, scheduling, QA, capacity and central order routing work reliably before adding more supply. |
+| Q11 | Automate measured content bottlenecks | Engineering + editorial | TODO | Only after manual baseline; candidate proves saved time or more approved output without erasing creator-native style. |
+| Q12 | Reach first 10 verified own-product orders | Founder + team | TODO | Ten verified sales and completed file deliveries; refunds, support and contribution reviewed. Affiliate sales/commissions reported separately. |
+| Q13 | Validate Diario Lunar low-ticket economics | Founder + commerce | TODO | Product page, price and country conversion tested; net contribution and refund/support rates measured. |
+| Q14 | Curate first 3–5 affiliate products | Founder + commerce | TODO | Programme approval, real product, territory, commission, link, shipping/returns, content rights and disclosure verified. |
+| Q15 | Rebrand and align social profiles | Founder + content | TODO | Brand name, avatar, cover, bio, category, pinned posts and central link consistent across active profiles. |
+| Q16 | Prepare country-aware distribution | Founder + media | TODO | Organic channel fit and paid platform policy/checkout eligibility checked for each target market before budget. |
+| Q17 | Formalize the three creator collaborations | Founder + creators | TODO | Content deliverables, ownership, editing, organic distribution, paid usage, term, fees/attribution and takedown rights documented separately. |
+| Q18 | Compare creator styles and content formats | Content owner | IN PROGRESS | Multiple posts per creator measured by retention, shares, profile visits, store visits and product conversion; no conclusion from a single post. |
+| Q19 | Confirm Etsy Creator Collective eligibility | Founder | TODO | Written category approval and actual account approval obtained before using Etsy affiliate links. |
+| Q20 | Expand affiliate research | Content + founder | TODO | 20 candidates screened; start with 3–5 validated items only. |
+| Q21 | Document Virgo presenter reference | Editorial owner | IN PROGRESS | Analyze its structure as one presenter-led style; don't apply the template to hands-only or other presenters automatically. |
+| Q22 | Benchmark video automation | Editorial + engineering | TODO | Compare manual flow and candidates on equivalent footage; improve approved output/time and quality before adoption. |
+| Q25 | Redesign Diario Lunar editorial system | Founder + design | TODO | Approve representative pages and reusable templates; final PDF has strong typography, clear diagrams, original/cleared visuals and full-page QA. |
+| Q26 | Produce and publish six-video starter batch | Editorial owner | IN PROGRESS | Creator-native videos recorded/received, edited as needed, reviewed, exported and queued with objectives/CTAs. |
+| Q28 | Prepare profile conversion hub | Founder + Lovable | TODO | One canonical storefront destination; mobile QA; all product pages, support and policies are real. |
+| Q29 | Complete launch rehearsal | Founder + team | TODO | Product checkout/download, affiliate links, profile links, content publication and support tested end-to-end. |
+
+## P2 — scale after evidence
+
+| ID | Quest | Owner | Status | Acceptance criteria |
+|---|---|---|---|---|
+| Q23 | Develop second own digital product | Founder + editorial | TODO | Demand evidence from Diario Lunar guides content/offer; new original product reviewed and ready. |
+| Q24 | Expand affiliate product selection | Founder + commerce | TODO | Add products only after conversion, quality, supply, support and contribution evidence. |
 
 ## Side quests — controls
 
 | ID | Quest | Owner | Status | Acceptance criteria |
 |---|---|---|---|---|
-| S01 | Document Sandra rights scope | Founder + Sandra | TODO | Written scope covers clips, edits, social posts, sales CTAs, image/voice/name, platforms, territory, term, paid promotion and remuneration. |
-| S02 | Secure social/business accounts | Founder | TODO | 2FA, recovery codes, trusted admins and recovery plan. |
-| S03 | Publish privacy and customer terms | Founder | TODO | Data minimization, retention, privacy, support and consent rules. |
-| S04 | Create content rights ledger | Editorial owner | TODO | Source owner, permission evidence, allowed platforms, term, transformation, approver and post URL recorded. |
-| S05 | Build owned-audience fallback | Founder | TODO | Consent-based email/site list and order records, not dependent only on social. |
-| S06 | Turn market research into experiments | Founder + AI | IN PROGRESS | Market study translated into offer clarity, payment friction, product demos and country-specific channel experiments. |
+| S01 | Formalize content rights for all creators | Founder + creators | TODO | Written usage scope for footage, editing, subtitles, name/voice, platforms, territories, term, paid ads, attribution and compensation. |
+| S02 | Secure social/business accounts | Founder | TODO | 2FA, recovery codes, trusted admins and account recovery plan. |
+| S03 | Publish privacy and commerce terms | Founder | TODO | Data minimization, privacy, digital delivery, affiliate disclosure, shipping/returns and support rules. |
+| S04 | Create content rights ledger | Editorial owner | TODO | Source owner, evidence, allowed channels, term, commercial use, approver and post URL recorded. |
+| S05 | Build owned-audience fallback | Founder | TODO | Consent-based email/site audience and order records, not dependent only on social. |
+| S06 | Turn market research into product tests | Founder + AI | IN PROGRESS | Product categories, local prices, country availability and platform experiments translated into measurable tests. |
 
 ## Daily operator checklist
 
-- [ ] Every new lead entered into the private CRM.
-- [ ] Every lead has one owner and next action.
-- [ ] No unpaid order sent to fulfilment.
-- [ ] Every paid order has a reader and due date.
-- [ ] Every content asset checked for rights, context, captions and CTA.
-- [ ] Publication status, URL and content ID recorded.
-- [ ] Payment reconciliation and daily metrics updated.
-- [ ] Complaints, refunds and platform warnings logged.
+- [ ] New creator videos logged with source and usage rights.
+- [ ] Every asset preserves its creator's style and gets human QA.
+- [ ] Every product promoted is available and has a working, accurate destination.
+- [ ] Every post has a content ID, URL, CTA and creator recorded.
+- [ ] Product sales and affiliate commissions are tracked separately.
+- [ ] Customer issues, refunds/returns and product availability checked.
+- [ ] Store/profile links work on mobile.
+- [ ] No credentials or customer data stored in Git.
 
 ## First boss defeated
 
-Attention → qualified interest → clear offer → verified payment → fulfilled order → feedback → repeat purchase.
+Creator-native content → relevant attention → profile/store visit → real product page → verified own-product sale or attributable affiliate commission → customer support and measurement.
 
-Complete only after at least ten paid orders pass through the documented process without losing ownership or delivery accountability.
+Complete only when the whole path has been tested without broken links, misleading product details or untracked customer issues.

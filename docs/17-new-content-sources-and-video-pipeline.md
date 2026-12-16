@@ -1,67 +1,83 @@
-# New content sources and production pipeline
+# Content creators and video production pipeline
 
-## New content options reported by founder (16 Dec 2026)
+## Current source model
 
-1. **Sandra** — confirmed existing presenter and reader collaborator; our baseline/control.
-2. **Irish Gypsy** — candidate presenter-led style, similar to Sandra's direct-to-camera videos.
-3. **Pachatarotspiritual** — candidate hands-and-cards style, no face visible.
+Sandra, Irish Gypsy and Pachatarotspiritual are content creators / source identities for La Tienda Lunar's audience acquisition. They make videos in their own styles. The business goal is to generate relevant traffic and sell products through the La Tienda Lunar storefront.
 
-These are content-source options, not yet confirmed La Tienda Lunar employees, collaborators, readers or commercial licenses. Do not present either new source as staff/partner/reader until their relationship and rights are confirmed.
+Do not classify them as a multi-reader team, sales agents, employees or fulfilment providers unless there is a separate explicit agreement. Their content role does not imply a reader/service role.
 
-## Rights gate
+## Creator style profiles
 
-For each source, obtain written permission from the actual rightsholder covering:
-- receipt/use of original source files;
-- cropping, editing, translation/subtitles, voiceover, music, graphics and brand CTA;
-- posting on Facebook, Instagram, TikTok, YouTube/Shorts and the La Tienda Lunar website;
-- commercial use to promote paid readings, affiliate goods, courses and the brand;
-- organic use and separate permission for paid ads/whitelisting;
-- term, territory, attribution, fee/revenue share, exclusivity and takedown process;
-- confirmation that the rightsholder has rights to music and third-party material embedded in the video.
+| Creator | Format | Creative identity | Content opportunities |
+|---|---|---|---|
+| Sandra | Presenter-led | Direct-to-camera tarot/zodiac videos in her own voice and editing rhythm | Sign-specific themes, card explanations, narrative readings, audience questions |
+| Irish Gypsy | Presenter-led | Similar broad category, distinct presenter voice and own approach | Sign readings, curiosity-led interpretations, personal style and repeatable series |
+| Pachatarotspiritual | Hands/cards/table | No-face, physical cards and hands-driven composition | Spreads, choose-a-card, close-ups, card meanings, deck/product demonstrations, ambient process |
 
-Permission to post a clip is not automatically permission to run paid ads, to use the person's identity as a service provider, or to claim that they are a La Tienda Lunar reader. Separate content licensing from service-provider onboarding.
+Keep each style recognizable. Reverse-engineer and document the format rather than copying exact scripts or making creators look identical.
 
-Until permission is confirmed, study the public format and create original content inspired by the format; do not download, cut, repost or monetize their videos.
+## Rights and deliverables
 
-## Content formats
+For each creator, record written permission covering:
+- creation and delivery of original source footage;
+- whether La Tienda Lunar can crop, edit, subtitle, translate, add branded elements/product CTAs and distribute;
+- permitted channels, territory and usage term;
+- organic posting and paid advertising / whitelisting separately;
+- use of name, face, voice, music and third-party assets;
+- fee, attribution, deliverable cadence and takedown process.
 
-| Source / format | Style | Role |
-|---|---|---|
-| Sandra | Direct-to-camera presenter | Sign readings, trust, service/process explanations |
-| Irish Gypsy (candidate) | Direct-to-camera presenter | New presenter voice after permission; test against Sandra |
-| Pachatarotspiritual (candidate) | Hands and cards, no face | Collective readings, choose-a-pile, card meanings and table demonstrations |
-| La Tienda Lunar original | Voiceover/card close-up/graphics | Education and product explanation |
+Content permission is not a service-provider or employee agreement.
 
-## First 15-video test plan
+## Style reverse-engineering brief
 
-- 3 Sandra presenter videos, including a repeatable sign-specific hook inspired by the 43k Virgo reference.
-- 3 Irish Gypsy style videos only if commercial rights are confirmed; compare a similar theme and hook to Sandra's format.
-- 4 original hands-and-cards videos using our own footage or a licensed source.
-- 3 educational card explainers with original script/voiceover.
-- 2 offer/process demonstrations explaining exactly what a paid reading includes and how delivery works.
+For 3–5 representative videos per creator, document:
+1. first 1–2 second hook and opening visual;
+2. subject/series identification;
+3. narrative beats and payoff;
+4. camera angle, crop, presenter/card placement;
+5. cuts, zooms, overlays, transitions and pacing;
+6. subtitles (language, font, position, timing, capitalization and emphasis);
+7. music/audio and licensing;
+8. CTA, comments prompt and audience interaction;
+9. what works as an organic audience-growth format;
+10. natural product connection, if any.
 
-Do not vary presenter, theme, duration and CTA simultaneously. Compare similar hooks/themes to isolate creative format.
+The supplied Virgo video is one Sandra-style presenter reference. Do not impose its fixed zodiac banner and presenter window on the other creators, especially the hands-only style.
 
-## Production pipeline
+## Manual-first workflow
 
-1. Source intake: owner, rights, source URL/file ID and permitted use.
-2. Transcribe; verify Spanish names, accents, card names and context.
-3. AI suggests 3–5 candidate hooks; human chooses.
-4. Edit to 9:16, add accurate captions, sound, brand and one CTA.
-5. Add original context/value rather than merely reuploading with borders/captions.
-6. Quality review: rights, meaning, subtitles, crop, audio, claims, product accuracy and CTA.
-7. Human approval.
-8. Schedule via native platform tools; record content ID and time.
-9. Measure retention, completion, saves, shares, profile visits, qualified leads and verified sales.
+1. Source intake: creator, video ID, owner, rights, platform permissions and usage window.
+2. Style brief: identify creator-specific format and why viewers may watch.
+3. Content brief: topic, audience, Sexy Canvas lever, intended objective and optional product association.
+4. Edit only where needed: OpusClip / CapCut remain baseline; preserve natural presentation.
+5. Subtitle QA: Spanish transcript against speech, accents, card names, timing and safe areas.
+6. Product bridge: add product tag, caption or end card only where relevant and permitted.
+7. Human approval: full video checked on a phone.
+8. Publish: creator/platform/campaign recorded, with one canonical store link when appropriate.
+9. Measure: performance by creator, format and product.
 
-Keep OpusClip + CapCut as baseline until a candidate pipeline produces more *approved* videos per hour.
+## Content strategy
 
-## Initial content mix experiment
+Initial hypothesis:
+- 60–70% discovery, entertainment and education (retention, saves, shares, profile visits);
+- 20–30% content with a natural product bridge;
+- 10% direct product demonstrations or promotion.
 
-- 30% sign-specific presenter readings.
-- 25% hands/cards and choose-a-pile.
-- 20% explainers/card education.
-- 15% reader/process introductions.
-- 10% product demonstration (only after products are real and available).
+Not every video needs a purchase CTA. Do not disrupt a native video with an unrelated sales pitch. Link to the store in profile/bio and use direct product links on relevant campaign posts.
 
-Adjust only after at least three comparable posts per format, measuring by content ID and target country.
+## Automation
+
+Founder confirmed that OpusClip + CapCut are not currently an excessive time burden. Keep them as the control workflow. Consider a new local editor/template system only when a real bottleneck is measured. Automate repetitive caption/render/asset management, not creator personality or judgment.
+
+## Scheduling and record
+
+Use native Meta and TikTok scheduling tools initially. Every post should have:
+- creator;
+- content ID;
+- topic/style;
+- rights record;
+- platform;
+- post URL;
+- CTA/product association;
+- views, retention, saves, shares, profile visits and link clicks;
+- product page traffic and attributable sales/commission where available.

@@ -1,28 +1,46 @@
-# La Tienda Lunar — operating system
+# La Tienda Lunar — content-led commerce operating system
 
-> Spanish-language spirituality brand and digital destination for tarot, astrology, self-reflection, personalized services and selected products.
+> A Spanish-language tarot and astrology content brand with a digital storefront for original guides and carefully selected products.
 
-## Brand decision
+## Core operating model
 
-The founder selected **La Tienda Lunar** on 16 December 2026. This is the chosen working brand. Public renaming and domain purchase remain gated by domain, social-handle and trademark clearance.
+**Sandra, Irish Gypsy and Pachatarotspiritual create content in their own styles. La Tienda Lunar uses that content to attract relevant audiences and sells products through its central storefront.**
 
-**Descriptor (working):** Tarot, astrología, lecturas personales y productos para el autoconocimiento.  
-**Tagline direction:** Un universo de símbolos por descubrir.
+The creators are content sources/collaborators in this model. Do not assume they are shop employees, readers, consultants or fulfilment providers. Any service line is separate and requires an explicit founder decision.
 
-## Mission
+The goal is not to turn every video into a hard advertisement. Content earns attention and trust; a proportion of the content naturally introduces products; the profile/store makes it easy to discover and buy them.
 
-Turn the existing Spanish-speaking audience into a measurable, ethical, multi-product digital commerce operation. Start with Sandra-authorized tarot content and personalized readings; expand after validation into original digital products, selected affiliate products, courses, books/decks and eventually membership.
+## Product priorities
+
+1. **Own digital product:** Diario Lunar — Tarot desde cero en 30 días, an 80-page educational PDF prototype requiring editorial, design and checkout approval.
+2. **Curated affiliate catalog:** decks, journals, books, learning materials and accessories, starting with 3–5 vetted products after programme, supplier, territory, returns and attribution checks.
+3. **Future original products:** additional guides, printables, courses or bundles only after demand evidence.
+4. **Optional services:** personal readings are not the default business model and should not be assumed as a content creator's role.
 
 ## Operating principles
 
-1. Revenue before infrastructure: validate the offer and sales journey before building a large platform.
-2. One source of truth: every lead, order, payment, delivery and follow-up must be recorded.
-3. Human accountability: automation handles repetitive work; a named human owns every open lead and every paid service.
-4. Rights-aware content: use Sandra's material only within the documented permission and agreed commercial scope.
-5. No deceptive claims: tarot is framed as symbolic/spiritual reflection or entertainment, never guaranteed outcomes or medical/legal/financial advice.
-6. Country-aware commerce: Spanish-speaking audiences are not one market. Track country, currency, checkout availability, fees, payment failures and refunds.
-7. Security: no access tokens, customer data, phone numbers, sensitive questions or payment information in Git.
-8. Human approval before publishing: automated editing prepares drafts; a person checks rights, subtitles, context, CTA and export before posting.
+1. Product readiness before promotion: never link to an unavailable or untested offer.
+2. Preserve creator-native styles: don't flatten three distinct sources into one template.
+3. Human approval before publishing: review rights, subtitles, context, claims, product accuracy and CTA.
+4. Separate traffic from commerce: not every entertaining/educational post needs a sales CTA.
+5. One central storefront and source of truth for products, links and performance.
+6. Honest commerce: disclose affiliate relationships and explain price, shipping, digital delivery, returns and exclusions.
+7. Country-aware commerce: target countries differ in currency, checkout options, shipping, fees and returns.
+8. Security and privacy: no credentials, private customer details or sensitive messages in Git.
+
+## Content creators
+
+- **Sandra:** presenter-led tarot / zodiac content in her own style.
+- **Irish Gypsy:** presenter-led videos in her own style; not a Sandra clone.
+- **Pachatarotspiritual:** hands/cards/table content in its own style.
+
+Record written usage rights for editing, subtitles, translation, publishing, organic distribution and paid promotion separately. Content collaboration does not automatically make someone a La Tienda Lunar reader, employee or service provider.
+
+## Content-to-commerce funnel
+
+Creator video → profile visit / campaign click → La Tienda Lunar storefront → product detail page → own checkout or affiliate retailer checkout → digital delivery / merchant fulfilment → support and measurement.
+
+WhatsApp is secondary support, not a mandatory gate to find product prices or details.
 
 ## Current evidence baseline (founder-provided, 16 Dec 2026)
 
@@ -30,132 +48,71 @@ Turn the existing Spanish-speaking audience into a measurable, ethical, multi-pr
 - Reported 60-day insights: 307,609 views, 21,007 interactions, 5,802 profile visits and +1,221 net followers.
 - Reels account for 74.1% of discovery.
 - Top displayed countries: Mexico 33.9%, Argentina 16.9%, Colombia 11.3%, Spain 8.7%.
-- Existing path: authorized Sandra tarot video cuts → Facebook → WhatsApp → personalized reading offer.
-- Leads have asked about price, payment methods and deliverables; no confirmed sale reported in shared context.
-- TikTok account exists and needs a consistent publishing cadence.
-- Available stack reported: active WhatsApp number registered in Romania, Hotmart, Cakto configured for international sales, Facebook page, TikTok and Lovable.
-- Founder currently edits with OpusClip and CapCut. Evaluate automated production and scheduling before replacing tools.
+- Current editing stack: OpusClip + CapCut. Founder says editing time is manageable; retain the manual baseline until a real bottleneck is measured.
 
-These numbers are a founder-provided baseline, not independently verified analytics exports. Reconfirm date range and source before calculating funnel rates.
+These numbers are founder-provided and have not been independently verified from platform exports. Reconfirm time range and source before calculating funnel conversion.
 
-## Initial product strategy
+## First product strategy
 
-**Sell first:** personalized readings performed by Sandra, with transparent scope, format, deadline, price, country-appropriate checkout, cancellation/refund terms and identified reader.
+**Sell first:** Diario Lunar, once redesigned, reviewed and connected to a tested download flow.
 
-- Entry offer: one clearly scoped question with one defined response and delivery window.
-- Core offer: a structured three-question reading or a clearly defined spread.
-- Premium offer: extended reading/session with explicit duration and deliverables.
+**Curate next:** 3–5 affiliate products that fit the audience and have confirmed programme eligibility, product quality, target-country availability, returns and valid tracking links.
 
-Historical offer examples showed USD 19 / 29 / 50. They are not approved prices. Confirm current table, fulfilment cost, Sandra's remuneration, payment fees and country mix before changing them.
-
-After first conversion evidence, test:
-- Original digital tarot journal / reflection workbook.
-- Original major-arcana guide.
-- Vetted affiliate ebooks and courses.
-- Affiliate physical books, tarot decks, journals and colouring/art materials.
-- Membership only after repeat usage and retention are demonstrated.
-
-Do not launch all categories simultaneously.
-
-## Sales funnel
-
-1. Content view.
-2. Profile visit / link click / WhatsApp entry.
-3. Lead captured with source, country, topic and consent.
-4. Offer explained using the approved sales playbook.
-5. Checkout sent.
-6. Payment verified through provider event/dashboard, never by screenshot alone.
-7. Order/service request created.
-8. Sandra or assigned reader receives a complete brief.
-9. Delivery completed within the stated SLA.
-10. Customer care, feedback and optional consent-based follow-up.
-
-A lead is not a sale. A checkout link sent is not a payment. A payment is not a completed service.
+Etsy is a product discovery source and only a conditional affiliate channel. Do not rely on its commission programme until written eligibility and account approval are confirmed.
 
 ## Roles
 
-- Founder/operator: offer, economics, channel strategy, access and final decisions.
-- Content operator: content queue, edits, Spanish copy, metadata, schedule and performance.
-- Sales operator: WhatsApp inbox, qualification, offer explanation, CRM updates and escalation.
-- Reader/Sandra: performs and signs off the contracted reading.
-- Engineering/automation: integrations, CRM, payment webhooks, media pipeline, monitoring and backups.
+- Founder/operator: positioning, priorities, product economics, creator agreements and approvals.
+- Content creators: produce original videos in their individual styles under agreed rights.
+- Editorial operator: reverse-engineers each style, prepares briefs, subtitles, edits where appropriate, approves and schedules posts.
+- Catalog/commercial operator: vets suppliers/programmes, product information, pricing and affiliate disclosures.
+- Store/support operator: maintains product pages, handles product enquiries and tracks customer issues.
+- Engineering/design: Lovable store, PDF production workflow, tracking and integrations.
 
-One person may hold several roles, but every task and lead has one accountable owner.
+A creator is not automatically a reader or a person responsible for product fulfilment.
 
 ## Technology principles
 
-- GitHub is the source of truth for code, SOPs, templates and change history.
-- Lovable builds the public brand site/catalog and a lightweight internal dashboard only after access/data boundaries are defined.
-- Never reuse Blany repositories, databases, Supabase projects, secrets or payment credentials.
-- Begin with WhatsApp Business app/manual assisted replies. Add the official Business Platform after verifying provider, opt-in, templates, message windows and human handoff.
-- Use Hotmart/Cakto only after checking the exact offer, country, currency, local payment methods, fees, settlement time, refunds and webhook behaviour inside the actual account.
-- Local video processing is preferred for original source files supplied with permission.
-- Automated publishing starts as a human-reviewed queue. Direct TikTok publishing requires app authorization and may require audit.
-
-## RPG quest board
-
-See [QUESTS.md](QUESTS.md). A quest is complete only when acceptance criteria are met and evidence is recorded.
+- GitHub: operating docs, templates and source-of-truth history.
+- Lovable: public brand storefront, product pages and interactive product previews.
+- Dedicated editorial PDF pipeline: reusable page layouts, visual QA and final PDF export.
+- OpusClip + CapCut: current manual video baseline.
+- Meta Business Suite / TikTok Studio: native publishing and scheduling during pilot.
+- Hotmart/Cakto or approved affiliate retailer checkout: only after specific product/country testing.
+- Never reuse Blany repositories, databases, credentials, Supabase projects or secrets.
 
 ## Repository map
 
 - `docs/01-brand-and-positioning.md` — brand and identity.
-- `docs/02-offers-and-unit-economics.md` — product ladder and pricing.
-- `docs/03-whatsapp-sales-playbook.md` — sales scripts and handoff.
-- `docs/04-content-engine-sexy-canvas.md` — content system and hooks.
-- `docs/05-operations-and-automation.md` — CRM, workflows and tooling.
-- `docs/06-metrics-and-experiments.md` — KPI definitions and experiments.
+- `docs/02-offers-and-unit-economics.md` — digital/affiliate product economics.
+- `docs/04-content-engine-sexy-canvas.md` — creative strategy and ethical hooks.
 - `docs/07-video-engineering.md` — editor and automation evaluation.
-- `docs/08-lovable-mvp-spec.md` — website build specification.
-- `docs/09-windows-video-setup.md` — Windows local video workflow.
-- `docs/10-social-profile-and-launch-copy.md` — bios, pinned post and launch captions.
-- `docs/11-lovable-initial-build-prompt.md` — copy-ready prompt for the first Lovable project.
-- `docs/12-market-research-and-growth-plan.md` — LATAM/Europe market study, competitor benchmarks, platform policy and growth plan.
-- `docs/13-social-profiles-and-launch-kit.md` — approved bio drafts, pinned introduction and social rollout checklist.
-- `docs/14-content-diversification-and-multi-reader-model.md` — five content formats, 43k Reel hypotheses, multi-reader/SKU model and Facebook rebrand details.
-- `docs/15-brazil-proof-point-and-multi-reader-business-model.md` — Brazilian market proof point, multi-reader benchmark and LATAM price references.
-- `docs/16-etsy-marketplace-and-affiliate-plan.md` — Etsy product discovery, affiliate eligibility and catalog review.
-- `docs/17-new-content-sources-and-video-pipeline.md` — source rights, format diversification and production pipeline.
-- `docs/18-reference-video-analysis.md` — breakdown of the Virgo video reference and reusable template.
-- `docs/19-operating-runbook.md` — manual-first operating procedures for content, sales and launch readiness.
-- `docs/20-first-content-batch.md` — six original video scripts based on the Virgo reference and the Sexy Canvas lens.
-- `docs/21-digital-product-offer.md` — first digital product specification, Spanish sales copy and readiness checklist.
-- `docs/22-diario-lunar-educational-edition.md` — expanded 80-page educational edition, page architecture and review gates.
-- `docs/23-editorial-design-system-and-launch-plan.md` — premium PDF art direction, tool responsibilities and launch checklist.
-- `QUESTS.md` — prioritized RPG launch board.
-- `templates/` — safe blank CSV templates. Never put customer data in Git.
+- `docs/14-content-diversification-and-multi-reader-model.md` — historical audience/content benchmark; see docs/24 for current role model.
+- `docs/16-etsy-marketplace-and-affiliate-plan.md` — Etsy product discovery and conditional affiliate plan.
+- `docs/17-new-content-sources-and-video-pipeline.md` — content source profiles and production process.
+- `docs/18-reference-video-analysis.md` — supplied Virgo video teardown.
+- `docs/19-operating-runbook.md` — manual-first workflow and launch readiness.
+- `docs/20-first-content-batch.md` — six original video briefs/scripts.
+- `docs/21-digital-product-offer.md` — original 41-page prototype listing (superseded by expanded edition).
+- `docs/22-diario-lunar-educational-edition.md` — expanded 80-page content architecture.
+- `docs/23-editorial-design-system-and-launch-plan.md` — PDF art direction and launch checklist.
+- `docs/24-content-creator-commerce-model.md` — current source of truth for creators and commerce.
+- `QUESTS.md` — prioritized launch board.
+- `templates/` — blank tracking schemas only. Customer data stays outside Git.
 
-## Current implementation checkpoint (16 Dec 2026)
+## Current state
 
-- Lovable project `La Tienda Lunar` created: https://lovable.dev/projects/0cba6aa3-3b55-4b88-af5c-8ac6b070713c
-- Frontend landing/catalog MVP built and agent-reported as tested at 360, 390, 430, 768 and 1280 px with no horizontal overflow. Six tests passed.
-- Project remains unpublished and frontend-only; no database, CRM, checkout or external integrations enabled.
-- Remaining launch configuration: legal/name clearance, offers/prices/reader/SLA, real checkout URLs, support contact, policies and a real Sandra image/bio if used.
-
-## Social profile assets (delivered to founder)
-
-- `la-tienda-lunar-avatar.png` — square avatar (1080 × 1080).
-- `la-tienda-lunar-facebook-cover.png` — Facebook cover (1640 × 624).
-- `la-tienda-lunar-social-kit.zip` — both assets plus copy-ready Spanish bios and pinned intro.
-
-These image files are delivered separately in the conversation; they are not committed to this repository.
+- Lovable project La Tienda Lunar exists, frontend-only and unpublished.
+- The 80-page Diario Lunar exists as an educational prototype; redesign and expert/editorial review are still required.
+- Six video scripts exist but need adapting to the three creator styles, recording/source delivery, QA and publication.
+- Affiliate products are research candidates, not yet a live catalog.
+- Checkout and product delivery have not been proven end-to-end.
 
 ## Definition of launchable
 
-The operation is launchable only when:
-- name and visual direction are approved for public use;
-- one offer is clear in under 30 seconds;
-- payment and fulfilment path are tested end-to-end;
-- every lead has an owner and CRM status;
-- a human-reviewed content batch is ready;
-- sales and content metrics are recorded daily;
-- customer-facing policies, support identity and consent language are accurate.
-
-Do not claim launch-ready while payment, reconciliation or fulfilment is untested.
-
-
-## New operating checkpoint (16 Dec 2026)
-
-- A finished Virgo reading reference was analysed: 3:50.8, 720 × 1280, 30 FPS, with a fixed zodiac header, central presenter/card footage, embedded phrase captions and a lower CTA panel.
-- OpusClip + CapCut remain the manual control workflow because the founder says current editing time is manageable. No new editor or publishing automation is being adopted yet.
-- The reference and operating decisions are documented in `docs/18-reference-video-analysis.md`, `docs/19-operating-runbook.md` and the updated `docs/07-video-engineering.md`.
-- The uploaded media is not stored in Git. Clean original footage is still required for a valid automatic speech-caption benchmark.
+- A real product page is complete and accurate.
+- Checkout/affiliate tracking and delivery/fulfilment are verified for target markets.
+- Link in bio points to the central storefront and only to live products.
+- A human-reviewed batch across creator styles is ready.
+- Product, content and country performance can be measured.
+- Support, refunds/returns and customer information handling are clear.

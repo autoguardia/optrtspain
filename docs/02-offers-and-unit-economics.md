@@ -1,49 +1,69 @@
-# Offers and unit economics
+# Product offers and unit economics — La Tienda Lunar
 
-## Rule
-The customer must understand the offer before judging price. Every offer states: what is received, what's included/excluded, format, reader, deadline, price/currency, checkout methods displayed for that country, cancellation/refund terms and support contact.
+## Operating rule
 
-Avoid "unlimited questions" unless the scope and service limit are measurable.
+The core commercial offer is the product, not a personal reading. A buyer should understand the product and checkout before having to message support.
 
-## First product: personalized readings
+Every product offer states: what it is, who provides it, what is included/excluded, format, price/currency, country availability, shipping or digital delivery, checkout destination, support and return/refund terms. Affiliate products also need clear commercial disclosure.
 
-### Entry — Una pregunta
-- One question submitted by customer.
-- One clearly defined spread/method.
-- One focused interpretation.
-- One consistent deliverable format (audio or written response plus agreed image).
-- Delivery SLA selected only after Sandra confirms capacity.
-- Follow-up allowance stated explicitly.
+## Product 1 — Diario Lunar
 
-### Core — Tres preguntas
-- Three questions in one order, or one topic explored from three defined angles.
-- Defined length and format.
-- Named reader and delivery window.
-- Clear boundary on extra questions.
+- 80-page Spanish educational PDF prototype.
+- Intended audience: beginner tarot learners and curious users.
+- Price: not approved.
+- Delivery: digital download after verified payment and successful file-delivery setup.
+- Before sale: expert tarot review, Spanish proofreading, visual redesign, product page, final price/margin and end-to-end checkout/download test.
 
-### Premium — Lectura profunda
-- Defined session duration or defined number of themes/cards.
-- Format and recap clearly stated.
-- Capacity and fulfilment schedule approved by Sandra.
-- No claim of certainty about another person's private thoughts or future actions.
+## Product 2 — curated affiliate products
 
-Historical examples in earlier conversations: USD 19 / 29 / 50. These are not approved new prices. Confirm current table before public copy.
+Potential categories:
+- Spanish-language tarot/oracle decks;
+- journals and planners;
+- books and learning materials;
+- card holders, storage, reading mats and related accessories.
 
-## Price and margin
-Contribution per order = collected amount - payment/platform fees - taxes/withholding - FX leakage - reader compensation - variable fulfilment - refunds/chargebacks.
+Begin with 3–5 products. For each item, verify programme approval, seller/brand legitimacy, commission, cookie/attribution rules, target-country availability, shipping, returns, media rights and content claims.
 
-Track settlement time separately from gross checkout sales. Checkout revenue is not automatically cash available.
+Etsy is currently treated as discovery and a conditional affiliate option. Do not use affiliate links until category and account eligibility are confirmed. Assess other approved affiliate programmes for target countries.
 
-## Pricing experiment
-1. Improve offer clarity at current price.
-2. Explain payment methods by country before checkout.
-3. Test one lower-friction entry offer with explicit deliverable.
-4. Compare conversion by country, source and product.
+## Future own products
 
-Change one variable at a time. Never assume price is the only objection.
+After the first product shows interest or sales, consider another original guide, printable worksheets, a course or a bundle. Avoid producing a large catalog before demand evidence.
 
-## Funnel measures
-Lead-to-qualified, qualified-to-offer, offer-to-checkout, checkout-to-paid, paid-to-delivered, average order value, contribution margin, refund rate, repeat purchase within 30/60/90 days.
+## Optional services
 
-## Next products after initial sales evidence
-Original tarot journal, original major-arcana guide, vetted affiliate ebooks/courses, physical books/decks/journals/colouring books, then membership only after retention evidence. Affiliate commission, gross sales and cash received must be reported separately.
+Personal readings are a separate product line, not the assumed core offer. Add only after the founder explicitly approves the line and confirms the provider, scope, delivery, capacity, price and economics.
+
+## Unit economics
+
+Own digital product contribution = collected amount - payment fees - taxes/withholding - currency conversion - refunds/chargebacks - variable support/delivery costs.
+
+Affiliate contribution = confirmed attributable commission received - applicable fees/tax - content or promotional variable cost.
+
+Keep separate:
+- own-product gross sales;
+- cash settled by payment provider;
+- affiliate gross referred sales;
+- commission earned;
+- commission paid/settled;
+- net contribution.
+
+Do not treat third-party affiliate GMV as La Tienda Lunar revenue.
+
+## Metrics
+
+- product page visit to checkout;
+- checkout to verified purchase for own products;
+- outbound affiliate click-through and conversion where reports are available;
+- average order value;
+- contribution per visitor and per content ID;
+- refund/return and support rates;
+- repeat purchase.
+
+## Launch sequence
+
+1. Finalize and test Diario Lunar.
+2. Curate 3–5 affiliate products with valid links and accurate target-country information.
+3. Add products to the central storefront.
+4. Test link in bio and mobile checkout/retailer transitions.
+5. Promote only after each product path is validated.

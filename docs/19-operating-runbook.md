@@ -1,157 +1,106 @@
-# La Tienda Lunar — operating runbook (manual-first)
+# La Tienda Lunar — content-to-commerce operating runbook
 
 ## Operating objective
 
-Build a repeatable operation that turns relevant attention into a clear offer, verified purchase and completed delivery. Prioritize commercial readiness and consistent publishing over adding tools.
+Build a repeatable operation in which three content creators attract relevant Spanish-speaking audiences through their own styles and La Tienda Lunar converts that traffic into product discovery and purchases.
 
-**North-star:** contribution margin from paid orders that have actually been delivered. Views and followers are diagnostics, not revenue.
+**The creators make content. The store sells products.** Do not confuse content collaboration with service-provider or reader onboarding.
 
 ## Current starting point
 
-- Brand/site: La Tienda Lunar Lovable frontend exists and is still unpublished.
-- Existing content engine: Facebook and TikTok; Sandra is the confirmed presenter/reader.
-- Video tools: OpusClip + CapCut. Founder reports that current editing is manageable, so keep it as the baseline.
-- Additional formats: Irish Gypsy-style presenter content and Pachatarotspiritual hands/cards are candidates only. Confirm actual source, relationship and commercial editing rights before using their footage or identities.
-- Commerce research: Etsy is useful for product discovery; Creator Collective eligibility for tarot/spirituality must be confirmed in writing before relying on affiliate commissions.
-- Products: personalised readings first; one original digital product next; selected affiliate catalogue later.
+- Brand/storefront: La Tienda Lunar Lovable frontend exists, unpublished and not commercially integrated.
+- Content creators: Sandra (presenter-led), Irish Gypsy (presenter-led, own style) and Pachatarotspiritual (hands/cards, own style).
+- Current editor: OpusClip + CapCut. Founder says manual editing is manageable; keep as baseline.
+- First own product: Diario Lunar 80-page educational PDF prototype, needs editorial/design refinement and review.
+- Affiliate catalog: research candidates; only 3–5 should be activated after validation.
+- Target audience: Spanish-speaking markets; country mix and payments need to be checked before launching.
 
 ## Priority order
 
-### P0 — establish a working sale
+### P0 — make the first products purchasable
+1. Finalize Diario Lunar content, design, expert review and Spanish proofread.
+2. Confirm final price, fees, applicable terms and net contribution.
+3. Connect a real checkout and automatic download; test purchase and delivery.
+4. Select 3–5 affiliate products with confirmed approvals, product quality, commission, target-country availability, shipping and returns.
+5. Build accurate product pages and product-specific links.
+6. Confirm support and refund/return process.
 
-1. Confirm the one-question and core reading offers with Sandra: exact scope, reading method, file/audio format, response length, delivery SLA, capacity, price, reader compensation and cancellation/refund treatment.
-2. Verify the real checkout route for target countries and currencies. Do not put an untested or placeholder payment link on the public site.
-3. Confirm who handles new leads, who assigns paid orders and who checks delivery.
-4. Make one complete test order, verify payment in the provider itself, assign the reader, deliver the test service and close the order record.
-5. Publish only after the offer, support, policies and payment path are coherent.
+### P0 — build the content-to-commerce supply line
+1. Confirm delivery cadence and written usage rights with Sandra, Irish Gypsy and Pachatarotspiritual.
+2. Receive representative videos from each creator.
+3. Reverse-engineer each style separately. Do not force one style template on all three.
+4. Build a six-post starter batch across the three styles; preserve native content, add captions/brand elements only as useful and permitted.
+5. Use discovery/education for most posts, product bridges for relevant topics and direct demonstrations where a real product is ready.
+6. Publish and record performance by creator, content ID and product.
 
-### P0 — publish a controlled content batch
+### P1 — store and profile conversion
+1. Refine Lovable into a central product storefront.
+2. Create direct product pages and a concise link-in-bio landing.
+3. Ensure every profile uses the same canonical store destination.
+4. Pin: brand introduction, an example of the content formats, and a real product demonstration.
+5. Keep WhatsApp as secondary support.
 
-1. Keep the approved Virgo-reading reference as one control format.
-2. Build six initial pieces manually in OpusClip + CapCut:
-   - two presenter-led sign readings;
-   - one hands-and-cards piece using original or licensed footage;
-   - one card explainer;
-   - one “how a personal reading works” demo;
-   - one real product/deliverable demonstration (only when that product is ready).
-3. Use one primary CTA per piece.
-4. Human-check transcript, timing, crop, audio, rights and offer accuracy.
-5. Publish a manageable cadence and record performance by post ID.
+### P1 — measurement and improvement
+Measure creator/content reach, watch time, saves, shares, profile visits, link clicks, product sessions, checkout and purchases/affiliate commission. Separate own-product revenue from affiliate commissions and referred GMV.
 
-### P1 — make the catalogue genuinely purchasable
+## Content statuses
 
-Launch only products with a complete product card:
-- name and clear promise;
-- who performs/provides it;
-- exact contents and exclusions;
-- real images or genuine sample;
-- price and currency;
-- checkout available in the target country;
-- delivery method and timing;
-- support and cancellation/refund information;
-- gross revenue, fees, fulfilment cost, commission or reader payout and contribution.
+INBOX → RIGHTS_CHECK → BRIEFED → READY_TO_EDIT → EDITING → REVIEW → APPROVED → SCHEDULED → PUBLISHED.
 
-Product sequence:
-1. One-question personalised reading.
-2. Core topic reading.
-3. Original “Diario Lunar de 30 días” / tarot reflection workbook, validated with a small paid cohort or preorder before extensive production.
-4. A small set of vetted affiliate books, decks, journals and reading accessories after programme eligibility, links, territorial availability, shipping and asset rights are verified.
+Each asset record includes creator, source ID, rights, allowed platforms, organic/paid permission, style profile, transcript QA, product association, CTA, reviewer, publication URL and metrics.
 
-Do not build a large catalogue or membership before proving first sales and repeat demand.
+## Commerce statuses
 
-## Content workflow
+For own digital products:
+PRODUCT_DRAFT → PRODUCT_REVIEW → PRODUCT_APPROVED → CHECKOUT_TESTED → LIVE → PAID_VERIFIED → FILE_DELIVERED → CUSTOMER_SUPPORT / CLOSED.
 
-Statuses:
-- INBOX — newly received, not rights-cleared.
-- RIGHTS_CHECK — owner and permitted uses being confirmed.
-- READY_TO_EDIT — clean source, usage permission and brief complete.
-- EDITING — clip and template being produced.
-- REVIEW — complete draft awaiting human QA.
-- APPROVED — exact export approved.
-- SCHEDULED — scheduled on a native/approved channel.
-- PUBLISHED — public URL and post ID recorded.
-- HOLD / REJECTED — issue, restriction or missing permission.
+For affiliate products:
+CANDIDATE → PROGRAM_APPROVED → PRODUCT_VETTED → LINK_TESTED → LIVE → OUTBOUND_CLICKS → CONVERSION_REPORTED → COMMISSION_SETTLED.
 
-For every asset, record: source ID, owner, evidence of permission, permitted platforms, organic/paid scope, term/expiry, language, transcript reviewer, format, CTA, approver, file path, publication URL and metrics.
+Affiliate checkouts occur at the partner retailer. Do not represent referred order value as La Tienda Lunar revenue; track actual commission separately.
+
+## Product readiness checklist
+
+- [ ] Product exists and matches the images/content.
+- [ ] Exact contents and exclusions are stated.
+- [ ] Price/currency and available countries are accurate.
+- [ ] Digital download or merchant shipping is clear.
+- [ ] Checkout/affiliate link is valid.
+- [ ] Affiliate disclosure appears where required.
+- [ ] Returns/refunds/support are clearly described.
+- [ ] The complete purchase path has been tested.
 
 ## Video QA checklist
 
-- [ ] Source owner and commercial rights are clear.
-- [ ] The content has not been misrepresented or cut out of context.
-- [ ] Zodiac, date, card names and Spanish accents are correct.
-- [ ] Speech captions match the audio and are synchronized.
-- [ ] Captions do not cover the presenter's face or cards.
-- [ ] Header, layout and brand are consistent.
-- [ ] One primary CTA is used and points to a working destination.
-- [ ] Audio is clear and any music is licensed.
-- [ ] The full export has been watched on a phone.
-- [ ] Approval, schedule and URL are recorded.
-
-## Caption standard
-
-The supplied Virgo reference has burned-in captions. Use it as the style reference, not as clean input for automatic speech recognition.
-
-For clean recordings:
-1. transcribe in Spanish;
-2. correct the transcript against the original speech;
-3. time phrases naturally;
-4. apply the approved high-contrast style;
-5. export and inspect the full video with sound.
-
-The transcript engine creates a draft. A person owns the accuracy of the published captions.
-
-## Sales / order workflow
-
-Statuses:
-LEAD → QUALIFIED → OFFERED → CHECKOUT_PENDING → PAID_VERIFIED → ASSIGNED_TO_READER → IN_PROGRESS → DELIVERED → CUSTOMER_CARE → CLOSED.
-
-Each lead/order must have one owner and a next action. A screenshot, checkout return URL or verbal claim is not payment verification; confirm in the payment provider. Do not send unpaid orders to a reader.
-
-Required fields: internal ID, source/content ID, country, consent, requested offer, offer version, displayed currency/price, lead owner, stage, checkout/provider ID, payment status, assigned reader, due date, delivery status and support outcome. Keep customer details and sensitive reading questions in a private access-controlled system, never in Git.
+- [ ] Creator and source rights recorded.
+- [ ] Creator's native style is preserved.
+- [ ] Transcript matches actual speech and Spanish spelling.
+- [ ] Captions synchronized and readable.
+- [ ] Product association is relevant and accurate.
+- [ ] CTA points to a real page / product.
+- [ ] No unsupported claims or fake testimonials.
+- [ ] Full export watched on a phone.
+- [ ] Post URL and content ID recorded.
 
 ## Weekly operating rhythm
 
-**Start of week**
-- Review last week's content and sales metrics by country and content ID.
-- Select one commercial goal and one creative experiment.
-- Confirm reading capacity and product availability.
-- Plan the content batch and assign an owner per item.
+**Start of week:** review previous content by creator and product; choose one acquisition objective and one product/conversion experiment; confirm creator delivery and products available.
 
-**Production days**
-- Batch edit with the current tools.
-- Review and approve before scheduling.
-- Update content tracker immediately after each state change.
-- Keep enough ready-to-publish inventory to avoid last-minute editing.
+**Production days:** receive content, review permissions, edit/review, approve and schedule. Keep a ready-to-publish queue.
 
-**Daily**
-- Review new leads and assign owner/next action.
-- Check paid orders and delivery deadlines.
-- Record posts published and any issues.
-- Escalate complaints, payment discrepancies and rights concerns.
+**Daily:** check profile links, comments/product questions, product availability, checkout/download issues and customer support.
 
-**End of week**
-- Compare reach/retention with qualified leads and purchases.
-- Stop formats that create attention but no meaningful intent after fair comparison.
-- Keep winning formats, refresh creative and update the next week's queue.
+**End of week:** identify which creator formats produce the most qualified store traffic and which products convert. Reinvest effort in the intersection of attention and purchase intent.
 
 ## Automation policy
 
-Manual-first is the current decision. Do not install or configure Shorts, Remotion, AWS posting queues, browser agents or new services until the control workflow has a measured baseline.
-
-Revisit automation after:
-- at least six approved videos have been produced through the manual flow;
-- editing minutes per approved video and caption correction rates are recorded;
-- a repeated layout or step is clearly consuming avoidable time.
-
-A candidate must beat OpusClip + CapCut on approved exports/hour, caption accuracy and correction time. Keep manual approval. Scheduling/publication is a separate capability from video rendering.
+Manual-first remains the current decision. Don't implement a complex automated video pipeline while OpusClip + CapCut are manageable. After a measured batch, automate repetitive tasks only if they reduce editing time or improve approved output without flattening creator styles.
 
 ## Launch gate
 
-The business is not launch-ready until:
-- one service is fully specified and available;
-- checkout succeeds in a real controlled test;
-- payment is reconciled provider-side;
-- reader assignment and delivery work end to end;
-- the public page shows accurate price, timing, contact and policies;
-- a human-reviewed content batch is ready;
-- leads, orders, content IDs and metrics have owners and a source of truth.
+- At least one own digital product is accurately presented, checkout-tested and deliverable.
+- 3–5 vetted affiliate products are ready, or clearly omitted from the first launch.
+- Central storefront and profile links work on mobile.
+- A human-reviewed content batch across the three creator styles is ready.
+- Each content source has an agreed usage scope.
+- Purchases, delivery, affiliate attribution and support can be tracked.

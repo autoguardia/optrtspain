@@ -1,57 +1,76 @@
-# Content engine — Sexy Canvas
+# Content engine — Sexy Canvas for content-led commerce
 
 ## Objective
-Move from attention to a measurable next step: save/share, profile visit, product discovery, WhatsApp inquiry or checkout. Measure intent, not vanity metrics alone.
+
+Use content made by Sandra, Irish Gypsy and Pachatarotspiritual in their own styles to attract relevant audiences and send interested viewers to the La Tienda Lunar product storefront.
+
+The creators are content sources/collaborators, not assumed readers or service providers. La Tienda Lunar is the brand and commercial destination.
 
 ## Audience baseline (founder-provided)
-Reported Facebook period: 307,609 views, 21,007 interactions, 5,802 profile visits, +1,221 net followers; 74.1% discovery from Reels. Top displayed countries: Mexico 33.9%, Argentina 16.9%, Colombia 11.3%, Spain 8.7%. Reconfirm date window and content-level analytics.
 
-## Content pillars
-1. Sandra interpreta: authorized presenter clips with meaningful context.
-2. La Tienda Lunar explica: card meanings, tarot literacy, astrology and myths.
-3. Reflexiones: relatable questions and reflection prompts.
-4. La Tienda recomienda: transparent demonstrations of readings, books, journals, decks and courses.
+Reported Facebook period: 307,609 views, 21,007 interactions, 5,802 profile visits, +1,221 net followers; 74.1% discovery from Reels. Top displayed countries: Mexico 33.9%, Argentina 16.9%, Colombia 11.3%, Spain 8.7%. Reconfirm date window and content-level analytics before calculating conversion.
+
+## Creator-native content pillars
+
+1. **Presenter-led readings / sign content:** Sandra and Irish Gypsy, each retaining her own voice, structure and on-camera style.
+2. **Hands and cards:** Pachatarotspiritual's table, shuffling, reveals, spreads and card-focused storytelling.
+3. **Tarot literacy:** symbols, card meanings, spreads, beginner questions and contextual interpretations, using whichever creator's style fits.
+4. **Product discovery:** actual decks, journals, books, learning resources and Diario Lunar demonstrations when the product exists and is ready.
+5. **Brand / store discovery:** occasional context about La Tienda Lunar and where to find its curated products; do not force a sales pitch into every video.
 
 ## Sexy Canvas — ethical matrix
 
 | Lever | Execution | Example hook |
 |---|---|---|
 | Curiosity | Reveal an overlooked detail | "La misma carta puede cambiar de significado según su posición. Mira por qué." |
-| Identification | A common experience | "Cuando tienes una decisión pendiente y sigues dándole vueltas…" |
+| Identification | A familiar interest or experience | "Si siempre te llama la atención esta carta, observa estos detalles." |
 | Friction / Ira | Challenge a misconception | "Tres errores frecuentes al interpretar Los Enamorados." |
-| Simplicity | Explain the next step | "Así funciona una lectura de una pregunta, paso a paso." |
+| Simplicity | Make learning approachable | "Así puedes empezar a observar una carta sin memorizar todo." |
 | Aspiration / Vaidad | Show learning and self-expression | "Construye tu propio diario de tarot en 10 minutos." |
 | Reward | Deliver a useful takeaway | "Una pregunta para reflexionar cuando aparece La Luna." |
 | Belonging | Invite participation | "¿Qué carta te gustaría aprender a interpretar?" |
-| Specificity | Show exact deliverable | "Esto es lo que recibirás en tu lectura personalizada." |
+| Curiosity / product utility | Demonstrate a real product | "Mira cómo se organiza una práctica de tarot de 30 días." |
 
-Use curiosity and emotional relevance without exploiting distress. No fake scarcity, fabricated proof, guaranteed romantic outcomes or fear-pressure.
+Use curiosity and emotional relevance without exploiting distress. No fake scarcity, fabricated proof or guaranteed love/money claims.
 
-## Video structure (15–45 seconds)
-1. Hook in first 1–2 seconds.
-2. One clear idea.
-3. Show relevant card/spread/presenter/graphic.
-4. Add meaningful original context and value beyond the source clip.
-5. One CTA.
-6. Branded end card if it does not slow the video.
+## Initial content mix hypothesis
 
-## CTA matrix
-- Engagement: "¿Cómo interpretarías esta carta? Cuéntanos."
-- Save/share: "Guarda esta explicación para tu próxima lectura."
-- Lead: "Escribe LECTURA para conocer cómo funciona la experiencia."
-- Digital product: "Descubre el diario completo en nuestra biblioteca."
-- Affiliate: "Consulta los detalles y disponibilidad en el enlace." Disclose affiliate relationship.
+- 60–70% discovery, entertainment and education to grow watch time, saves, shares and profile visits.
+- 20–30% natural product bridges.
+- Around 10% direct product demonstrations/promotions.
 
-## Six-video launch batch
-1. Sandra clip + new context: one tarot misconception.
-2. La Tienda Lunar explains what a one-question reading includes.
-3. Card mini-lesson: symbol + two interpretations + context caveat.
-4. Customer journey explainer: payment → order → reader → delivery.
-5. Journal demonstration: show three pages and use case.
-6. Sandra invitation: explain her role and real reading format.
+Review this mix using store traffic and purchases, not just views. It is a test starting point, not a rule.
+
+## CTA architecture
+
+- Reach: comment, save or share.
+- Store discovery: "Descubre nuestra selección en el enlace del perfil."
+- Specific item: "Mira todos los detalles en la tienda de La Tienda Lunar."
+- Direct sale: "Consigue la guía digital en nuestra tienda" — only when checkout and delivery work.
+- Affiliate: disclose the affiliate relationship clearly and comply with approved-channel rules.
+
+## Product-content fit
+
+- Presenter-led zodiac content can attract broad tarot/astrology interest; product bridges may include a learning guide, journal or relevant deck.
+- Hands-only table content naturally demonstrates card decks, spreads, journals and accessories.
+- Educational explainers can connect to a beginner workbook or book.
+- Do not attach an unrelated product CTA merely to force a sale.
+
+## Video structure
+
+A native creator video may use:
+1. Creator's own opening hook.
+2. One clear idea / reading / demonstration.
+3. Meaningful payoff or visual reveal.
+4. Optional subtle brand / product bridge.
+5. One primary CTA if relevant.
+
+The supplied Virgo video is one reference for Sandra's presenter-led visual style. Do not turn it into a universal template.
 
 ## Rights and publishing record
-Record source file, rights evidence, permitted platforms/commercial use, transcript, clip timecodes, hook, pillar, original creative contribution, CTA, reviewer, approval, publication URL and metrics. Human review every asset before posting.
+
+Record source file, creator, rights evidence, permitted platforms/commercial use, organic vs paid scope, transcript, clip timecodes, hook, creator style, product association, CTA, reviewer, approval, publication URL and metrics. Human review every asset before posting.
 
 ## Cadence experiment
-Begin with one or two reviewed posts/day, not volume at any cost. Review after seven days: 3-second hold, average watch, completion, saves, shares, profile visits, link clicks and qualified leads by content ID.
+
+Start with a consistent, manageable cadence. Review after seven days: 3-second hold, average watch, completion, saves, shares, profile visits, store link clicks, product-page sessions and attributable orders/commission by creator and content ID.

@@ -1,188 +1,103 @@
 # Editorial design system and launch plan — La Tienda Lunar
 
-## Decision: assign each tool the job it is good at
+## Tool responsibilities
 
 ### Lovable
-Use Lovable for:
-- public brand website and sales pages;
-- product catalogue and individual product detail pages;
-- a polished interactive preview/sample reader for the Diario Lunar;
-- reusable brand tokens and consistent components across the website;
-- later, a lightweight internal content/product dashboard if there is a demonstrated need.
+Use for the public brand storefront, product pages, catalogue, link-in-bio destination and interactive previews of products. It can prototype the visual language, but the main PDF typesetting should use a reusable editorial layout/export pipeline.
 
-Do not treat Lovable as the primary 80-page PDF typesetting tool. It can help prototype visual language and show how the product should feel, but the final PDF needs a dedicated editorial layout/export pipeline.
-
-Current project: La Tienda Lunar, frontend-only and unpublished. Existing style tokens use parchment, burgundy/plum, antique brass and charcoal, with Cormorant Garamond display and DM Sans body typography. Preserve this foundation; improve composition and art direction rather than randomly changing colours.
+Current Lovable project is frontend-only and unpublished. Existing tokens use parchment, burgundy/plum, antique brass and charcoal, with Cormorant Garamond display and DM Sans body. Preserve this foundation while improving art direction and hierarchy.
 
 ### Editorial PDF production
-Recommended sequence:
-1. Define a design system for the publication.
-2. Design and approve three representative sample pages before formatting all 80 pages:
-   - cover / chapter opener;
-   - one Major Arcana reference page;
-   - one daily exercise / workbook page.
-3. Build 6–8 reusable page templates, not 80 unrelated compositions.
-4. Generate the full book through a controlled HTML/CSS print layout or another reusable editorial-typesetting pipeline; render and review after each iteration.
-5. Export accessible, selectable text with embedded fonts, PDF bookmarks/contents and sensible file size.
-6. Run a full 80-page preflight and visual review in a PDF renderer.
+1. Define a publication design system.
+2. Design and approve three representative pages: cover/chapter opener, Major Arcana reference, daily exercise.
+3. Build 6–8 reusable page templates.
+4. Generate the 80-page book through a structured HTML/CSS print layout or another controlled editorial workflow.
+5. Export selectable text, embedded fonts, bookmarks/contents and appropriate file size.
+6. Preflight all pages and visually review the full PDF.
 
-Figma can be used to design the visual system and approve the sample spreads. The final production source should be structured and reusable, not a collection of manual screenshots.
+Figma can be used to design and approve the visual system. Lovable can create an interactive preview or product page. Neither must be forced into the role of the full editorial typesetting engine if another workflow does that better.
 
 ## PDF art direction
 
-### Desired positioning
-A premium-feeling but accessible learning workbook. Think editorial field guide / modern esoteric study journal, not an office document and not a children's activity book.
+Desired positioning: premium-feeling but accessible educational field guide / modern esoteric study journal, not an office document or children's activity book.
 
-### Visual hierarchy
-- Display serif: Cormorant Garamond (or approved alternative) for cover, section title and Major Arcana names.
-- Body sans: DM Sans for instructions and educational copy.
-- Accent serif/italic sparingly for reflection prompts or quotations.
-- Restrained palette: warm parchment, deep burgundy/plum, antique brass, charcoal. Use gold for hierarchy and emphasis, not to outline every box.
-- Strong type scale, generous margins, readable line length and consistent grid.
-- Distinctive chapter openers and section numbering.
-- Use original or properly licensed card-inspired illustrations, celestial diagrams, suit symbols, line art and small visual explainers. Avoid unlicensed Rider-Waite or third-party deck scans/art.
-- A consistent footer with page number, section and brand.
+- Display serif for cover, section titles and card names.
+- DM Sans (or another approved readable sans) for body and instructions.
+- Warm parchment, deep burgundy/plum, antique brass and charcoal; use gold selectively.
+- Strong type scale, generous margins, readable line length and editorial grid.
+- Distinct chapter openers and section numbers.
+- Original or properly licensed tarot-inspired illustrations, celestial diagrams and suit symbols; do not use unlicensed deck scans or artwork.
+- Consistent footer with page number and brand.
+- Different templates for cover, chapter opener, educational spread, Major Arcana profile, Minor Arcana reference, daily exercise and weekly review.
 
-### Page templates
-1. Cover — one strong visual, title, subtitle and edition.
-2. Welcome / route map — short welcome, how to use and learning outcomes.
-3. Chapter opener — large number, title, short introduction and original illustration.
-4. Educational spread — one strong idea, diagram/annotated example, practical takeaway.
-5. Major Arcana profile — original card-inspired visual, core theme, common associations, constructive expression, caution, reflection question and everyday application.
-6. Minor Arcana / suit reference — clear visual structure, suit symbol and concise reference table.
-7. Exercise / daily page — objective, short teaching, prompt, ample writing space, tiny daily action.
-8. Weekly review / worksheet — synthesis, progress and next week's intention.
+Avoid repeated generic boxes, unnecessary borders, large decorative emptiness, tiny text and unrelated stock imagery.
 
-### What to avoid
-- Repeating the same header plus several identical rounded boxes on nearly every page.
-- Large empty areas that make pages feel unfinished unless they are intentional writing space.
-- Too many borders, nested boxes or competing accent colours.
-- Tiny body text and large dense paragraphs.
-- Generic stock mockups, unlicensed tarot artwork or ornamental assets unrelated to the page's teaching.
+## Commercial model
 
-## First product: Diario Lunar
+The content creators generate traffic in their own styles. The store sells products. Do not make personal readings by Sandra the default first product or treat the creators as a multi-reader team.
 
-- Working name: Diario Lunar: Tarot desde cero en 30 días.
-- Current version: 80-page Spanish PDF, educational content draft.
-- Main buyer: beginner / curious learner.
-- Learning outcome: understand the 78-card deck, identify major symbols and common associations, formulate better questions, try simple spreads and keep a guided reflective practice.
-- The 22 Major Arcana now have individual reference pages. This is an important feature to demonstrate in sales content.
-- Status remains PROTOTYPE until an experienced reader reviews card associations/spreads and a Spanish editor proofreads the full text.
+### First own digital product
+Diario Lunar: Tarot desde cero en 30 días — 80-page Spanish educational PDF. Status is prototype until tarot expert review, Spanish proofreading, design approval, price and checkout/delivery are completed.
 
-## Pre-launch products and offers
+### Affiliate product selection
+Curate a small set of 3–5 decks, journals, books and accessories after program approval, product/supplier verification, target-country availability, returns and link tracking. Etsy is conditional, not the only option.
 
-### A. First live service
-Finalize one clear personal reading with Sandra:
-- exact scope and what question/topic is accepted;
-- method/spread and deliverable;
-- audio or written format;
-- realistic delivery deadline and weekly capacity;
-- final price and customer currency;
-- reader compensation and contribution margin;
-- cancellation/refund policy;
-- real checkout route and countries supported.
+## Content and traffic
 
-### B. First digital product
-Finalize Diario Lunar:
-- approved PDF design;
-- expert review and Spanish proofread;
-- cover and actual page previews;
-- final price, fee and margin;
-- checkout and automatic download;
-- purchase, delivery and refund test.
+- Sandra: presenter-led in her own style.
+- Irish Gypsy: presenter-led in her own style.
+- Pachatarotspiritual: hands/cards in its own style.
+- Use the Virgo video as one presenter-led reference, not a universal template.
+- Keep OpusClip + CapCut as the manual baseline; editing is not currently a severe bottleneck.
+- Use discovery/education, natural product bridges and selected direct product demos. Not every video needs a hard CTA.
 
-### C. Affiliate products
-Etsy remains conditional:
-- obtain written eligibility decision for tarot/spirituality content before relying on Creator Collective;
-- do not use affiliate links before approval and tracking setup;
-- curate 20 candidates, then start with a maximum of 3–5 reviewed products;
-- verify current availability, seller, target-country shipping, returns, commission, media usage rights and product claims.
-Affiliate catalogue is not a blocker for the first launch. Own reading + own PDF can launch first.
+## Link-in-bio storefront
 
-## Content production before launch
+Use one canonical destination across Facebook, Instagram and TikTok:
+1. Diario Lunar (once purchasable).
+2. Product selection (only verified, available products).
+3. Contact/support.
 
-### Initial batch
-Six original scripts are documented in docs/20-first-content-batch.md.
-Use the supplied Virgo video as the style control for:
-- top zodiac banner;
-- presenter/card area;
-- phrase-level speech captions;
-- lower CTA zone;
-- visual rhythm and mobile safe areas.
-
-Use OpusClip + CapCut as the manual baseline. The founder says editing time is manageable. Do not install a new editor or build automation until six human-approved videos have been produced and the manual effort has been measured.
-
-### Rights and source gate
-- Sandra: use only within documented content and commercial rights.
-- Irish Gypsy and Pachatarotspiritual: candidate sources/formats only. Confirm rightsholder and written editing/commercial permissions before using source videos, name, image or voice.
-- If permission is absent, create original presenter or hands/cards footage inspired by the structure, not reposted clips.
-
-### Quality gate for each post
-- source owner, platform and commercial rights verified;
-- transcript reflects actual Spanish speech;
-- captions synchronized and proofread;
-- no misrepresented meaning or cut out-of-context statement;
-- one primary CTA;
-- real offer/product and working link;
-- complete export reviewed on a phone;
-- post ID, URL and metrics recorded.
-
-## Link-in-bio / profile conversion setup
-
-One canonical destination should be used across Facebook, Instagram and TikTok:
-- website home / profile landing page;
-- direct Lecturas section or page;
-- direct Diario Lunar product page;
-- Tienda / Selección Lunar only when the items listed are actually available;
-- WhatsApp support as a secondary option.
-
-Avoid a cluttered link hub with empty or coming-soon products. The first live menu can be:
-1. Diario Lunar — digital guide (when checkout and delivery are tested);
-2. Lectura personal con Sandra (when offer and payment are tested);
-3. Contacto / WhatsApp.
-
-Pin three social posts:
-1. Conoce La Tienda Lunar.
-2. Cómo funciona una lectura personal.
-3. Conoce el Diario Lunar / muestra real del producto.
-
-The third post only goes live when the PDF and checkout are purchasable.
+Personal readings are not a default link-in-bio item unless the founder separately approves this line.
 
 ## End-to-end launch checklist
 
 ### Brand / site
-- [ ] Name/domain/social-handle clearance decided.
-- [ ] Lovable design system and mobile layout polished.
-- [ ] Real brand bio, support contact and legal pages inserted.
-- [ ] Every visible offer/product has a working destination.
-- [ ] Site and individual product pages checked on mobile and desktop.
+- [ ] Brand/domain/social-handle decision completed.
+- [ ] Lovable storefront design and responsive layout polished.
+- [ ] Real product pages, support, terms and privacy links supplied.
+- [ ] Every visible product has a working destination.
+- [ ] Mobile and desktop checks completed.
 
 ### Product / payment
-- [ ] Sandra approves reading content, scope, price and capacity.
-- [ ] Diario Lunar gets expert and Spanish editorial sign-off.
-- [ ] Final PDF visual preflight completed.
-- [ ] Product price and net margin checked by country.
-- [ ] Checkout succeeds in each launch market.
-- [ ] Digital file is delivered after verified payment.
-- [ ] Service orders are assigned only after verified payment.
-- [ ] Refund/support process tested.
+- [ ] Diario Lunar reviewed by an experienced tarot reviewer.
+- [ ] Spanish proofread completed.
+- [ ] Final PDF visual preflight and cover approved.
+- [ ] Price and net contribution reviewed.
+- [ ] Checkout and instant delivery tested in launch markets.
+- [ ] Refund and support process tested.
+- [ ] Affiliate products separately approved, available and tracked.
 
 ### Content / profile
-- [ ] Six initial videos edited and approved.
-- [ ] Three to five posts queued/published with URLs recorded.
-- [ ] Profiles use the correct brand identity and one canonical link.
-- [ ] Pinned posts updated.
-- [ ] Product demo shows real pages and accurately describes the deliverable.
+- [ ] Usage terms agreed with all three content creators.
+- [ ] Representative style profile documented for each creator.
+- [ ] Six initial videos reviewed and ready, retaining each creator's own style.
+- [ ] Three to five posts queued/published with URL and content ID.
+- [ ] Profiles use consistent brand identity and one canonical store link.
+- [ ] Pinned posts explain brand, creator content universe and first available product.
+- [ ] Product demo shows real product contents accurately.
 
 ### Measurement
-- [ ] UTMs or content IDs recorded.
-- [ ] Views, retention, profile visits, link clicks, leads, checkouts and sales tracked.
-- [ ] Paid traffic held until organic content, checkout and fulfillment path work.
-- [ ] First 10 verified paid orders used to review support, delivery and contribution margin.
+- [ ] Creator and content IDs recorded.
+- [ ] Views, retention, profile visits, store clicks and product sessions tracked.
+- [ ] Own sales and affiliate commissions reported separately.
+- [ ] Paid promotion held until product, link, availability and checkout are validated.
+- [ ] First 10 own-product orders reviewed for delivery, refunds and contribution.
 
-## Immediate next decisions required from the founder
+## Immediate founder decisions
 
-1. Ask Sandra to review and annotate the 80-page educational content, especially card meanings and spread instructions.
-2. Confirm whether the first Spanish edition should use neutral international Spanish (recommended) or Spain-specific vocabulary.
-3. Confirm the first launch offer is the one-question reading with Sandra plus Diario Lunar as the low-ticket digital product.
-4. Approve the design direction after viewing three sample page templates, before the full book is typeset.
+1. Confirm creator delivery cadence and usage rights for each of the three content styles.
+2. Ask an experienced tarot reviewer to validate Diario Lunar; do not presume a creator is available for that role.
+3. Confirm neutral international Spanish for the first edition.
+4. Approve the three sample editorial page designs before typesetting all 80 pages.
+5. Approve Diario Lunar and a small affiliate shortlist as the first product selection.

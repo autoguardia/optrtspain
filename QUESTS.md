@@ -15,7 +15,7 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q04 | Build central product storefront | Founder + Lovable | TODO | Mobile storefront with product pages, correct prices, real availability, support and valid product destinations. |
 | Q05 | Validate product checkout and fulfillment | Founder + commerce | TODO | Own PDF purchase verified and file delivered; affiliate destination, tracking and terms checked for each promoted item. |
 | Q06 | Activate product and content tracking | Founder / analytics | TODO | Creator/content ID, profile visits, store clicks, product views, own purchases and affiliate commission tracked. |
-| Q07 | Build first content batch across three creators | Editorial owner | IN PROGRESS | Six human-reviewed videos/briefs across Sandra, Irish Gypsy and Pachatarotspiritual styles; rights, captions, product fit and CTA recorded. |
+| Q07 | Build first content batch across three creators | Editorial owner | IN PROGRESS | Six human-reviewed videos/briefs across Sandra, Irish Gypsy and Pachatarotspiritual styles; captions, product fit and CTA recorded. |
 | Q08 | Publish social pilot | Editorial owner | TODO | First three or more approved posts published across relevant channels with URLs, dates and content IDs. |
 | Q09 | Complete link-in-bio path | Founder + Lovable | TODO | One canonical mobile destination links only to available products, with product-specific pages. |
 | Q10 | Launch product demonstration content | Content + commerce | TODO | Real Diario Lunar pages and/or validated products demonstrated accurately; destination checkout is working. |
@@ -27,10 +27,10 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q11 | Automate measured content bottlenecks | Engineering + editorial | TODO | Only after manual baseline; candidate proves saved time or more approved output without erasing creator-native style. |
 | Q12 | Reach first 10 verified own-product orders | Founder + team | TODO | Ten verified sales and completed file deliveries; refunds, support and contribution reviewed. Affiliate sales/commissions reported separately. |
 | Q13 | Validate Diario Lunar low-ticket economics | Founder + commerce | TODO | Product page, price and country conversion tested; net contribution and refund/support rates measured. |
-| Q14 | Curate first 3–5 affiliate products | Founder + commerce | TODO | Programme approval, real product, territory, commission, link, shipping/returns, content rights and disclosure verified. |
+| Q14 | Curate first 3–5 affiliate products | Founder + commerce | TODO | Programme approval, real product, territory, commission, link, shipping/returns and disclosure verified. |
 | Q15 | Rebrand and align social profiles | Founder + content | TODO | Brand name, avatar, cover, bio, category, pinned posts and central link consistent across active profiles. |
 | Q16 | Prepare country-aware distribution | Founder + media | TODO | Organic channel fit and paid platform policy/checkout eligibility checked for each target market before budget. |
-| Q17 | Formalize the three creator collaborations | Founder + creators | TODO | Content deliverables, ownership, editing, organic distribution, paid usage, term, fees/attribution and takedown rights documented separately. |
+| Q17 | Formalize the three creator collaborations | Founder + creators | TODO | Content deliverables, platform, schedule, fees and attribution agreed separately. |
 | Q18 | Compare creator styles and content formats | Content owner | IN PROGRESS | Multiple posts per creator measured by retention, shares, profile visits, store visits and product conversion; no conclusion from a single post. |
 | Q19 | Confirm Etsy Creator Collective eligibility | Founder | TODO | Written category approval and actual account approval obtained before using Etsy affiliate links. |
 | Q20 | Expand affiliate research | Content + founder | TODO | 20 candidates screened; start with 3–5 validated items only. |

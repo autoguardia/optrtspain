@@ -5,7 +5,9 @@
 **Working title:** Diario Lunar: Tarot desde cero en 30 días.  
 **Audience:** beginners and curious learners.  
 **Format:** 80-page Spanish A4 PDF.  
-**Status:** educational prototype; content, deck system, design and commercial gates remain open.
+**Status:** educational prototype; content, exact deck edition, design and commercial gates remain open.
+
+**Recommended system for Edition 1:** Tarot de Marseille as the primary reference. The two Marseille/Conver study sources (Davide Urbani and Yoav Ben-Dov) now provide a stronger foundation than the single Thoth/Crowley-Harris reference. Final confirmation of the exact Marseille deck/edition and visual reference remains open.
 
 This is a beginner workbook, not a complete encyclopaedia of all 78 cards and not a therapeutic programme.
 
@@ -13,10 +15,10 @@ This is a beginner workbook, not a complete encyclopaedia of all 78 cards and no
 
 The source study is recorded in `docs/25-comparative-tarot-study-notes.md`.
 
-- Davide Urbani's Compendio is anchored in a Tarot de Marseille / Conver tradition and emphasizes visual symbolism, numbers, colours, relationships between cards, and progressive exercises.
+- Davide Urbani's Compendio and Yoav Ben-Dov's O Tarô de Marselha Revelado are both anchored in Marseille/Conver study. Ben-Dov adds a strong open-reading method: image-led interpretation, reading the complete spread before assigning individual card roles, and a simple three-Major-Arcana practice.
 - Veet Pramad's Formação em Tarot Terapêutico is based on the Tarot de Thoth / Crowley-Harris tradition and uses a particular self-knowledge framework and its own card names/correspondences.
 
-These systems must not be mixed as though they were one universal standard. Before final card pages and illustrations, select one main deck/system or explicitly position the workbook as comparative and deck-aware.
+Use Marseille as the Edition 1 learning path, subject to founder approval of the exact deck/edition. Keep Thoth/Crowley-Harris as a separately identified comparison only; do not mix its names or correspondences into Marseille profiles. See docs/29 for the new source synthesis.
 
 ## Learning outcomes
 
@@ -63,7 +65,7 @@ Do not take card prose, symbols, correspondences or imagery directly from the up
 2. Describe the central figure/action and direction.
 3. Write a personal association and label it as personal.
 4. Connect the card with the question and spread position.
-5. Write a possible interpretation and an open question; don't turn a card into proof or instruction.
+5. In a three-card practice, observe the complete arrangement before deciding what each card contributes; then write a possible interpretation and an open question. Don't turn a card into proof or instruction.
 
 ## Responsible framing
 
@@ -75,7 +77,7 @@ The two uploaded works carry copyright notices; the Compendio also identifies th
 
 ## Review and sales gates
 
-- [ ] Founder confirms deck/system for the first edition.
+- [ ] Founder confirms the Marseille system and exact deck/edition for the first edition.
 - [ ] Experienced Tarot reviewer validates system-specific meanings and terminology.
 - [ ] Spanish proofread completed.
 - [ ] Three sample page designs approved before full layout.

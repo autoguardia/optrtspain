@@ -4,7 +4,7 @@
 Build a fast, mobile-first Spanish landing/catalog that routes social traffic into a clear next step. First release sells personalized readings and introduces the brand as a trusted destination for content, services and products. Do not build a custom payment processor or full CRM.
 
 ## Brand
-Name: La Tienda Lunar. Descriptor (working): Tarot, astrología, lecturas personales y productos para el autoconocimiento. Tagline: Un universo de símbolos por descubrir. Visual: contemporary editorial mysticism inspired by a welcoming lunar shop/tent. Palette: #19171D, #F3EEE5, #B58A61, #51404E, #82877D. Symbol: minimal arched doorway/tent entrance with small star or lantern.
+Name: La Tienda Lunar. Descriptor (working): Tarot, astrología, lecturas personales y productos para el autoconocimiento. Tagline: Un universo de símbolos por descubrir. Visual: contemporary, trustworthy mystical atmosphere inspired by a welcoming lunar shop/tent. Palette: #19171D, #F3EEE5, #B58A61, #51404E, #82877D. Symbol: minimal arched doorway/tent entrance with small star or lantern.
 
 ## Sections
 1. Header: wordmark, Lecturas, Biblioteca, Cómo funciona, FAQ; CTA "Ver lecturas".
@@ -19,7 +19,7 @@ Name: La Tienda Lunar. Descriptor (working): Tarot, astrología, lecturas person
 
 ## Spanish copy
 Hero: **Entra con una pregunta. Explora una nueva perspectiva.**
-Subhead: "Lecturas personales, recursos digitales y contenido editorial para explorar el tarot, la astrología y el autoconocimiento."
+Subhead: "Lecturas personales, recursos digitales y productos seleccionados para explorar el tarot, la astrología y el autoconocimiento."
 Trust: "Las lecturas personalizadas son realizadas por la profesional indicada en cada oferta. Antes de comprar, conocerás qué incluye, cómo se entrega y cuánto cuesta."
 
 ## Editable config

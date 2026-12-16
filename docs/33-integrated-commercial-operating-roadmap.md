@@ -121,6 +121,24 @@ Recheck pricing, commercial rights, Spanish voice quality, export resolution, av
 - AI characters are brand presenters, not actual Tarot experts or testimonial customers. Do not claim they personally used a product or performed a real reading.
 - Human approval remains required for claims, wording, product representation, disclosure and exports.
 
+## Backlog de experiência — entrada imersiva na tenda
+
+**Ideia aprovada para explorar futuramente; não faz parte da entrega atual da loja.**
+
+Criar uma experiência animada de entrada na La Tienda Lunar, como se a pessoa atravessasse a entrada de uma tenda mágica e chegasse ao interior da loja.
+
+Direção de experiência:
+- Uma única sequência contínua e cinematográfica, não uma navegação tela por tela, slideshow ou tutorial.
+- A cortina/entrada se abre, a luz quente da lanterna aparece e a pessoa é conduzida visualmente para dentro do universo da marca.
+- Transição termina no storefront real, mantendo o acesso aos produtos claro e imediato.
+- Preservar o visual já definido: veludo bordô, papel envelhecido, dourado antigo, luz de lanterna, símbolos lunares e atmosfera misteriosa, acolhedora e premium.
+- Pensar primeiro no mobile; animação leve, carregamento rápido e fallback estático.
+- Respeitar a preferência por movimento reduzido e oferecer uma forma de pular a animação; não tornar a entrada uma barreira para comprar ou navegar.
+
+Possível implementação futura: sequência via CSS/SVG e/ou animação otimizada (por exemplo, Lottie ou GSAP, conforme o protótipo e o custo de desempenho). A tecnologia só será escolhida depois de um protótipo.
+
+**Prioridade:** depois de finalizar a estrutura comercial, produto inicial, checkout e entrega. Agora é uma direção criativa registrada, não uma tarefa que deve interromper o lançamento.
+
 ## Founder-owned manual inputs
 
 - Supply new study books (one per hour limit) and identify priority subjects/product opportunities.

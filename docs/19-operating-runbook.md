@@ -16,6 +16,13 @@ Build a repeatable operation in which distinct Spanish-language tarot content st
 - **Affiliate catalog:** research candidates only. Start with 3–5 validated items, or omit the affiliate catalog from the first release.
 - **Audience:** Spanish-speaking markets; country-specific payment, shipping and product availability need validation.
 
+## Current production pulse
+
+- **13 cuts total from Sandra and Pachatarotspiritual** have been selected in OpusClip (founder update, 16 Dec 2026).
+- Next content step: bring the selected cuts into CapCut, apply the appropriate creator-specific treatment, review captions/framing/audio, export and log the finished assets.
+- These 13 are edited-source inventory, not published posts. Track exports and publication separately.
+- Content editing continues in parallel with the Diario Lunar product sprint.
+
 ## Priority order
 
 ### P0 — finish the first own product

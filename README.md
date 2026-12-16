@@ -110,7 +110,7 @@ See [QUESTS.md](QUESTS.md). A quest is complete only when acceptance criteria ar
 - `QUESTS.md` — prioritized RPG launch board.
 - `templates/` — safe blank CSV templates. Never put customer data in Git.
 
-## Definition of launchable
+## Current implementation checkpoint (16 Dec 2026)\n\n- Lovable project `La Tienda Lunar` created: https://lovable.dev/projects/0cba6aa3-3b55-4b88-af5c-8ac6b070713c\n- Frontend landing/catalog MVP built and agent-reported as tested at 360, 390, 430, 768 and 1280 px with no horizontal overflow. Six tests passed.\n- Project remains unpublished and frontend-only; no database, CRM, checkout or external integrations enabled.\n- Remaining launch configuration: legal/name clearance, offers/prices/reader/SLA, real checkout URLs, support contact, policies and a real Sandra image/bio if used.\n\n## Definition of launchable
 
 The operation is launchable only when:
 - name and visual direction are approved for public use;

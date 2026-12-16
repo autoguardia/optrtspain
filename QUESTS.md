@@ -38,6 +38,7 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q22 | Benchmark video automation | Editorial + engineering | TODO | Compare manual flow and candidates on equivalent footage; improve approved output/time and quality before adoption. |
 | Q25 | Redesign Diario Lunar editorial system | Founder + design | TODO | Approve representative pages and reusable templates; final PDF has strong typography, clear diagrams, original/cleared visuals and full-page QA. |
 | Q30 | Select and validate Tarot deck system | Founder + Tarot reviewer | TODO | Select one primary deck/system for the beginner guide or approve an explicitly comparative structure; names, imagery and interpretations remain consistent throughout. |
+| Q31 | Implement copyright-safe curation rules | Editorial owner | IN PROGRESS | Mathie: link/native share only; all creator content categorized as original, licensed, native-shared, editorial commentary or no-reuse; rights and platform originality reviewed separately. |
 | Q26 | Produce and publish six-video starter batch | Editorial owner | IN PROGRESS | Creator-native videos recorded/received, edited as needed, reviewed, exported and queued with objectives/CTAs. |
 | Q28 | Prepare profile conversion hub | Founder + Lovable | TODO | One canonical storefront destination; mobile QA; all product pages, support and policies are real. |
 | Q29 | Complete launch rehearsal | Founder + team | TODO | Product checkout/download, affiliate links, profile links, content publication and support tested end-to-end. |

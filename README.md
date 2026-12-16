@@ -99,6 +99,7 @@ A creator is not automatically a reader or a person responsible for product fulf
 - `docs/24-content-creator-commerce-model.md` — current source of truth for creators and commerce.
 - `docs/25-comparative-tarot-study-notes.md` — original synthesis of the two user-provided study references, deck-system distinctions and copyright boundaries.
 - `docs/26-creator-partner-screening-tarot-de-mabel.md` — preliminary screening of @tarotmabel5; not a confirmed partnership.
+- `docs/27-copyright-safe-curation-policy.md` — green/amber/red content-use lanes and Mathie-specific decision.
 - `QUESTS.md` — prioritized launch board.
 - `templates/` — blank tracking schemas only. Customer data stays outside Git.
 

@@ -1,6 +1,6 @@
 # Comparative study notes — tarot references for Diario Lunar
 
-**Purpose:** record an original learning synthesis from two user-provided study references. These notes are not a reproduction, translation or substitute for either book. Use them to improve the educational design of La Tienda Lunar's own beginner product.
+**Purpose:** record an original learning synthesis from three user-provided study references. These notes are not a reproduction, translation or substitute for either book. Use them to improve the educational design of La Tienda Lunar's own beginner product.
 
 ## Source A — Davide Urbani, Compendio di Tarologia
 
@@ -38,17 +38,21 @@ This volume is explicitly based on the Tarot de Thoth / Crowley-Harris tradition
 - The book's “Tarot Terapêutico” is the author's particular framework. Diario Lunar should not claim to provide therapy, diagnose trauma, treat mental-health conditions or reproduce clinical practice.
 - Avoid presenting author-specific claims about childhood, trauma, flowers, astrology, Kabbalah or psychological structures as established facts or necessary for a beginner.
 
+## Source C — Yoav Ben-Dov, O Tarô de Marselha Revelado
+
+This book is specifically focused on Tarot de Marseille and the author's CBD Tarot de Marseille restoration of the Conver tradition. It contributes the “open reading” method, three-card Major Arcana practice, attention to the complete spread and image-led interpretation. See `docs/29-source-study-yoav-ben-dov-marseille.md` for the source-by-source study note and page guide.
+
 ## Critical comparison — do not merge systems carelessly
 
 | Topic | Compendio di Tarologia | Formação em Tarot Terapêutico |
 |---|---|---|
-| Main deck tradition | Tarot de Marseille / Conver | Tarot de Thoth / Crowley-Harris |
-| Learning emphasis | Visual symbol analysis, number/colour, card relationships, 3-card linear sentence | Major Arcana as a developmental journey, self-knowledge lens and a specialized 10-position method |
+| Main deck tradition | Tarot de Marseille / Conver (two references: Urbani and Ben-Dov) | Tarot de Thoth / Crowley-Harris |
+| Learning emphasis | Marseille visual symbolism, open reading, number/colour, card relationships and three-card practice | Major Arcana as a developmental journey, self-knowledge lens and a specialized 10-position method |
 | Minor Arcana | Detailed numbered-card and court-card study | Uses Thoth suit/court vocabulary and correspondences |
 | Reading stance | Dynamic relationships between cards and present-focused question work | Strong emphasis on agency and internal reflection |
 | Main caution | Author-specific Marseille codes must not be universalized | Thoth-specific names/correspondences and therapeutic claims must not be generalized |
 
-**Design implication:** before finalizing the card meanings and visual examples, choose one clearly named reference deck/system for the core beginner guide, or explicitly design a comparative/deck-neutral guide. Never blend Marselha, Thoth and Rider-Waite-Smith correspondences into a single “correct” meaning.
+**Design implication:** Marseille/Conver is now the recommended primary system for Edition 1, subject to the founder confirming the exact deck/edition. The two Marseille sources provide stronger source coverage for that choice than the single Thoth reference. Do not merge the systems as if they were one. Never blend Marselha, Thoth and Rider-Waite-Smith correspondences into a single “correct” meaning.
 
 ## Recommended learning design for Diario Lunar
 

@@ -106,6 +106,8 @@ A creator is not automatically a reader or a person responsible for product fulf
 
 ## Current state
 
+- **Content inventory (founder-reported, 16 Dec 2026): 13 cuts total from Sandra and Pachatarotspiritual are selected in OpusClip. They are prepared for CapCut editing/export and are not yet counted as published posts.**
+
 - Lovable project La Tienda Lunar exists, frontend-only and unpublished.
 - The 80-page Diario Lunar exists as an educational prototype; redesign and expert/editorial review are still required.
 - Six video briefs/scripts exist and need aligning to the selected mix of presenter-led and hands/cards styles, then recording/source delivery, QA and publication.

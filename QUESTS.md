@@ -11,7 +11,7 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q00 | Establish independent command center | Founder + AI | DONE | Dedicated repository, no Blany code, secrets or customer data reused. |
 | Q01 | Clear La Tienda Lunar name | Founder | IN PROGRESS | Similar marks, domains and social handles reviewed; relevant registrations checked before permanent public use. |
 | Q02 | Approve brand identity | Founder + design | IN PROGRESS | Final avatar, cover, crop, bio, templates and storefront direction approved. |
-| Q03 | Finalize first own digital product | Founder + editorial/design | IN PROGRESS | Diario Lunar content, design, expert review, Spanish proofread, price, terms and downloadable file approved. |
+| Q03 | Finalize first own digital product | Founder + editorial/design | IN PROGRESS | Diario Lunar positioning, content, deck system, design, review, Spanish proofread, price, terms and downloadable file approved. |
 | Q04 | Build central product storefront | Founder + Lovable | TODO | Mobile storefront with product pages, correct prices, real availability, support and valid product destinations. |
 | Q05 | Validate product checkout and fulfillment | Founder + commerce | TODO | Own PDF purchase verified and file delivered; affiliate destination, tracking and terms checked for each promoted item. |
 | Q06 | Activate product and content tracking | Founder / analytics | TODO | Creator/content ID, profile visits, store clicks, product views, own purchases and affiliate commission tracked. |
@@ -21,6 +21,8 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q10 | Launch product demonstration content | Content + commerce | TODO | Real Diario Lunar pages and/or validated products demonstrated accurately; destination checkout is working. |
 
 ## Current execution note
+
+Product positioning and the themed-journal portfolio strategy are documented in docs/31-product-positioning-portfolio-conversion-strategy.md. The first offer must distinguish the beginner Tarot-learning job from future theme-led reflection journals.
 
 The founder reports 13 total selected cuts from Sandra and Pachatarotspiritual in OpusClip. They are awaiting CapCut editing/export; this is progress on Q07/Q26, not a completed/published batch. Product development proceeds in parallel.
 
@@ -41,7 +43,7 @@ The founder reports 13 total selected cuts from Sandra and Pachatarotspiritual i
 | Q21 | Document Virgo presenter reference | Editorial owner | IN PROGRESS | Analyze its structure as one presenter-led style; don't apply the template to hands-only or other presenters automatically. |
 | Q22 | Benchmark video automation | Editorial + engineering | TODO | Compare manual flow and candidates on equivalent footage; improve approved output/time and quality before adoption. |
 | Q25 | Redesign Diario Lunar editorial system | Founder + design | TODO | Approve representative pages and reusable templates; final PDF has strong typography, clear diagrams, original/cleared visuals and full-page QA. |
-| Q30 | Confirm Marseille deck reference for Diario Lunar | Founder + Tarot reviewer | IN PROGRESS | Marseille/Conver recommended as Edition 1 system based on Urbani + Ben-Dov; founder confirms exact deck/edition and terminology before final card pages. |
+| Q30 | Decide RWS vs Marseille deck for Diario Lunar | Founder + Tarot reviewer | IN PROGRESS | Existing 80-page draft uses RWS; Marseille has two study sources but requires system-specific rewrite. Founder confirms one consistent system and exact deck/edition before final card pages. |
 | Q26 | Produce and publish six-video starter batch | Editorial owner | IN PROGRESS | Creator-native videos recorded/received, edited as needed, reviewed, exported and queued with objectives/CTAs. |
 | Q28 | Prepare profile conversion hub | Founder + Lovable | TODO | One canonical storefront destination; mobile QA; all product pages, support and policies are real. |
 | Q29 | Complete launch rehearsal | Founder + team | TODO | Product checkout/download, affiliate links, profile links, content publication and support tested end-to-end. |

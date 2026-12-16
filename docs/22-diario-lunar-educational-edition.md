@@ -7,7 +7,7 @@
 **Format:** 80-page Spanish A4 PDF.  
 **Status:** educational prototype; content, exact deck edition, design and commercial gates remain open.
 
-**Recommended system for Edition 1:** Tarot de Marseille as the primary reference. The two Marseille/Conver study sources (Davide Urbani and Yoav Ben-Dov) now provide a stronger foundation than the single Thoth/Crowley-Harris reference. Final confirmation of the exact Marseille deck/edition and visual reference remains open.
+**Deck system decision: OPEN.** The current 80-page PDF is explicitly written around Rider–Waite–Smith conventions (page 5 and Major Arcana profiles, pp. 17–38). The new Yoav Ben-Dov source is specific to Marseille/Conver. Do not label the current draft as Marseille. Decide whether Edition 1 remains RWS (lower rewrite cost) or is rebuilt for Marseille (more distinctive visual-learning route).
 
 This is a beginner workbook, not a complete encyclopaedia of all 78 cards and not a therapeutic programme.
 
@@ -15,10 +15,10 @@ This is a beginner workbook, not a complete encyclopaedia of all 78 cards and no
 
 The source study is recorded in `docs/25-comparative-tarot-study-notes.md`.
 
-- Davide Urbani's Compendio and Yoav Ben-Dov's O Tarô de Marselha Revelado are both anchored in Marseille/Conver study. Ben-Dov adds a strong open-reading method: image-led interpretation, reading the complete spread before assigning individual card roles, and a simple three-Major-Arcana practice.
+- Davide Urbani's Compendio and Yoav Ben-Dov's O Tarô de Marselha Revelado are anchored in Marseille/Conver study. Ben-Dov adds open reading and a three-Major-Arcana practice. Veet Pramad is based on Thoth/Crowley-Harris. The current product draft, however, uses RWS conventions; system-specific content must stay separate.
 - Veet Pramad's Formação em Tarot Terapêutico is based on the Tarot de Thoth / Crowley-Harris tradition and uses a particular self-knowledge framework and its own card names/correspondences.
 
-Use Marseille as the Edition 1 learning path, subject to founder approval of the exact deck/edition. Keep Thoth/Crowley-Harris as a separately identified comparison only; do not mix its names or correspondences into Marseille profiles. See docs/29 for the new source synthesis.
+Choose either RWS (preserving most of the current deck-specific text) or Marseille (rewriting card profiles and teaching Marseille pip-card visual literacy). Keep Thoth/Crowley-Harris separate as a comparison only. See docs/29 and docs/31.
 
 ## Learning outcomes
 
@@ -77,7 +77,7 @@ The two uploaded works carry copyright notices; the Compendio also identifies th
 
 ## Review and sales gates
 
-- [ ] Founder confirms the Marseille system and exact deck/edition for the first edition.
+- [ ] Founder confirms RWS or Marseille and the exact deck/edition for the first edition.
 - [ ] Experienced Tarot reviewer validates system-specific meanings and terminology.
 - [ ] Spanish proofread completed.
 - [ ] Three sample page designs approved before full layout.

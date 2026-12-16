@@ -6,11 +6,11 @@ The founder selected **La Tienda Lunar** on 16 December 2026. This is the chosen
 An initial public search surfaced a business with the exact name in General La Madrid, Argentina, listed in clothing and accessories: https://puntoclick.com.ar/empresa/la-tienda-lunar. This is not proof of trademark ownership or a direct category conflict, but it should be reviewed because Argentina is a meaningful audience market.
 
 ## Positioning
-**La Tienda Lunar is a Spanish-language digital editorial house for tarot, astrology, symbolic practices, self-reflection and carefully selected products.**
+**La Tienda Lunar is a Spanish-language brand and digital destination for tarot, astrology, personalized readings, self-reflection resources and carefully selected digital and physical products.**
 
-The metaphor is an inviting, atmospheric lunar shop/tent: warm light, textiles, books, cards, symbols and useful things to explore. It is not a fake personal profile and not merely a tarot appointment page.
+The metaphor is an inviting, atmospheric lunar shop/tent: warm light, textiles, books, cards, symbols and useful things to explore. The business category is intentionally broad: a trustworthy brand that brings together content, services and products. It is not a fake personal profile and not merely a tarot appointment page.
 
-**Descriptor:** Editorial de tarot, astrología y autoconocimiento.  
+**Descriptor (working):** Tarot, astrología, lecturas personales y productos para el autoconocimiento.  
 **Promise:** Un universo de símbolos por descubrir.  
 **Supporting line:** Entra con una pregunta. Explora una nueva perspectiva.
 
@@ -18,7 +18,7 @@ The metaphor is an inviting, atmospheric lunar shop/tent: warm light, textiles, 
 Founder-provided Facebook insights: Mexico 33.9%, Argentina 16.9%, Colombia 11.3%, Spain 8.7%. Use neutral Latin American Spanish as a base; adapt currency, payment options and vocabulary by country.
 
 ## Personality and voice
-Editorial, warm, curious, intimate and thoughtful. Mystical but not kitsch. Persuasive without fear, coercion or guaranteed predictions. Explain concrete deliverables; do not fabricate urgency, testimonials or supernatural certainty.
+Trustworthy, warm, curious, intimate and thoughtful, with polished presentation and clear commercial information. Mystical but not kitsch. Persuasive without fear, coercion or guaranteed predictions. Explain concrete deliverables; do not fabricate urgency, testimonials or supernatural certainty.
 
 ## Visual identity
 - Ink charcoal #19171D
@@ -30,12 +30,14 @@ Editorial, warm, curious, intimate and thoughtful. Mystical but not kitsch. Pers
 
 Symbol: minimal arched doorway/tent entrance with a small star or lantern inside. Avoid generic zodiac wheels, crystal-ball clip-art and excessive moon crescents.
 
+Brand category: do not force the label publisher, editorial house or bookstore. The brand may sell services, digital products, affiliate products and physical goods under one coherent customer experience.
+
 Typography: expressive editorial serif for wordmark/headlines; highly legible sans-serif for body, captions and checkout. Verify commercial font licenses.
 
 Art direction: warm lantern light, velvet/woven textures, antique paper, old books, card spreads, wood, brass objects and clean editorial still lifes.
 
 ## Brand architecture
-- La Tienda Lunar Editorial: explainers, videos and articles.
+- La Tienda Lunar Contenido: explainers, videos and useful articles.
 - Lecturas personales: services performed by Sandra or another named collaborator.
 - Biblioteca Lunar: original journals, guides, audio and courses.
 - Tienda seleccionada: vetted affiliate books, decks, journals and creative materials.

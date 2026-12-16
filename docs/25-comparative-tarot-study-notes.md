@@ -52,7 +52,7 @@ This book is specifically focused on Tarot de Marseille and the author's CBD Tar
 | Reading stance | Dynamic relationships between cards and present-focused question work | Strong emphasis on agency and internal reflection |
 | Main caution | Author-specific Marseille codes must not be universalized | Thoth-specific names/correspondences and therapeutic claims must not be generalized |
 
-**Design implication:** Marseille/Conver is now the recommended primary system for Edition 1, subject to the founder confirming the exact deck/edition. The two Marseille sources provide stronger source coverage for that choice than the single Thoth reference. Do not merge the systems as if they were one. Never blend Marselha, Thoth and Rider-Waite-Smith correspondences into a single “correct” meaning.
+**Design implication:** the current 80-page product draft uses RWS conventions. Marseille/Conver now has two study references (Urbani and Ben-Dov), but choosing it requires rewriting system-specific content. Keep the first-edition decision open until the founder compares rewrite effort, audience familiarity and the decks actually used by the selected creators. Do not merge the systems as if they were one. Never blend Marselha, Thoth and Rider-Waite-Smith correspondences into a single “correct” meaning.
 
 ## Recommended learning design for Diario Lunar
 

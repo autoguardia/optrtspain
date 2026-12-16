@@ -33,7 +33,7 @@ The goal is not to turn every video into a hard advertisement. Content earns att
 - **Sandra:** presenter-led tarot / zodiac content in her own style.
 - **MUYCAPRI:** leading new presenter-format prospect; the founder likes the visual presentation.
 - **El Tarot de Laura:** preferred hands/cards prospect; the founder likes the no-face format.
-- **Pachatarotspiritual:** darker, macabre / suspense-led collective tarot in a hands-and-cards format; public channel description says she has no Facebook or Instagram and lists TikTok as her other social channel.
+- **Pachatarotspiritual:** darker, macabre / suspense-led collective tarot; her source videos are already vertical, so preserve her native framing, editing and visual identity instead of applying a La Tienda Lunar overlay template. Public channel description says she has no Facebook or Instagram and lists TikTok as her other social channel.
 
 Content collaboration does not automatically make someone a La Tienda Lunar reader, employee or service provider.
 

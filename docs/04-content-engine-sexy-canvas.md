@@ -6,7 +6,7 @@ Move from attention to a measurable next step: save/share, profile visit, produc
 ## Audience baseline (founder-provided)
 Reported Facebook period: 307,609 views, 21,007 interactions, 5,802 profile visits, +1,221 net followers; 74.1% discovery from Reels. Top displayed countries: Mexico 33.9%, Argentina 16.9%, Colombia 11.3%, Spain 8.7%. Reconfirm date window and content-level analytics.
 
-## Editorial pillars
+## Content pillars
 1. Sandra interpreta: authorized presenter clips with meaningful context.
 2. La Tienda Lunar explica: card meanings, tarot literacy, astrology and myths.
 3. Reflexiones: relatable questions and reflection prompts.
@@ -31,7 +31,7 @@ Use curiosity and emotional relevance without exploiting distress. No fake scarc
 1. Hook in first 1–2 seconds.
 2. One clear idea.
 3. Show relevant card/spread/presenter/graphic.
-4. Add meaningful editorial value beyond the source clip.
+4. Add meaningful original context and value beyond the source clip.
 5. One CTA.
 6. Branded end card if it does not slow the video.
 

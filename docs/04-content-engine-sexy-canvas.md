@@ -51,7 +51,7 @@ Use curiosity and emotional relevance without exploiting distress. No fake scarc
 6. Sandra invitation: explain her role and real reading format.
 
 ## Rights and publishing record
-Record source file, rights evidence, permitted platforms/commercial use, transcript, clip timecodes, hook, pillar, editorial contribution, CTA, reviewer, approval, publication URL and metrics. Human review every asset before posting.
+Record source file, rights evidence, permitted platforms/commercial use, transcript, clip timecodes, hook, pillar, original creative contribution, CTA, reviewer, approval, publication URL and metrics. Human review every asset before posting.
 
 ## Cadence experiment
 Begin with one or two reviewed posts/day, not volume at any cost. Review after seven days: 3-second hold, average watch, completion, saves, shares, profile visits, link clicks and qualified leads by content ID.

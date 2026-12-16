@@ -239,6 +239,35 @@ Do not set price from page count. Test perceived value and net contribution by m
 
 These are test ranges, not approved price decisions. Calculate final contribution after payment fees, taxes, FX, refunds and support costs.
 
+## 8A. Product access: a deck should not be a purchase barrier
+
+The product should be useful to a complete beginner who does not yet own a physical deck. This is a product-design and conversion decision, not an argument to remove the Rider–Waite–Smith system.
+
+### What comparable offers reveal
+
+- Angela Tarot separates a comprehensive RWS learning workbook (all 78 cards, spreads and examples) from a 28-day practice journal. It explicitly says the deck is not included and positions the PDFs as the learning/practice materials. Its workbook is 255 pages; the public page does not require a bundled physical deck. (Page published 24 Aug 2026.)  
+  Source: https://angelatarot.com/journal/learn-tarot-workbook-and-journal
+- Witchroom's beginner workbooks are short practice tools, 16 pages for a routine and 12 pages for questions/spreads. Its FAQ says a beginner starts with their deck's guidebook; the workbooks are not a complete 78-card dictionary, and the deck/guidebook are not included.  
+  Source: https://witchroom.com/tarot-for-beginners
+- Esoteric Witch explicitly offers a 15-page no-deck beginner resource, with tarot basics, three spreads and journal pages. This establishes that no-deck entry content is a real customer need, although this particular resource is free. Its paid 45-page workbook has a cheat sheet for all 78 cards, spreads and journal pages.  
+  Source: https://esotericwitch.com/free-resources/
+- Sibilana's Spanish RWS PDF guide targets complete beginners and includes all 78 cards, spreads and exercises. Its public page confirms RWS and a digital PDF format, but does not clearly specify whether a physical deck is required; do not overstate the comparison.  
+  Source: https://sibilana.com/guia-tarot
+
+### Product decision
+
+Keep Diario Lunar as a **beginner learning guide + guided practice workbook**, not merely a record book to use after buying cards. Include a dual route:
+- “Sin baraja”: foundations, visual observation, worked examples and guided practice cases contained in the product.
+- “Con tu baraja”: repeat the same learning method with the buyer's own RWS cards and independent draws.
+
+A no-deck route must be real, not just a line in the sales copy. At least three complete case studies (one-card, three-card and a multi-card connection) and a small visual practice library should be included using original or properly licensed RWS-compatible visuals.
+
+Do not advertise a complete included deck unless one is actually supplied. Do not imply that a learner can make independent random draws without physical or digital cards. The promise is that learning starts immediately, with no extra purchase.
+
+### Commercial implication
+
+This expands the addressable audience beyond people who already own a Tarot deck, but it also raises the editorial/visual quality bar. Use the no-deck path as a meaningful differentiator; do not increase the standalone price solely because of the phrase “no deck required”. Price is still supported by content depth, practice cases, design, editability, useful preview pages and the value of the full learning path.
+
 ## 9. Ethical persuasion and conversion principles
 
 Use the buyer's real motivation without exploiting vulnerability.

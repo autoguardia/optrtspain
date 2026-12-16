@@ -2,31 +2,22 @@
 
 ## Current source model
 
-Sandra, Irish Gypsy and Pachatarotspiritual are content creators / source identities for La Tienda Lunar's audience acquisition. They make videos in their own styles. The business goal is to generate relevant traffic and sell products through the La Tienda Lunar storefront.
+Sandra and Pachatarotspiritual are existing content sources. Current prospects are MUYCAPRI (presenter-led) and El Tarot de Laura (hands/cards). They make videos in their own styles. The business goal is to generate relevant traffic and sell products through the La Tienda Lunar storefront.
 
 Do not classify them as a multi-reader team, sales agents, employees or fulfilment providers unless there is a separate explicit agreement. Their content role does not imply a reader/service role.
 
 ## Creator style profiles
 
-| Creator | Format | Creative identity | Content opportunities |
+| Creator | Format | Current assessment | Content opportunities |
 |---|---|---|---|
-| Sandra | Presenter-led | Direct-to-camera tarot/zodiac videos in her own voice and editing rhythm | Sign-specific themes, card explanations, narrative readings, audience questions |
-| Irish Gypsy | Presenter-led | Similar broad category, distinct presenter voice and own approach | Sign readings, curiosity-led interpretations, personal style and repeatable series |
-| Pachatarotspiritual | Hands/cards/table | No-face, physical cards and hands-driven composition | Spreads, choose-a-card, close-ups, card meanings, deck/product demonstrations, ambient process |
+| Sandra | Presenter-led | Existing presenter identity; preserve her own voice and editing rhythm | Sign-specific themes, card explanations, narrative readings, audience questions |
+| MUYCAPRI | Presenter-led | Leading prospect; founder likes the visual presentation format | Presenter-led tarot, explainers, interactive readings and product demonstrations |
+| El Tarot de Laura | Hands/cards | Preferred no-face format; founder likes the focus on cards and hands | Pick-a-card, card reveals, readings, spreads and deck demonstrations |
+| Pachatarotspiritual | Hands/cards/table | Existing no-face content source; compare with Laura to keep the styles distinct | Spreads, close-ups, card meanings, deck/product demonstrations, ambient process |
 
 Keep each style recognizable. Reverse-engineer and document the format rather than copying exact scripts or making creators look identical.
 
-## Rights and deliverables
-
-For each creator, record written permission covering:
-- creation and delivery of original source footage;
-- whether La Tienda Lunar can crop, edit, subtitle, translate, add branded elements/product CTAs and distribute;
-- permitted channels, territory and usage term;
-- organic posting and paid advertising / whitelisting separately;
-- use of name, face, voice, music and third-party assets;
-- fee, attribution, deliverable cadence and takedown process.
-
-Content permission is not a service-provider or employee agreement.
+SoylaTarotista is retained as a possible alternate profile for MUYCAPRI, but public account/payment details strongly suggest the same creator or operation; do not count it as an independent source until confirmed.
 
 ## Style reverse-engineering brief
 
@@ -46,7 +37,7 @@ The supplied Virgo video is one Sandra-style presenter reference. Do not impose 
 
 ## Manual-first workflow
 
-1. Source intake: creator, video ID, owner, rights, platform permissions and usage window.
+1. Source intake: creator, video ID, source link and platform.
 2. Style brief: identify creator-specific format and why viewers may watch.
 3. Content brief: topic, audience, Sexy Canvas lever, intended objective and optional product association.
 4. Edit only where needed: OpusClip / CapCut remain baseline; preserve natural presentation.
@@ -75,7 +66,6 @@ Use native Meta and TikTok scheduling tools initially. Every post should have:
 - creator;
 - content ID;
 - topic/style;
-- rights record;
 - platform;
 - post URL;
 - CTA/product association;

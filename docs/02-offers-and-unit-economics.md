@@ -16,13 +16,20 @@ Every product offer states: what it is, who provides it, what is included/exclud
 
 ## Product 2 — curated affiliate products
 
-Potential categories:
-- Spanish-language tarot/oracle decks;
+Potential physical categories:
+- Spanish-language Tarot/oracle decks;
 - journals and planners;
 - books and learning materials;
 - card holders, storage, reading mats and related accessories.
 
-Begin with 3–5 products. For each item, verify programme approval, seller/brand legitimacy, commission, cookie/attribution rules, target-country availability, shipping, returns, media rights and content claims.
+Potential digital affiliate categories:
+- intermediate/advanced Tarot learning that complements rather than duplicates Diario Lunar;
+- astrology and numerology learning products;
+- specialist workshops, courses, digital workbooks and guided journals.
+
+Keep the first catalog small. A reasonable initial test is 2–3 physical products and 1–2 digital affiliate products, subject to real availability and affiliate approval.
+
+Begin with 3–5 validated affiliate items across physical and digital formats. For each item, record provider/programme, source listing, language, target countries, real price, commission, tracking/cookie rules, delivery or shipping, returns/refunds, content fit and customer support. Physical offers must be checked country by country; don't assume one listing ships across Latin America and Spain.
 
 Etsy is currently treated as discovery and a conditional affiliate option. Do not use affiliate links until category and account eligibility are confirmed. Assess other approved affiliate programmes for target countries.
 
@@ -38,7 +45,7 @@ Personal readings are a separate product line, not the assumed core offer. Add o
 
 Own digital product contribution = collected amount - payment fees - taxes/withholding - currency conversion - refunds/chargebacks - variable support/delivery costs.
 
-Affiliate contribution = confirmed attributable commission received - applicable fees/tax - content or promotional variable cost.
+Affiliate contribution = confirmed attributable commission received - applicable fees/tax - content or promotional variable cost. Record physical and digital affiliate products separately so delivery/returns and commission economics are not conflated.
 
 Keep separate:
 - own-product gross sales;

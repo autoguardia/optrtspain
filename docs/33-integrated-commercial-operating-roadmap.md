@@ -126,6 +126,38 @@ Recheck pricing, commercial rights, Spanish voice quality, export resolution, av
 - AI characters are brand presenters, not actual Tarot experts or testimonial customers. Do not claim they personally used a product or performed a real reading.
 - Human approval remains required for claims, wording, product representation, disclosure and exports.
 
+## Digital experience — interactive Tarot draw
+
+**Founder-approved concept (16 Dec 2026):** the website should eventually let visitors draw a Tarot card and explore its message, symbolism and learning notes. This connects the brand's content, learning products and digital experience.
+
+### Version 1 — public free preview
+
+- One-card draw from a complete 78-card RWS reference dataset (22 Major Arcana + 56 Minor Arcana).
+- Browser Web Crypto-based unbiased selection; every card has equal probability. Describe this accurately as cryptographic pseudo-random selection, not mystical certainty.
+- Brief shuffle/reveal animation; original La Tienda Lunar card back and original typographic/vector face, not scans of a commercial deck.
+- Spanish card content: name, arcana/suit/number, keywords, nuanced symbolic message, a short image/learning note and reflection prompts.
+- No account, no data collection, no saved history, no forced daily draw limit.
+- Accessible as a free public engagement preview until a verified buyer-access flow exists. Never pretend a checkout or a purchase entitlement has been verified.
+
+### Future paid/member expansion (not in v1)
+
+Once the Cakto checkout, fulfilment and purchaser identity are connected and tested:
+- multi-card spreads (e.g. situation / challenge / possible path);
+- saved readings and personal journal;
+- progress and learning path linked to Diario Lunar;
+- access to additional deck systems as separate interpretations (Marseille/Conver and Thoth must not be mixed into RWS).
+
+### Technical and editorial principles
+
+- Store card content as data keyed by deck/system ID; keep the draw engine separate from RWS card meanings so other systems can be added later.
+- Start with RWS as the first reference set; do not claim that every Tarot tradition interprets all cards in the same way.
+- Original symbolic/reflective messages are invitations, not personal facts, diagnoses, deterministic predictions or instructions.
+- The PDF remains a standalone learning product; the website draw is a companion preview, not a replacement for the workbook.
+- Avoid collecting personal reflection text in the first public version. Do not add local persistence or account features until privacy, ownership and export behaviour are designed.
+- Test full deck completeness, equal-card selection, no-Web-Crypto fallback, keyboard access, reduced motion, mobile layout and the accuracy/uniqueness of each card's Spanish content.
+
+**Priority:** first deliver the free one-card experience in the storefront preview, then finish the first product and verify checkout/delivery. Only then evaluate buyer-linked premium spreads/history.
+
 ## Backlog de experiência — entrada imersiva na tenda
 
 **Ideia aprovada para explorar futuramente; não faz parte da entrega atual da loja.**

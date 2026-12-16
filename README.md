@@ -21,7 +21,7 @@ The goal is not to turn every video into a hard advertisement. Content earns att
 
 1. Product readiness before promotion: never link to an unavailable or untested offer.
 2. Preserve creator-native styles: don't flatten three distinct sources into one template.
-3. Human approval before publishing: review rights, subtitles, context, claims, product accuracy and CTA.
+3. Human approval before publishing: review subtitles, context, claims, product accuracy and CTA.
 4. Separate traffic from commerce: not every entertaining/educational post needs a sales CTA.
 5. One central storefront and source of truth for products, links and performance.
 6. Honest commerce: disclose affiliate relationships and explain price, shipping, digital delivery, returns and exclusions.
@@ -63,7 +63,7 @@ Etsy is a product discovery source and only a conditional affiliate channel. Do 
 ## Roles
 
 - Founder/operator: positioning, priorities, product economics, creator agreements and approvals.
-- Content creators: produce original videos in their individual styles under agreed rights.
+- Content creators: produce videos in their individual styles.
 - Editorial operator: reverse-engineers each style, prepares briefs, subtitles, edits where appropriate, approves and schedules posts.
 - Catalog/commercial operator: vets suppliers/programmes, product information, pricing and affiliate disclosures.
 - Store/support operator: maintains product pages, handles product enquiries and tracks customer issues.
@@ -97,7 +97,7 @@ A creator is not automatically a reader or a person responsible for product fulf
 - `docs/22-diario-lunar-educational-edition.md` — expanded 80-page content architecture.
 - `docs/23-editorial-design-system-and-launch-plan.md` — PDF art direction and launch checklist.
 - `docs/24-content-creator-commerce-model.md` — current source of truth for creators and commerce.
-- `docs/25-comparative-tarot-study-notes.md` — original synthesis of the two user-provided study references, deck-system distinctions and copyright boundaries.
+- `docs/25-comparative-tarot-study-notes.md` — original synthesis of the two user-provided study references and deck-system distinctions.
 - `docs/26-creator-partner-screening-tarot-de-mabel.md` — preliminary screening of @tarotmabel5; not a confirmed partnership.
 - `QUESTS.md` — prioritized launch board.
 - `templates/` — blank tracking schemas only. Customer data stays outside Git.

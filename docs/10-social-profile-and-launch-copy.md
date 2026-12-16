@@ -6,12 +6,12 @@ Lecturas personales con Sandra + recursos digitales.
 Descubre La Tienda Lunar ↓
 
 ## Facebook Page description
-La Tienda Lunar es un espacio editorial dedicado al tarot, la astrología y el autoconocimiento. Compartimos interpretaciones, herramientas, guías y productos seleccionados. También ofrecemos lecturas personales realizadas por profesionales colaboradores, incluida Sandra. Cada servicio explica su alcance, formato, precio y plazo antes de la compra.
+La Tienda Lunar es una marca dedicada al tarot, la astrología y el autoconocimiento. Reunimos contenido, lecturas personales, recursos digitales y productos seleccionados en un espacio claro y confiable. Compartimos interpretaciones, herramientas, guías y productos seleccionados. También ofrecemos lecturas personales realizadas por profesionales colaboradores, incluida Sandra. Cada servicio explica su alcance, formato, precio y plazo antes de la compra.
 
 ## Pinned launch post
 🌙 **Bienvenidos a La Tienda Lunar**
 
-Nace un espacio para explorar el tarot, la astrología y el universo de los símbolos desde una mirada cercana, curiosa y reflexiva.
+Nace La Tienda Lunar: un espacio para explorar el tarot, la astrología y el universo de los símbolos, y descubrir lecturas, recursos y productos seleccionados.
 
 Aquí encontrarás:
 ✦ Contenido y explicaciones sobre tarot y astrología.
@@ -43,7 +43,7 @@ Una carta no se interpreta aislada: su posición, la pregunta y el resto de la t
 Escribe LECTURA para conocer los detalles.  
 #LecturaDeTarot #TarotEnEspañol
 
-### Video 3 — editorial value
+### Video 3 — brand value
 La Luna puede hablar de intuición, dudas o información que todavía no está clara. El contexto de la tirada cambia la interpretación.  
 Guarda este video para volver a él.  
 #LaLuna #ArcanosMayores #Tarot

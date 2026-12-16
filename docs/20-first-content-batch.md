@@ -25,7 +25,7 @@ Creators are content sources. Preserve their individual styles. Do not turn ever
 - **Product bridge:** Diario Lunar only after its final version and product page are ready.
 
 ### 3. Pachatarotspiritual — dark collective reading
-- **Format:** hands/cards/table, darker and macabre atmosphere.
+- **Format:** use her existing vertical video format, hands/cards/table and darker macabre atmosphere; do not convert to 9:16 because it is already vertical.
 - **Objective:** retention, comments and shares.
 - **Opening:** suspenseful first card movement or reveal, with a strong but non-guaranteed question.
 - **Content:** a short collective reading around a dramatic theme such as hidden tension, envy, change or karma; keep the tone ominous without promising a real event.
@@ -33,7 +33,7 @@ Creators are content sources. Preserve their individual styles. Do not turn ever
 - **Creative note:** do not brighten or genericize the visual identity. The darker tone is the differentiator.
 
 ### 4. Pachatarotspiritual — three-card reveal
-- **Format:** close-ups, card handling, table composition and deliberate reveal.
+- **Format:** preserve her native vertical framing, close-ups, card handling, table composition and deliberate reveal.
 - **Objective:** watch time, repeat viewing and saves.
 - **Opening:** show the three-card layout before revealing each card in sequence.
 - **Content:** one coherent collective theme with a clear beginning, development and closing.
@@ -60,7 +60,7 @@ Creators are content sources. Preserve their individual styles. Do not turn ever
 
 - Preserve each creator's own speech, personality, rhythm and visual style.
 - Treat the supplied Virgo video as one presenter-led reference, not a universal template.
-- The Pacha lane is darker and more suspense-driven; avoid turning it into generic hands-only tarot.
+- The Pacha lane is darker and more suspense-driven; preserve her native vertical video, edit rhythm and visual identity. Do not apply the generic overlay template or force a 16:9 conversion.
 - Use accurate Spanish subtitles; check accents, card names, punctuation and timing.
 - Give each video one primary objective. A sales CTA is not mandatory for every post.
 - No fabricated testimonials, false scarcity, guaranteed outcomes or misleading product claims.

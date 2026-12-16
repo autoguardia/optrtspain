@@ -2,105 +2,130 @@
 
 ## Operating objective
 
-Build a repeatable operation in which three content creators attract relevant Spanish-speaking audiences through their own styles and La Tienda Lunar converts that traffic into product discovery and purchases.
+Build a repeatable operation in which distinct Spanish-language tarot content styles attract relevant audiences and La Tienda Lunar converts that attention into product discovery and purchases.
 
-**The creators make content. The store sells products.** Do not confuse content collaboration with service-provider or reader onboarding.
+**Creators generate attention. La Tienda Lunar sells products.**
 
 ## Current starting point
 
-- Brand/storefront: La Tienda Lunar Lovable frontend exists, unpublished and not commercially integrated.
-- Content creators: Sandra (presenter-led), Irish Gypsy (presenter-led, own style) and Pachatarotspiritual (hands/cards, own style).
-- Current editor: OpusClip + CapCut. Founder says manual editing is manageable; keep as baseline.
-- First own product: Diario Lunar 80-page educational PDF prototype, needs editorial/design refinement and review.
-- Affiliate catalog: research candidates; only 3–5 should be activated after validation.
-- Target audience: Spanish-speaking markets; country mix and payments need to be checked before launching.
+- **Brand/storefront:** Lovable frontend exists; it is not yet published or commercially integrated.
+- **Existing creator sources:** Sandra (presenter-led) and Pachatarotspiritual (dark, macabre, hands-and-cards collective tarot).
+- **New creator shortlist:** MUYCAPRI (presenter-led) or El Tarot de Laura (hands/cards); the founder will select one.
+- **Current editor:** OpusClip + CapCut. Manual editing is manageable, so keep this as the baseline.
+- **First own product:** Diario Lunar, an 80-page Spanish educational PDF prototype; deck system, final content, design, review and commercial setup remain open.
+- **Affiliate catalog:** research candidates only. Start with 3–5 validated items, or omit the affiliate catalog from the first release.
+- **Audience:** Spanish-speaking markets; country-specific payment, shipping and product availability need validation.
 
 ## Priority order
 
-### P0 — make the first products purchasable
-1. Finalize Diario Lunar content, design, expert review and Spanish proofread.
-2. Confirm final price, fees, applicable terms and net contribution.
-3. Connect a real checkout and automatic download; test purchase and delivery.
-4. Select 3–5 affiliate products with confirmed approvals, product quality, commission, target-country availability, shipping and returns.
-5. Build accurate product pages and product-specific links.
-6. Confirm support and refund/return process.
+### P0 — finish the first own product
 
-### P0 — build the content-to-commerce supply line
-1. Confirm delivery cadence and written usage rights with Sandra, Irish Gypsy and Pachatarotspiritual.
-2. Receive representative videos from each creator.
-3. Reverse-engineer each style separately. Do not force one style template on all three.
-4. Build a six-post starter batch across the three styles; preserve native content, add captions/brand elements only as useful and permitted.
-5. Use discovery/education for most posts, product bridges for relevant topics and direct demonstrations where a real product is ready.
-6. Publish and record performance by creator, content ID and product.
+1. Select the primary Tarot deck/system for Diario Lunar. The current study references distinguish Marseille/Conver from Thoth/Crowley-Harris; do not blend their names and meanings.
+2. Finalize and review the Spanish educational content.
+3. Approve three representative design pages: cover/chapter opener, one Major Arcana profile and one daily exercise.
+4. Build the reusable editorial page templates and produce the complete 80-page PDF.
+5. Proofread and review the exported document page by page.
+6. Set price, product description, delivery details and unit economics.
 
-### P1 — store and profile conversion
-1. Refine Lovable into a central product storefront.
-2. Create direct product pages and a concise link-in-bio landing.
-3. Ensure every profile uses the same canonical store destination.
-4. Pin: brand introduction, an example of the content formats, and a real product demonstration.
-5. Keep WhatsApp as secondary support.
+### P0 — make the product purchasable
 
-### P1 — measurement and improvement
-Measure creator/content reach, watch time, saves, shares, profile visits, link clicks, product sessions, checkout and purchases/affiliate commission. Separate own-product revenue from affiliate commissions and referred GMV.
+1. Finish the Diario Lunar product page in Lovable.
+2. Connect the selected checkout and automatic digital delivery.
+3. Test the full purchase/download flow on desktop and mobile.
+4. Confirm customer support, refund information and product delivery messages.
+5. Keep the product unpublished until the real path has been tested.
 
-## Content statuses
+### P0 — prepare the first content batch
 
-INBOX → RIGHTS_CHECK → BRIEFED → READY_TO_EDIT → EDITING → REVIEW → APPROVED → SCHEDULED → PUBLISHED.
+1. Founder selects MUYCAPRI or El Tarot de Laura as the new creator slot.
+2. Build a six-post batch using the briefs in docs/20-first-content-batch.md.
+3. Keep Sandra's presenter format and Pacha's darker, macabre style distinct.
+4. Receive representative videos and confirm subtitles, sound, framing, pacing and mobile readability.
+5. Queue posts with a single objective, a clear CTA and a relevant product connection only when the product is ready.
 
-Each asset record includes creator, source ID, rights, allowed platforms, organic/paid permission, style profile, transcript QA, product association, CTA, reviewer, publication URL and metrics.
+### P1 — curated affiliate catalog
 
-## Commerce statuses
+1. Choose 3–5 physical products that match the audience: decks, journals, books or accessories.
+2. Validate programme availability, commission, target countries, price, shipping and returns.
+3. Prepare accurate product pages and links.
+4. Test outbound destinations before promoting any item.
 
-For own digital products:
-PRODUCT_DRAFT → PRODUCT_REVIEW → PRODUCT_APPROVED → CHECKOUT_TESTED → LIVE → PAID_VERIFIED → FILE_DELIVERED → CUSTOMER_SUPPORT / CLOSED.
+### P1 — storefront and profile conversion
 
-For affiliate products:
-CANDIDATE → PROGRAM_APPROVED → PRODUCT_VETTED → LINK_TESTED → LIVE → OUTBOUND_CLICKS → CONVERSION_REPORTED → COMMISSION_SETTLED.
+1. Polish the Lovable storefront for mobile.
+2. Create one canonical link-in-bio destination.
+3. Show only products that are genuinely available.
+4. Keep WhatsApp as secondary customer support, not a gate to product details or prices.
+5. Align active social profiles with the La Tienda Lunar identity.
 
-Affiliate checkouts occur at the partner retailer. Do not represent referred order value as La Tienda Lunar revenue; track actual commission separately.
+### P1 — measure and improve
+
+Track each post by creator, creative lane and content ID:
+- reach, average watch and completion;
+- saves, shares and comments;
+- profile visits and link clicks;
+- product-page sessions;
+- verified own-product revenue and affiliate commission separately;
+- customer questions, refunds and delivery issues.
+
+Do not optimize only for views. Compare content that generates qualified store visits and purchases.
+
+## Content workflow
+
+IDEA → BRIEFED → SOURCE_RECEIVED → READY_TO_EDIT → EDITING → REVIEW → APPROVED → SCHEDULED → PUBLISHED.
+
+Every asset record includes creator, content ID, format, language, topic, hook, CTA, subtitle QA, editor, reviewer, publication URL and performance.
+
+## Commerce workflow
+
+**Own digital product**
+
+PRODUCT_DRAFT → CONTENT_REVIEW → DESIGN_REVIEW → CHECKOUT_TESTED → LIVE → PAYMENT_VERIFIED → FILE_DELIVERED → SUPPORT_CLOSED.
+
+**Affiliate product**
+
+CANDIDATE → PROGRAM_CHECKED → PRODUCT_VALIDATED → LINK_TESTED → LIVE → OUTBOUND_CLICKS → CONVERSION_REPORTED → COMMISSION_SETTLED.
+
+Affiliate referred order value is not La Tienda Lunar revenue; track actual commission separately.
 
 ## Product readiness checklist
 
-- [ ] Product exists and matches the images/content.
-- [ ] Exact contents and exclusions are stated.
-- [ ] Price/currency and available countries are accurate.
-- [ ] Digital download or merchant shipping is clear.
-- [ ] Checkout/affiliate link is valid.
-- [ ] Affiliate disclosure appears where required.
-- [ ] Returns/refunds/support are clearly described.
-- [ ] The complete purchase path has been tested.
+- [ ] Product exists and matches the page and visuals.
+- [ ] Contents, format and exclusions are stated clearly.
+- [ ] Price, currency and target-country availability are accurate.
+- [ ] Digital delivery or physical shipping is explained.
+- [ ] Checkout or affiliate destination works.
+- [ ] Support and refund/return information are visible.
+- [ ] The complete customer path has been tested.
 
 ## Video QA checklist
 
-- [ ] Creator and source rights recorded.
-- [ ] Creator's native style is preserved.
-- [ ] Transcript matches actual speech and Spanish spelling.
-- [ ] Captions synchronized and readable.
-- [ ] Product association is relevant and accurate.
-- [ ] CTA points to a real page / product.
-- [ ] No unsupported claims or fake testimonials.
-- [ ] Full export watched on a phone.
-- [ ] Post URL and content ID recorded.
+- [ ] The creator's native style is recognizable.
+- [ ] Transcript matches the spoken Spanish.
+- [ ] Captions are synchronized and readable on a phone.
+- [ ] Topic and CTA are clear.
+- [ ] Product connection is relevant and accurate, where used.
+- [ ] Full export has been watched on a phone.
+- [ ] Post URL and content ID are recorded.
 
 ## Weekly operating rhythm
 
-**Start of week:** review previous content by creator and product; choose one acquisition objective and one product/conversion experiment; confirm creator delivery and products available.
+**Start of week:** review performance, choose one audience-growth objective and one product/conversion objective, confirm product availability and select the next briefs.
 
-**Production days:** receive content, review permissions, edit/review, approve and schedule. Keep a ready-to-publish queue.
+**Production days:** receive content, edit, review subtitles, approve and schedule. Keep a small ready-to-publish queue.
 
-**Daily:** check profile links, comments/product questions, product availability, checkout/download issues and customer support.
+**Daily:** check profile links, product availability, checkout/download issues and customer support.
 
-**End of week:** identify which creator formats produce the most qualified store traffic and which products convert. Reinvest effort in the intersection of attention and purchase intent.
+**End of week:** identify which creative lanes generate qualified store visits and which products convert. Focus effort on the intersection of attention and purchase intent.
 
-## Automation policy
+## Automation
 
-Manual-first remains the current decision. Don't implement a complex automated video pipeline while OpusClip + CapCut are manageable. After a measured batch, automate repetitive tasks only if they reduce editing time or improve approved output without flattening creator styles.
+Manual-first remains the current decision. Do not build complex automation while OpusClip + CapCut are manageable. Automate only after a measured bottleneck appears.
 
 ## Launch gate
 
-- At least one own digital product is accurately presented, checkout-tested and deliverable.
-- 3–5 vetted affiliate products are ready, or clearly omitted from the first launch.
-- Central storefront and profile links work on mobile.
-- A human-reviewed content batch across the three creator styles is ready.
-- Each content source has an agreed usage scope.
-- Purchases, delivery, affiliate attribution and support can be tracked.
+- At least one own digital product is complete, accurately presented, checkout-tested and deliverable.
+- The storefront and profile links work on mobile.
+- A human-reviewed starter batch is ready across the selected creative lanes.
+- Any affiliate items promoted are validated and their destinations work.
+- Purchases, downloads, affiliate attribution and customer support can be measured.

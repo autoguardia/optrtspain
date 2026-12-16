@@ -1,106 +1,86 @@
 # Diario Lunar — educational edition (80 pages)
 
-## Current prototype
+## Product direction
 
-- Working title: **Diario Lunar: Tarot desde cero en 30 días**.
-- File: `Diario_Lunar_Edicion_Educativa_80_Paginas.pdf`.
-- Format: 80-page A4 PDF in Spanish.
-- Status: editorial prototype for review; not yet approved for sale.
-- Audience: beginner or curious learner who wants an accessible introduction to tarot and guided reflection practice.
+**Working title:** Diario Lunar: Tarot desde cero en 30 días.  
+**Audience:** beginners and curious learners.  
+**Format:** 80-page Spanish A4 PDF.  
+**Status:** educational prototype; content, deck system, design and commercial gates remain open.
 
-## Positioning
+This is a beginner workbook, not a complete encyclopaedia of all 78 cards and not a therapeutic programme.
 
-A beginner-friendly learning workbook that combines:
-1. A practical introduction to reading tarot as a symbolic language.
-2. An individual reference page for each of the 22 Major Arcana.
-3. The four Minor Arcana suits, number patterns and court cards.
-4. Question formulation, one/three/five-card spreads and a repeatable reading method.
-5. Responsible use, autonomy and limits.
-6. A 30-day guided practice, worksheets and four weekly reviews.
+## The two study references and their limits
 
-Do not position the PDF as a prediction manual or claim it can reveal guaranteed future events.
+The source study is recorded in `docs/25-comparative-tarot-study-notes.md`.
 
-## Final page architecture
+- Davide Urbani's Compendio is anchored in a Tarot de Marseille / Conver tradition and emphasizes visual symbolism, numbers, colours, relationships between cards, and progressive exercises.
+- Veet Pramad's Formação em Tarot Terapêutico is based on the Tarot de Thoth / Crowley-Harris tradition and uses a particular self-knowledge framework and its own card names/correspondences.
 
-| Pages | Content |
-|---|---|
-| 1 | Cover |
-| 2–3 | Welcome, method and route |
-| 4–16 | What tarot is/isn't; 78-card structure; suits; numbers; court cards; observing symbols; formulating questions; spreads; reading method; reversals and common mistakes; ethical limits; worked example; reading record |
-| 17–38 | 22 individual Major Arcana pages |
-| 39–42 | Numbered Minor Arcana reference by suit |
-| 43–46 | Court cards by suit |
-| 47–76 | 30 daily guided exercises |
-| 77–80 | Four weekly reviews; final close |
+These systems must not be mixed as though they were one universal standard. Before final card pages and illustrations, select one main deck/system or explicitly position the workbook as comparative and deck-aware.
 
-## Major Arcana reference page fields
+## Learning outcomes
 
-Each card has:
-- central idea;
-- constructive reading;
-- question for reflection;
-- point of attention;
-- everyday application;
-- a nuance where a common misunderstanding is worth preventing;
-- a space to record the reader's own observation.
+By the end, a beginner should be able to:
+1. Describe the basic structure of a 78-card deck and recognize that deck traditions differ.
+2. Observe visible details before reaching for a memorized meaning.
+3. Distinguish image observation, traditional association, personal association and context-based interpretation.
+4. Understand beginner-level themes for the Major Arcana and the four Minor Arcana suits within the selected system.
+5. Formulate a clear reflective question.
+6. Try a simple one-card and three-card practice without treating the result as a guaranteed prediction.
+7. Keep a 30-day record of observations and reflections.
 
-The Major Arcana numbering follows common Rider-Waite-Smith conventions. Other traditions may number Justice and Strength differently; this is noted in the workbook.
+## Recommended 80-page architecture
 
-## Pedagogical approach
+| Section | Pages | Content |
+|---|---:|---|
+| Opening | 1–4 | Cover, welcome, how to use and learning path |
+| Foundations | 5–14 | What Tarot is/isn't, deck families, 78-card anatomy, reading ethics and limits |
+| Observation and method | 15–22 | Five-step observation, question formulation, context, one-card and three-card practice |
+| Major Arcana | 23–44 | 22 original, deck-consistent card profiles |
+| Minor Arcana | 45–54 | Four suits, number patterns and court-card overview |
+| Worked examples / worksheets | 55–60 | One-card example, three-card example, reading log and practice worksheet |
+| 30-day practice | 61–78 | Daily guided prompts grouped by learning stage |
+| Integration | 79–80 | Final review, glossary and next steps |
 
-- Describe before interpreting.
-- Separate visible detail, personal association and traditional meaning.
-- Read a card in relation to the question, position and surrounding cards.
-- Write more than one possible interpretation when appropriate.
-- End with a small action or question under the user's control.
-- Present card meanings as common associations, not universal truths; decks and reading traditions differ.
+This allocation is a proposed content plan, not a promise that every page must have identical density. Preserve writing space in workbook pages.
 
-## Draft Spanish product page
+## Original Major Arcana profile
 
-### Title
-**Diario Lunar: Tarot desde cero en 30 días**
+For each card:
+- name and selected-deck visual (original or properly licensed);
+- visible details in the chosen deck;
+- traditional associations within that specific system;
+- constructive expression and possible challenge;
+- effect of context / spread position;
+- one open question and one everyday reflection exercise;
+- space for the learner's own observation.
 
-### Short description
-Aprende a observar las cartas, comprender sus símbolos y formular preguntas más claras. Esta guía de 80 páginas combina una introducción práctica para principiantes, referencias de cartas y 30 ejercicios para avanzar a tu propio ritmo.
+Do not take card prose, symbols, correspondences or imagery directly from the uploaded books.
 
-### What is included
-- Guide to the structure of the 78-card deck.
-- Individual reference page for each of the 22 Major Arcana.
-- Four suits, numbered Minor Arcana and court cards.
-- Simple spreads of one, three and five cards.
-- Step-by-step reading method and worked example.
-- Responsible-use guidelines and common beginner mistakes.
-- 30 daily exercises, four weekly reviews and printable worksheets.
+## Method to teach beginners
 
-### Delivery
-Digital PDF, Spanish language, A4, 80 pages. Printable or usable in a compatible PDF annotation application.
+1. Observe three visible details without interpretation.
+2. Describe the central figure/action and direction.
+3. Write a personal association and label it as personal.
+4. Connect the card with the question and spread position.
+5. Write a possible interpretation and an open question; don't turn a card into proof or instruction.
 
-### Not included
-Physical tarot deck, personal reading, individual consultation or guaranteed predictions.
+## Responsible framing
 
-### Responsible-use note
-El tarot se presenta como un lenguaje simbólico y una práctica de reflexión. Este material no sustituye asesoramiento médico, psicológico, legal o financiero ni debe utilizarse como única base para decisiones de alto impacto.
+Present Tarot as a symbolic learning/reflection practice. Do not claim scientific validation, therapeutic outcomes, diagnosis, treatment of trauma, or guaranteed prediction. Avoid medical, psychological, legal or financial advice claims. The learner remains responsible for their decisions.
 
-## Review gates before sale
+## Copyright / original asset rule
 
-1. **Tarot accuracy:** Sandra or another experienced reader reviews the Major Arcana associations, suit descriptions, Minor Arcana reference, court cards, card examples and spread instructions. Record corrections and approval.
-2. **Spanish editorial review:** native-level proofread for neutral, readable Spanish; note vocabulary differences between LATAM and Spain.
-3. **Visual review:** cover, page rhythm, readability, print margins and device legibility approved.
-4. **Commercial review:** market benchmark, final price/currency, payment fees, taxes and contribution margin.
-5. **Checkout and delivery:** test purchase, payment verification, file delivery and customer support in each launch market.
-6. **Legal/policy review:** privacy, digital-content terms and cancellation/refund wording suitable for target jurisdictions.
+The two uploaded works carry copyright notices; the Compendio also identifies the specific restored Marseille deck imagery. Use them as study references only. Do not reproduce or closely paraphrase their prose, page design, diagrams, card images or tables in a commercial product. Write original explanations and exercises, and commission or create original illustrations or use assets with documented commercial permissions.
 
-## Price decision
+## Review and sales gates
 
-No price is approved. Do not use an arbitrary low price simply because the offer is digital. Compare similar Spanish-language beginner tarot workbooks, perceived utility, local purchasing power, payment fees, refunds and net contribution by country. Test one low-friction price only after product page and checkout are ready.
-
-## Product-led content
-
-Demonstrate the actual file, not a generic stock mockup:
-- page-through of the 78-card guide;
-- close-up of a Major Arcana reference;
-- the one/three/five-card spreads;
-- a sample 30-day exercise;
-- a before/after demonstration of describing a card before interpreting it.
-
-Show real pages. Do not imply that the digital workbook includes a physical deck or personal reading.
+- [ ] Founder confirms deck/system for the first edition.
+- [ ] Experienced Tarot reviewer validates system-specific meanings and terminology.
+- [ ] Spanish proofread completed.
+- [ ] Three sample page designs approved before full layout.
+- [ ] Original/cleared artwork approved.
+- [ ] Full 80-page PDF preflight completed.
+- [ ] Price, market, fees and contribution checked.
+- [ ] Product page and checkout tested.
+- [ ] Verified payment triggers actual file delivery.

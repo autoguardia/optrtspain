@@ -97,6 +97,7 @@ A creator is not automatically a reader or a person responsible for product fulf
 - `docs/22-diario-lunar-educational-edition.md` — expanded 80-page content architecture.
 - `docs/23-editorial-design-system-and-launch-plan.md` — PDF art direction and launch checklist.
 - `docs/24-content-creator-commerce-model.md` — current source of truth for creators and commerce.
+- `docs/25-comparative-tarot-study-notes.md` — original synthesis of the two user-provided study references, deck-system distinctions and copyright boundaries.
 - `QUESTS.md` — prioritized launch board.
 - `templates/` — blank tracking schemas only. Customer data stays outside Git.
 

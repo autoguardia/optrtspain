@@ -20,6 +20,10 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q09 | Complete link-in-bio path | Founder + Lovable | TODO | One canonical mobile destination links only to available products, with product-specific pages. |
 | Q10 | Launch product demonstration content | Content + commerce | TODO | Real Diario Lunar pages and/or validated products demonstrated accurately; destination checkout is working. |
 
+## Current execution note
+
+The founder reports 13 total selected cuts from Sandra and Pachatarotspiritual in OpusClip. They are awaiting CapCut editing/export; this is progress on Q07/Q26, not a completed/published batch. Product development proceeds in parallel.
+
 ## P1 — optimize and expand
 
 | ID | Quest | Owner | Status | Acceptance criteria |

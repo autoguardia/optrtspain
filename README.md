@@ -106,7 +106,7 @@ See [QUESTS.md](QUESTS.md). A quest is complete only when acceptance criteria ar
 - `docs/06-metrics-and-experiments.md` — KPI definitions and experiments.
 - `docs/07-video-engineering.md` — editor and automation evaluation.
 - `docs/08-lovable-mvp-spec.md` — website build specification.
-- `docs/09-windows-video-setup.md` — Windows local video workflow.\n- `docs/10-social-profile-and-launch-copy.md` — bios, pinned post and launch captions.
+- `docs/09-windows-video-setup.md` — Windows local video workflow.\n- `docs/10-social-profile-and-launch-copy.md` — bios, pinned post and launch captions.\n- `docs/11-lovable-initial-build-prompt.md` — copy-ready prompt for the first Lovable project.
 - `QUESTS.md` — prioritized RPG launch board.
 - `templates/` — safe blank CSV templates. Never put customer data in Git.
 

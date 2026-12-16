@@ -1,15 +1,15 @@
 # Lovable MVP — La Tienda Lunar
 
 ## Goal
-Build a fast, mobile-first Spanish landing/catalog that routes social traffic into a clear next step. First release sells personalized readings and explains the editorial brand. Do not build a custom payment processor or full CRM.
+Build a fast, mobile-first Spanish landing/catalog that routes social traffic into a clear next step. First release sells personalized readings and introduces the brand as a trusted destination for content, services and products. Do not build a custom payment processor or full CRM.
 
 ## Brand
-Name: La Tienda Lunar. Descriptor: Editorial de tarot, astrología y autoconocimiento. Tagline: Un universo de símbolos por descubrir. Visual: contemporary editorial mysticism inspired by a welcoming lunar shop/tent. Palette: #19171D, #F3EEE5, #B58A61, #51404E, #82877D. Symbol: minimal arched doorway/tent entrance with small star or lantern.
+Name: La Tienda Lunar. Descriptor (working): Tarot, astrología, lecturas personales y productos para el autoconocimiento. Tagline: Un universo de símbolos por descubrir. Visual: contemporary editorial mysticism inspired by a welcoming lunar shop/tent. Palette: #19171D, #F3EEE5, #B58A61, #51404E, #82877D. Symbol: minimal arched doorway/tent entrance with small star or lantern.
 
 ## Sections
 1. Header: wordmark, Lecturas, Biblioteca, Cómo funciona, FAQ; CTA "Ver lecturas".
 2. Hero: "Entra con una pregunta. Explora una nueva perspectiva."
-3. Brand story: editorial house, not a fake personal-reader profile.
+3. Brand introduction: explain what La Tienda Lunar offers and why customers can trust the experience; not a fake personal-reader profile.
 4. Reading cards: entry/core/premium. Only founder-approved scope, reader, format, SLA, price/currency and checkout.
 5. How it works: choose → review country payment options → pay → order confirmed → reader prepares → delivery.
 6. Sandra collaborator section: approved image and factual bio; clear that she performs only readings assigned to her.

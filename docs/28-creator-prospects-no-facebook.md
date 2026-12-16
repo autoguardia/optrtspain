@@ -48,13 +48,23 @@
 - **Irish Gypsy:** not retained because the spoken content is in English.
 - **Tarot de Mabel (@tarotmabel5):** not a fit for the current no-Facebook filter; the channel description surfaced a Facebook profile link.
 
+## Pachatarotspiritual — existing creator, strong fit for the no-Facebook criterion
+
+- YouTube: https://www.youtube.com/@PACHATAROTSPIRITUAL/videos
+- The public channel description explicitly says she has no Facebook or Instagram and identifies TikTok as her other social network: @micatarotspiritual.
+- A channel analytics snapshot viewed on 16 Dec 2026 showed approximately 144K subscribers and a last upload dated 15 Dec 2026.
+- **Founder assessment:** darker and more macabre than a typical hands-and-cards reading channel.
+- Recent titles use dramatic, suspense-driven themes such as envy, karma, conflict and collapse.
+- **Creative identity:** macabre / ominous, dramatic collective tarot, hands-and-cards presentation.
+- **Status:** retain as a distinct, already-active source. Do not label her only as “hands/cards”; the darker tone is part of the format and brand identity.
+
 ## Current creative direction
 
 The strongest contrast emerging from this review:
 
 - **Presenter-led:** MUYCAPRI — visually attractive format, preferred new presenter prospect.
 - **Hands/cards:** El Tarot de Laura — liked, no-face card presentation.
-- **Existing hands/cards source:** Pachatarotspiritual — retain as a separate native style; compare it with Laura rather than assuming the formats are interchangeable.
+- **Dark / macabre hands-and-cards:** Pachatarotspiritual — distinct current source; its no-Facebook / no-Instagram profile and darker editorial identity set it apart.
 - **Existing presenter:** Sandra — retain her own presenter identity.
 
 Do not force the channels into one template. Compare their visual rhythm, camera framing, storytelling, card reveals, pacing and openings.
@@ -63,6 +73,6 @@ Do not force the channels into one template. Compare their visual rhythm, camera
 
 1. Review 3–5 recent videos from MUYCAPRI and Laura side by side.
 2. Record opening hook, framing, presenter/card ratio, cuts, captions, pacing, card reveal, audio and viewer prompt.
-3. Compare Laura's hands-only composition with Pachatarotspiritual to see whether they add distinct styles or overlap too much.
-4. Keep MUYCAPRI as the leading new presenter candidate; do not count SoylaTarotista separately unless identity is confirmed.
-5. Revisit recent activity and audience data before a final creator lineup is selected.
+3. Keep MUYCAPRI as the leading new presenter candidate; do not count SoylaTarotista separately unless identity is confirmed.
+4. Treat Pachatarotspiritual as an established dark / macabre content lane rather than another generic hands-only source.
+5. Revisit recent activity and audience data only when needed for a concrete lineup decision.

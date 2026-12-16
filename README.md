@@ -106,11 +106,36 @@ See [QUESTS.md](QUESTS.md). A quest is complete only when acceptance criteria ar
 - `docs/06-metrics-and-experiments.md` — KPI definitions and experiments.
 - `docs/07-video-engineering.md` — editor and automation evaluation.
 - `docs/08-lovable-mvp-spec.md` — website build specification.
-- `docs/09-windows-video-setup.md` — Windows local video workflow.\n- `docs/10-social-profile-and-launch-copy.md` — bios, pinned post and launch captions.\n- `docs/11-lovable-initial-build-prompt.md` — copy-ready prompt for the first Lovable project.\n- `docs/12-market-research-and-growth-plan.md` — LATAM/Europe market study, competitor benchmarks, platform policy and growth plan.\n- `docs/13-social-profiles-and-launch-kit.md` — approved bio drafts, pinned introduction and social rollout checklist.\n- `docs/14-content-diversification-and-multi-reader-model.md` — five content formats, 43k Reel hypotheses, multi-reader/SKU model and Facebook rebrand details.\n- `docs/15-brazil-proof-point-and-multi-reader-business-model.md` — Brazilian market proof point, multi-reader benchmark and LATAM price references.
+- `docs/09-windows-video-setup.md` — Windows local video workflow.
+- `docs/10-social-profile-and-launch-copy.md` — bios, pinned post and launch captions.
+- `docs/11-lovable-initial-build-prompt.md` — copy-ready prompt for the first Lovable project.
+- `docs/12-market-research-and-growth-plan.md` — LATAM/Europe market study, competitor benchmarks, platform policy and growth plan.
+- `docs/13-social-profiles-and-launch-kit.md` — approved bio drafts, pinned introduction and social rollout checklist.
+- `docs/14-content-diversification-and-multi-reader-model.md` — five content formats, 43k Reel hypotheses, multi-reader/SKU model and Facebook rebrand details.
+- `docs/15-brazil-proof-point-and-multi-reader-business-model.md` — Brazilian market proof point, multi-reader benchmark and LATAM price references.
+- `docs/16-etsy-marketplace-and-affiliate-plan.md` — Etsy product discovery, affiliate eligibility and catalog review.
+- `docs/17-new-content-sources-and-video-pipeline.md` — source rights, format diversification and production pipeline.
+- `docs/18-reference-video-analysis.md` — breakdown of the Virgo video reference and reusable template.
+- `docs/19-operating-runbook.md` — manual-first operating procedures for content, sales and launch readiness.
 - `QUESTS.md` — prioritized RPG launch board.
 - `templates/` — safe blank CSV templates. Never put customer data in Git.
 
-## Current implementation checkpoint (16 Dec 2026)\n\n- Lovable project `La Tienda Lunar` created: https://lovable.dev/projects/0cba6aa3-3b55-4b88-af5c-8ac6b070713c\n- Frontend landing/catalog MVP built and agent-reported as tested at 360, 390, 430, 768 and 1280 px with no horizontal overflow. Six tests passed.\n- Project remains unpublished and frontend-only; no database, CRM, checkout or external integrations enabled.\n- Remaining launch configuration: legal/name clearance, offers/prices/reader/SLA, real checkout URLs, support contact, policies and a real Sandra image/bio if used.\n\n## Social profile assets (delivered to founder)\n\n- `la-tienda-lunar-avatar.png` — square avatar (1080 × 1080).\n- `la-tienda-lunar-facebook-cover.png` — Facebook cover (1640 × 624).\n- `la-tienda-lunar-social-kit.zip` — both assets plus copy-ready Spanish bios and pinned intro.\n\nThese image files are delivered separately in the conversation; they are not committed to this repository.\n\n## Definition of launchable
+## Current implementation checkpoint (16 Dec 2026)
+
+- Lovable project `La Tienda Lunar` created: https://lovable.dev/projects/0cba6aa3-3b55-4b88-af5c-8ac6b070713c
+- Frontend landing/catalog MVP built and agent-reported as tested at 360, 390, 430, 768 and 1280 px with no horizontal overflow. Six tests passed.
+- Project remains unpublished and frontend-only; no database, CRM, checkout or external integrations enabled.
+- Remaining launch configuration: legal/name clearance, offers/prices/reader/SLA, real checkout URLs, support contact, policies and a real Sandra image/bio if used.
+
+## Social profile assets (delivered to founder)
+
+- `la-tienda-lunar-avatar.png` — square avatar (1080 × 1080).
+- `la-tienda-lunar-facebook-cover.png` — Facebook cover (1640 × 624).
+- `la-tienda-lunar-social-kit.zip` — both assets plus copy-ready Spanish bios and pinned intro.
+
+These image files are delivered separately in the conversation; they are not committed to this repository.
+
+## Definition of launchable
 
 The operation is launchable only when:
 - name and visual direction are approved for public use;
@@ -122,3 +147,11 @@ The operation is launchable only when:
 - customer-facing policies, support identity and consent language are accurate.
 
 Do not claim launch-ready while payment, reconciliation or fulfilment is untested.
+
+
+## New operating checkpoint (16 Dec 2026)
+
+- A finished Virgo reading reference was analysed: 3:50.8, 720 × 1280, 30 FPS, with a fixed zodiac header, central presenter/card footage, embedded phrase captions and a lower CTA panel.
+- OpusClip + CapCut remain the manual control workflow because the founder says current editing time is manageable. No new editor or publishing automation is being adopted yet.
+- The reference and operating decisions are documented in `docs/18-reference-video-analysis.md`, `docs/19-operating-runbook.md` and the updated `docs/07-video-engineering.md`.
+- The uploaded media is not stored in Git. Clean original footage is still required for a valid automatic speech-caption benchmark.

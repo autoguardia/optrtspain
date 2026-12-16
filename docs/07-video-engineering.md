@@ -1,7 +1,7 @@
 # Video engineering — current stack and roadmap
 
 ## Current workflow (founder-confirmed)
-The operator currently uses **OpusClip** for clipping and **CapCut** for final editing. It takes too much manual effort, is constrained by tool limits and does not generate enough usable videos. Keep it as the control workflow until a candidate proves better on the same authorized source.
+The operator currently uses **OpusClip** for clipping and **CapCut** for final editing. The founder confirmed that this workflow is not taking excessive time. Keep it as the manual control workflow; automation is not an immediate priority. Only adopt a candidate if a measured test proves more approved videos per hour with equivalent or better quality.
 
 ## Goal
 Increase approved clips per source hour while maintaining context, accurate Spanish captions, rights and human QA.
@@ -52,3 +52,9 @@ Do not share passwords, cookies, tokens or recovery codes. Inspect a sanitized c
 Compare current OpusClip+CapCut vs candidate by: time to usable draft, usable clips/source hour, heavy correction rate, subtitle errors, context errors, operator minutes per approved clip and export failures. Winner = approved clips/hour, not raw generated count.
 
 Media folders are local only: 00_Inbox → 01_Authorized_Source → 02_Transcripts → 03_Edit_Projects → 04_Review → 05_Approved → 06_Published.
+
+## Latest reference and decision
+
+See [`18-reference-video-analysis.md`](18-reference-video-analysis.md) for the complete teardown of the supplied 3:50 Virgo reading, including the zodiac header, presenter area, phrase captions, lower CTA variations and the distinction between finished reference footage and clean input for automatic transcription.
+
+See [`19-operating-runbook.md`](19-operating-runbook.md) for the full manual-first workflow, approval gates, content statuses, sales statuses and weekly operating rhythm.

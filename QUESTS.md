@@ -41,7 +41,7 @@ The founder reports 13 total selected cuts from Sandra and Pachatarotspiritual i
 | Q21 | Document Virgo presenter reference | Editorial owner | IN PROGRESS | Analyze its structure as one presenter-led style; don't apply the template to hands-only or other presenters automatically. |
 | Q22 | Benchmark video automation | Editorial + engineering | TODO | Compare manual flow and candidates on equivalent footage; improve approved output/time and quality before adoption. |
 | Q25 | Redesign Diario Lunar editorial system | Founder + design | TODO | Approve representative pages and reusable templates; final PDF has strong typography, clear diagrams, original/cleared visuals and full-page QA. |
-| Q30 | Select and validate Tarot deck system | Founder + Tarot reviewer | TODO | Select one primary deck/system for the beginner guide or approve an explicitly comparative structure; names, imagery and interpretations remain consistent throughout. |
+| Q30 | Confirm Marseille deck reference for Diario Lunar | Founder + Tarot reviewer | IN PROGRESS | Marseille/Conver recommended as Edition 1 system based on Urbani + Ben-Dov; founder confirms exact deck/edition and terminology before final card pages. |
 | Q26 | Produce and publish six-video starter batch | Editorial owner | IN PROGRESS | Creator-native videos recorded/received, edited as needed, reviewed, exported and queued with objectives/CTAs. |
 | Q28 | Prepare profile conversion hub | Founder + Lovable | TODO | One canonical storefront destination; mobile QA; all product pages, support and policies are real. |
 | Q29 | Complete launch rehearsal | Founder + team | TODO | Product checkout/download, affiliate links, profile links, content publication and support tested end-to-end. |

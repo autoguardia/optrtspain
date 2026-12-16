@@ -39,6 +39,11 @@ Current registered sources:
 
 ## P0 — first own product: Diario Lunar
 
+- Core experience: an immersive, interactive learning journey through the Tarot cards. The reader receives a nuanced symbolic message, explores possible relevance to everyday life, studies the RWS image and meaning, makes choices, records observations and completes a small integration exercise.
+- Messages are invitations to reflection, not claims about the reader's personal facts, predictions or instructions. Readers can resonate, disagree or remain unsure.
+- The PDF must offer a complete "Sin baraja" path from included card visuals and worked cases; using the buyer's own RWS deck is an optional extension.
+- "Interactive" must be implemented and tested as real PDF navigation, checkable/selectable prompts and/or fillable writing fields in common viewers. The print version must still work without links, accounts, apps or extra purchases.
+
 1. Confirm product positioning and first audience.
 2. Decide RWS vs Marseille and exact reference deck; current 80-page prototype uses RWS, while S01 and S03 are Marseille/Conver.
 3. Review and revise all deck-specific content; Spanish editorial review.

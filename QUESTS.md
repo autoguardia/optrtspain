@@ -36,7 +36,7 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q20 | Curate first 20 affiliate products | Content + founder | TODO | Review 20 relevant listings for quality, seller, destination shipping, returns, commission and content rights; reject restricted claims. |
 | Q21 | Document and approve the Virgo master video template | Editorial owner | IN PROGRESS | Reference breakdown documented; lock zodiac header, presenter area, caption treatment, CTA panel, safe zones and export specification; test with one original/authorized clean source. |
 | Q22 | Benchmark video automation | Editorial + engineering | TODO | Only after six manual approved videos: compare at least three equivalent source examples; prove improvement in approved exports/hour without worse caption accuracy or quality. |
-| Q25 | Finalize and validate Diario Lunar | Founder + editorial | IN PROGRESS | 41-page PDF, Spanish product copy and previews completed; final proofread, brand clearance, price, country checkout and download test completed before sale. |
+| Q25 | Finalize and validate Diario Lunar | Founder + editorial | IN PROGRESS | 80-page educational PDF and Spanish product copy drafted; Sandra/experienced reader review, Spanish proofread, visual approval, price, country checkout and download test completed before sale. |
 | Q26 | Produce first six-video batch | Editorial owner | IN PROGRESS | Six original scripts documented; footage recorded, human-reviewed, exported and queued with one CTA each. |
 
 ## P2 — Scale only after evidence

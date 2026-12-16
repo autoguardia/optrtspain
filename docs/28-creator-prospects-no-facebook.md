@@ -1,55 +1,68 @@
-# Creator prospects — Spanish tarot creators without Facebook in public link hubs
+# Creator prospects — Spanish tarot creators and visual-format shortlist
 
-**Screening date:** 16 Dec 2026  
-**Objective:** find a Spanish-speaking woman creator whose public content presence is centered on YouTube, Instagram and/or TikTok, without Facebook appearing among her official links. This is a public-profile screening, not a claim about private or unlinked accounts.
+**Updated:** 16 Dec 2026  
+**Objective:** identify Spanish-speaking women creators with active YouTube/Instagram/TikTok presence and a video style that adds something distinct to La Tienda Lunar.
 
-## Best prospects
+## Founder-reviewed shortlist
 
-### 1. Noelia Echeverria — strongest Spanish educational fit
+### 1. MUYCAPRI — first presenter-format preference
 
-- Official link hub: https://linktr.ee/hechiceratarot
-- Public channels listed there: Instagram, TikTok and YouTube; no Facebook is listed.
-- Instagram: @hechicera.tarot
-- TikTok: @hechicera.tarott
-- Positioning: tarot, astrology, numerology, courses and membership.
-- Her Tarot Inicial course contains 48 videos and covers Marseille, Rider-Waite differences, card observation, practice and readings: https://hechiceratarot.tiendup.com/curso/formacion-inicial-tarot
-- **Fit:** strongest educational/Spanish-language profile for exploring original short-form explainers, beginner concepts and card demonstrations.
-- **Commercial note:** she already sells tarot education and a membership, so there is some overlap with Diario Lunar. Review the actual video style and audience before prioritizing.
+- YouTube: https://www.youtube.com/@muycapri/videos
+- Public website: https://sites.google.com/view/muycapri/inicio
+- Public directory profile: https://argentinatarot.com/directorio-argentino-tarot/muy-capri/
+- Identified publicly as María Noel Brunet; listed in Buenos Aires, Argentina, with Instagram and TikTok as social profiles.
+- The official site describes an offer ecosystem including tarot readings, one-to-one sessions, tarot tutoring, mentoring, e-books and subliminals.
+- **Founder assessment:** the YouTube presentation format is visually attractive and is currently the strongest presenter-led candidate from this shortlist.
+- **Current status:** priority prospect; keep her own style as the visual reference rather than turning it into a Sandra copy.
+- The public sources located for this review list Instagram/TikTok and her website; Facebook was not among the social links found. This is a public-link check, not proof that no Facebook account exists.
 
-### 2. El Tarot de Laura — strongest visible YouTube reach
+### 2. El Tarot de Laura — preferred hands/cards format
 
 - YouTube: https://www.youtube.com/@ElTarotdeLaura
-- Instagram handle stated in the channel description: @onfalaura
-- Channel snapshot: approximately 46.4K subscribers and 46 videos.
-- The official channel description is in Spanish, describes interactive tarot across love, work and personal growth, and links Instagram but does not list Facebook.
-- Recent channel entries surfaced with approximately 4.4K–6.1K views; a July 2026 interactive reading surfaced with 7,193 views and 672 likes.
-- Format: long-form interactive/pick-a-card readings, with viewers choosing among piles/crystals; she also presents a deck designed for her reading style.
-- **Fit:** best current audience/reach candidate in this scan.
-- **Open check:** listen to a full recent video to confirm the spoken language and inspect whether the style can be adapted to short clips. Some search metadata was surfaced in English even though the channel description is Spanish.
+- Instagram listed in the channel description: @onfalaura
+- Channel snapshot surfaced: approximately 46.4K subscribers and 46 videos.
+- The channel describes Spanish-language interactive readings around love, work and personal growth; recent videos surfaced with roughly 4.4K–6.1K views. A July 2026 video surfaced with 7,193 views and 672 likes.
+- **Founder assessment:** liked; the channel appears hands-only, with the focus on cards rather than the presenter’s face.
+- **Content role:** a strong hands/cards format reference and potential creator prospect, distinct from a presenter-led format.
+- Public channel links surfaced Instagram but did not list Facebook.
 
-### 3. SoylaTarotista / María Noel — possible content-production partner
+### 3. SoylaTarotista — likely same creator/operation as MUYCAPRI; do not double-count yet
 
-- Link hub: https://linktr.ee/soylatarotista
-- Public channels listed: Instagram, TikTok, YouTube and Twitch; no Facebook is listed.
-- Based in Buenos Aires; profile describes Spanish, Portuguese and English tarot/astrology work.
-- Public Fiverr profile: https://www.fiverr.com/soylatarotista
-- Fiverr lists a service to create tarot/astrology content for a client's page.
-- **Fit:** investigate as a small creator or production supplier rather than assuming she brings substantial audience reach. Public engagement data found in this scan is limited/old.
+- Linktree: https://linktr.ee/soylatarotista
+- Public website: https://sites.google.com/view/soylatarotista/
+- YouTube / Instagram / TikTok handles listed as @soylatarotista.
+- Buenos Aires-based tarot creator, with public descriptions of tarot, astrology and educational products.
+- **Founder assessment:** liked in the initial review.
+- **Identity finding:** public materials for SoylaTarotista and MUYCAPRI share the same Argentine payment aliases, PayPal identity and WhatsApp contact, alongside closely matching service/product descriptions. MUYCAPRI's directory profile identifies María Noel Brunet. These are strong signs that the profiles belong to the same creator or operation, possibly a second brand/rebrand. Do not count SoylaTarotista and MUYCAPRI as two independent creators until this is confirmed.
+- For shortlist purposes, prioritize the MUYCAPRI YouTube format as the current visible reference.
 
-## Secondary leads — insufficient performance evidence
+## Discarded
 
-- **Luciana Tarot:** https://linktr.ee/luciana.tarot — Instagram, TikTok and YouTube listed; no Facebook listed. The public profile is relatively new and the available scan did not establish meaningful audience or video-performance data.
-- **Lucia Quintana:** https://linktr.ee/luciaquintanab — Instagram, TikTok, YouTube and WhatsApp listed; no Facebook listed. Audience size and recent content performance still need checking.
-- **Bruja Tarot:** https://linktr.ee/brujatarot — Instagram, YouTube and TikTok listed; no Facebook listed. Very limited public performance evidence.
+### Noelia Echeverria / Hechicera Tarot
 
-## Not a match for the no-Facebook filter
+- Linktree: https://linktr.ee/hechiceratarot
+- **Founder decision:** discard. Her YouTube channel did not meet the required quality bar.
 
-- **Tarot de Mabel (@tarotmabel5):** a recent video description explicitly links a Facebook profile, so she does not meet this filter.
-- **Susurros del Alma Tarot:** the channel's Telegram feed links a Facebook page, so it does not meet this filter.
+## Other prior screening outcomes
 
-## Recommended next screening pass
+- **Irish Gypsy:** not retained because the spoken content is in English.
+- **Tarot de Mabel (@tarotmabel5):** not a fit for the current no-Facebook filter; the channel description surfaced a Facebook profile link.
 
-1. Compare three recent videos each from Noelia and Laura.
-2. Confirm spoken Spanish, presenter/voice style, card visibility, pacing, quality and whether their formats fit alongside Sandra and Pachatarotspiritual.
-3. Check current audience geography and short-form activity on Instagram/TikTok before choosing a lead.
-4. Keep the new presenter slot open until one creator is selected; Irish Gypsy was an initial lead but was not retained because her content is in English.
+## Current creative direction
+
+The strongest contrast emerging from this review:
+
+- **Presenter-led:** MUYCAPRI — visually attractive format, preferred new presenter prospect.
+- **Hands/cards:** El Tarot de Laura — liked, no-face card presentation.
+- **Existing hands/cards source:** Pachatarotspiritual — retain as a separate native style; compare it with Laura rather than assuming the formats are interchangeable.
+- **Existing presenter:** Sandra — retain her own presenter identity.
+
+Do not force the channels into one template. Compare their visual rhythm, camera framing, storytelling, card reveals, pacing and openings.
+
+## Next screening pass
+
+1. Review 3–5 recent videos from MUYCAPRI and Laura side by side.
+2. Record opening hook, framing, presenter/card ratio, cuts, captions, pacing, card reveal, audio and viewer prompt.
+3. Compare Laura's hands-only composition with Pachatarotspiritual to see whether they add distinct styles or overlap too much.
+4. Keep MUYCAPRI as the leading new presenter candidate; do not count SoylaTarotista separately unless identity is confirmed.
+5. Revisit recent activity and audience data before a final creator lineup is selected.

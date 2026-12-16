@@ -4,7 +4,7 @@
 
 ## Core operating model
 
-**Sandra, Irish Gypsy and Pachatarotspiritual create content in their own styles. La Tienda Lunar uses that content to attract relevant audiences and sells products through its central storefront.**
+**Sandra, a new Spanish-speaking presenter to be selected, and Pachatarotspiritual create content in their own styles. La Tienda Lunar uses that content to attract relevant audiences and sells products through its central storefront.**
 
 The creators are content sources/collaborators in this model. Do not assume they are shop employees, readers, consultants or fulfilment providers. Any service line is separate and requires an explicit founder decision.
 
@@ -31,7 +31,7 @@ The goal is not to turn every video into a hard advertisement. Content earns att
 ## Content creators
 
 - **Sandra:** presenter-led tarot / zodiac content in her own style.
-- **Irish Gypsy:** presenter-led videos in her own style; not a Sandra clone.
+- **New Spanish-speaking presenter:** selection in progress; preserve her own style rather than making her a Sandra clone.
 - **Pachatarotspiritual:** hands/cards/table content in its own style.
 
 Content collaboration does not automatically make someone a La Tienda Lunar reader, employee or service provider.
@@ -99,6 +99,7 @@ A creator is not automatically a reader or a person responsible for product fulf
 - `docs/24-content-creator-commerce-model.md` — current source of truth for creators and commerce.
 - `docs/25-comparative-tarot-study-notes.md` — original synthesis of the two user-provided study references and deck-system distinctions.
 - `docs/26-creator-partner-screening-tarot-de-mabel.md` — preliminary screening of @tarotmabel5; not a confirmed partnership.
+- `docs/28-creator-prospects-no-facebook.md` — shortlist of Spanish-speaking tarot creators whose public link hubs do not list Facebook.
 - `QUESTS.md` — prioritized launch board.
 - `templates/` — blank tracking schemas only. Customer data stays outside Git.
 

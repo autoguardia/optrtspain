@@ -15,7 +15,7 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q04 | Build central product storefront | Founder + Lovable | TODO | Mobile storefront with product pages, correct prices, real availability, support and valid product destinations. |
 | Q05 | Validate product checkout and fulfillment | Founder + commerce | TODO | Own PDF purchase verified and file delivered; affiliate destination, tracking and terms checked for each promoted item. |
 | Q06 | Activate product and content tracking | Founder / analytics | TODO | Creator/content ID, profile visits, store clicks, product views, own purchases and affiliate commission tracked. |
-| Q07 | Build first content batch across three creators | Editorial owner | IN PROGRESS | Six human-reviewed videos/briefs across Sandra, the leading presenter prospect (MUYCAPRI), and hands/cards formats (El Tarot de Laura and Pachatarotspiritual); captions, product fit and CTA recorded. |
+| Q07 | Build first content batch across three creators | Editorial owner | IN PROGRESS | Six human-reviewed videos/briefs across Sandra, Pachatarotspiritual and one founder-selected new creator (MUYCAPRI or El Tarot de Laura); captions, product fit and CTA recorded. |
 | Q08 | Publish social pilot | Editorial owner | TODO | First three or more approved posts published across relevant channels with URLs, dates and content IDs. |
 | Q09 | Complete link-in-bio path | Founder + Lovable | TODO | One canonical mobile destination links only to available products, with product-specific pages. |
 | Q10 | Launch product demonstration content | Content + commerce | TODO | Real Diario Lunar pages and/or validated products demonstrated accurately; destination checkout is working. |

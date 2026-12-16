@@ -124,6 +124,31 @@ Support line:
 
 Do not claim that a person will master Tarot, predict accurately or become a professional reader in 30 days.
 
+## 4A. The emotional and interactive experience
+
+The founder's product direction is to make the reader feel inside the world of Tarot: the cards offer symbolic messages, the reader notices possible connections to everyday life, and the learning happens through participation rather than passive reading.
+
+The emotional layer and the teaching layer must reinforce each other:
+- **Immersion:** the card's visual world, symbols, tension and archetypal theme invite the reader into the experience.
+- **Recognition:** a nuanced message and open questions offer a possible mirror, never a fabricated statement about the reader.
+- **Agency:** the reader may resonate, disagree or remain undecided; no one is told that a card dictates an action or outcome.
+- **Learning:** the page explains what is visible in the image, what belongs to tradition, what is personal association and how context changes the interpretation.
+- **Participation:** the reader makes choices, records observations, compares interpretations and returns to the material over 30 days.
+
+The differentiated product is therefore a **guided Tarot journey with symbolic messages and interactive learning**, not simply a glossary, divination promise or blank journal.
+
+### Interaction design
+
+- Every daily encounter should include a card-led message, mirror question(s), visual observation, a small Tarot lesson, an interaction and a simple integration prompt.
+- Make the digital PDF navigable, with bookmarks/internal links, progress signals and fillable fields or selectable controls only after compatibility testing.
+- Every task has a no-deck route built around included visual examples and worked cases. Drawing from a personal RWS deck remains an optional extension.
+- Keep the print-friendly version usable with the same prompts and writing spaces.
+- Do not describe a static PDF as a dynamic/personalized interactive reading app. Explain exactly which actions the file supports.
+
+### Guardrail against generic "messages"
+
+Messages must be specific to the card and its image, nuanced rather than flattering by default, and written to open a useful reflection. They must not be so vague that any statement feels applicable, nor so certain that the reader feels judged or predicted. The user should be able to reject a message without being told to reinterpret their own life to make it fit.
+
 ## 5. What makes the buyer satisfied?
 
 The product must deliver a visible early win, not make the buyer read 80 pages before doing anything.

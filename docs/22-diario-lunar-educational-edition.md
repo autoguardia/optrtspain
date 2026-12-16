@@ -43,6 +43,77 @@ For Edition 1, preserve RWS content and terminology. Keep Marseille/Conver and T
 
 Do not say that the buyer can perform independent real-card readings without a deck. The claim is that they can **start learning and practising the method** from the included materials. A physical deck makes independent draws possible, but is optional for starting the course.
 
+## The signature experience: enter Tarot through the cards
+
+**Founder-approved product direction (16 Dec 2026):** Diario Lunar should make the reader feel immersed in Tarot, receive meaningful symbolic messages through the cards, recognize possible connections to their own life, and learn how to interpret the cards while actively participating. This is more than a reference guide or a blank reading log.
+
+### Experience promise
+
+The reader is invited into a guided journey through Tarot. Each encounter combines:
+- an evocative card image and a sense of entering the card's symbolic world;
+- an original, nuanced message that offers a lens for reflection;
+- a mirror question that helps the reader connect—or consciously not connect—the symbol with their own experience;
+- accessible learning about the RWS image, symbols, traditional associations and context;
+- a practical interaction: choose, compare, mark, write, follow a prompt or complete a mini exercise;
+- a small integration step that returns the insight to everyday life.
+
+The message is an invitation to reflection, not a claim that the book or card knows the reader's circumstances, diagnoses a problem, predicts an outcome or tells them what decision to make. The reader is explicitly free to say "this resonates", "this does not fit" or "I am not sure yet". Do not pressure a person to find a meaning.
+
+### A repeatable encounter structure
+
+Use a recognizable experience pattern throughout the 30-day journey. It can vary visually, but the learner should understand the rhythm:
+
+1. **La carta te recibe** — card name, original visual, atmosphere and a brief evocative opening.
+2. **El mensaje de la carta** — a memorable, carefully bounded symbolic message. Prefer a specific tension, choice or human theme over generic affirmations.
+3. **El espejo** — two or three open questions connecting the card's theme to everyday situations. Include permission not to identify with the message.
+4. **Entra en la imagen** — notice visible details, figures, objects, directions, colours and relationships in this specific RWS card.
+5. **Aprende a leerla** — explain image observation versus traditional association versus personal association; show how question, position and neighbouring cards can change interpretation.
+6. **Interactúa** — a concrete selection or exercise, such as choosing which detail draws attention first, marking whether the message resonates, comparing two possible interpretations, completing a short prompt or recording a personal association.
+7. **Llévalo a tu día** — one realistic action, experiment or question to carry into the day; avoid grand promises or compulsory action.
+8. **Guarda tu descubrimiento** — a concise learning/reflection log so the reader can see how their interpretation develops.
+
+Not every encounter needs eight full panels; avoid repetitive page bloat. Keep the sequence compact and purposeful.
+
+### Make the experience interactive even as a PDF
+
+Digital edition:
+- internal navigation links between the daily path, card profiles, glossary and practice examples;
+- tappable checkboxes or selectable choices where PDF support permits;
+- fillable reflection fields in a form-enabled version, with an obvious printable/write-by-hand alternative;
+- visual progress markers for the 30-day journey;
+- short branching instructions ("si elegiste A, prueba esta pregunta; si elegiste B, mira este símbolo") where they create real learning value.
+
+Print edition:
+- the same flow works with blank writing space, circles/checkboxes and short prompts;
+- no interaction can depend on a broken link, app, account, physical deck or external purchase.
+
+Do not claim to provide personalized dynamic readings or an interactive software experience if the deliverable is a static PDF. The actual interactivity must be tested on common PDF viewers before describing it as fillable/tappable.
+
+### Preserve both entry paths
+
+- **Sin baraja:** the included card examples and worked cases are the source of the day's practice. The buyer can study, respond and learn immediately.
+- **Con tu baraja RWS:** the reader may draw a card and compare their own observation with the guided card/message. They can use their own draw as an alternative or extension, not a required step.
+
+### Editorial quality checks for every card/message
+
+- Is the message rooted in the specific RWS card's imagery and established symbolic themes?
+- Does it describe a human possibility or tension rather than claim a fact about the reader?
+- Can a reader disagree without feeling that they failed to understand the Tarot?
+- Does the card lesson teach something observable about the image or method?
+- Does the prompt produce a meaningful response rather than a generic "how do you feel?" question?
+- Is there a genuine no-deck route?
+- Is the practice accessible and useful on screen and in print?
+
+### Sample tone (original draft, for direction only)
+
+**La Fuerza — mensaje:** "La fuerza no siempre aparece como un gesto imponente. A veces se nota en la manera de acercarte a lo que te inquieta sin dejar que el impulso decida por ti."
+
+**El espejo:** "¿En qué situación estás intentando resolver algo a base de presión? ¿Qué cambiaría si primero observaras tu reacción?"
+
+**Aprende a leerla:** observe the relationship between the figure and the lion; distinguish visible image from interpretations about courage, instinct, patience or self-command; ask how the card's position and the reader's question shape which theme matters.
+
+This sample is an editorial direction, not final card copy.
+
 ## Learning outcomes
 
 By the end, a beginner should be able to:

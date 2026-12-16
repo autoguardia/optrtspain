@@ -120,6 +120,7 @@ See [QUESTS.md](QUESTS.md). A quest is complete only when acceptance criteria ar
 - `docs/20-first-content-batch.md` — six original video scripts based on the Virgo reference and the Sexy Canvas lens.
 - `docs/21-digital-product-offer.md` — first digital product specification, Spanish sales copy and readiness checklist.
 - `docs/22-diario-lunar-educational-edition.md` — expanded 80-page educational edition, page architecture and review gates.
+- `docs/23-editorial-design-system-and-launch-plan.md` — premium PDF art direction, tool responsibilities and launch checklist.
 - `QUESTS.md` — prioritized RPG launch board.
 - `templates/` — safe blank CSV templates. Never put customer data in Git.
 

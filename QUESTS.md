@@ -38,6 +38,9 @@ Statuses: TODO · IN PROGRESS · BLOCKED · DONE. A quest is DONE only with evid
 | Q22 | Benchmark video automation | Editorial + engineering | TODO | Only after six manual approved videos: compare at least three equivalent source examples; prove improvement in approved exports/hour without worse caption accuracy or quality. |
 | Q25 | Finalize and validate Diario Lunar | Founder + editorial | IN PROGRESS | 80-page educational PDF and Spanish product copy drafted; Sandra/experienced reader review, Spanish proofread, visual approval, price, country checkout and download test completed before sale. |
 | Q26 | Produce first six-video batch | Editorial owner | IN PROGRESS | Six original scripts documented; footage recorded, human-reviewed, exported and queued with one CTA each. |
+| Q27 | Redesign Diario Lunar editorial system | Founder + design | TODO | Approve three representative sample pages and 6–8 reusable templates; final 80-page PDF has strong typography, original/cleared visuals, readable exercises, embedded fonts and full-page QA. |
+| Q28 | Prepare profile conversion hub | Founder + Lovable | TODO | One canonical website destination links only to live products/services; mobile QA; product pages, support and legal links are real. |
+| Q29 | Complete launch rehearsal | Founder + team | TODO | Test digital purchase/download and paid reading/order assignment end-to-end; social links, pinned posts, UTMs, support and delivery all work before public launch. |
 
 ## P2 — Scale only after evidence
 

@@ -4,7 +4,7 @@
 
 ## Core operating model
 
-**Sandra, a new Spanish-speaking presenter to be selected, and Pachatarotspiritual create content in their own styles. La Tienda Lunar uses that content to attract relevant audiences and sells products through its central storefront.**
+**Sandra, selected creators from the current shortlist (MUYCAPRI and El Tarot de Laura are the leading prospects), and Pachatarotspiritual create content in their own styles. La Tienda Lunar uses that content to attract relevant audiences and sells products through its central storefront.**
 
 The creators are content sources/collaborators in this model. Do not assume they are shop employees, readers, consultants or fulfilment providers. Any service line is separate and requires an explicit founder decision.
 
@@ -31,7 +31,9 @@ The goal is not to turn every video into a hard advertisement. Content earns att
 ## Content creators
 
 - **Sandra:** presenter-led tarot / zodiac content in her own style.
-- **New Spanish-speaking presenter:** selection in progress; preserve her own style rather than making her a Sandra clone.
+- **MUYCAPRI:** leading new presenter-format prospect; the founder likes the visual presentation.
+- **El Tarot de Laura:** preferred hands/cards prospect; the founder likes the no-face format.
+- **Pachatarotspiritual:** existing hands/cards content source; compare its visual identity against Laura's to preserve variety.
 - **Pachatarotspiritual:** hands/cards/table content in its own style.
 
 Content collaboration does not automatically make someone a La Tienda Lunar reader, employee or service provider.
@@ -99,7 +101,7 @@ A creator is not automatically a reader or a person responsible for product fulf
 - `docs/24-content-creator-commerce-model.md` — current source of truth for creators and commerce.
 - `docs/25-comparative-tarot-study-notes.md` — original synthesis of the two user-provided study references and deck-system distinctions.
 - `docs/26-creator-partner-screening-tarot-de-mabel.md` — preliminary screening of @tarotmabel5; not a confirmed partnership.
-- `docs/28-creator-prospects-no-facebook.md` — shortlist of Spanish-speaking tarot creators whose public link hubs do not list Facebook.
+- `docs/28-creator-prospects-no-facebook.md` — founder-reviewed shortlist; MUYCAPRI and El Tarot de Laura are leading prospects, and SoylaTarotista may be the same operation as MUYCAPRI.
 - `QUESTS.md` — prioritized launch board.
 - `templates/` — blank tracking schemas only. Customer data stays outside Git.
 
@@ -107,7 +109,7 @@ A creator is not automatically a reader or a person responsible for product fulf
 
 - Lovable project La Tienda Lunar exists, frontend-only and unpublished.
 - The 80-page Diario Lunar exists as an educational prototype; redesign and expert/editorial review are still required.
-- Six video scripts exist but need adapting to the three creator styles, recording/source delivery, QA and publication.
+- Six video briefs/scripts exist and need aligning to the selected mix of presenter-led and hands/cards styles, then recording/source delivery, QA and publication.
 - Affiliate products are research candidates, not yet a live catalog.
 - Checkout and product delivery have not been proven end-to-end.
 

@@ -1,12 +1,12 @@
 # La Tienda Lunar — operating system
 
-> Spanish-language digital editorial house for tarot, astrology, symbolic practices, self-reflection and selected products.
+> Spanish-language spirituality brand and digital destination for tarot, astrology, self-reflection, personalized services and selected products.
 
 ## Brand decision
 
 The founder selected **La Tienda Lunar** on 16 December 2026. This is the chosen working brand. Public renaming and domain purchase remain gated by domain, social-handle and trademark clearance.
 
-**Descriptor:** Editorial de tarot, astrología y autoconocimiento.  
+**Descriptor (working):** Tarot, astrología, lecturas personales y productos para el autoconocimiento.  
 **Tagline direction:** Un universo de símbolos por descubrir.
 
 ## Mission

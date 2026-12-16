@@ -13,11 +13,13 @@ Do not classify them as a multi-reader team, sales agents, employees or fulfilme
 | Sandra | Presenter-led | Existing presenter identity; preserve her own voice and editing rhythm | Sign-specific themes, card explanations, narrative readings, audience questions |
 | MUYCAPRI | Presenter-led | Leading prospect; founder likes the visual presentation format | Presenter-led tarot, explainers, interactive readings and product demonstrations |
 | El Tarot de Laura | Hands/cards | Preferred no-face format; founder likes the focus on cards and hands | Pick-a-card, card reveals, readings, spreads and deck demonstrations |
-| Pachatarotspiritual | Hands/cards/table | Existing no-face content source; compare with Laura to keep the styles distinct | Spreads, close-ups, card meanings, deck/product demonstrations, ambient process |
+| Pachatarotspiritual | Dark / macabre hands-cards | Existing source with a darker, dramatic, suspense-oriented identity; founder distinguishes it from ordinary hands-only tarot. Public channel description says no Facebook or Instagram; TikTok is listed as the other social channel. | Ominous collective readings, dramatic hooks, card reveals, suspense, themes of karma/conflict/change; preserve the darker atmosphere rather than flattening it into a generic template |
 
 Keep each style recognizable. Reverse-engineer and document the format rather than copying exact scripts or making creators look identical.
 
 SoylaTarotista is retained as a possible alternate profile for MUYCAPRI, but public account/payment details strongly suggest the same creator or operation; do not count it as an independent source until confirmed.
+
+Pachatarotspiritual is not just another no-face channel. Its more macabre / ominous tone is a distinct creative lane.
 
 ## Style reverse-engineering brief
 

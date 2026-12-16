@@ -100,3 +100,44 @@ Te damos la bienvenida a La Tienda Lunar. Un espacio para explorar el tarot, la 
 - [ ] Set the actual support contact and operating hours.
 - [ ] Publish the pinned introduction after the offer and support links are ready.
 - [ ] Do not announce products as available until their checkout and fulfilment paths work.
+
+
+## Updated Facebook page transition copy (16 Dec 2026)
+
+The founder is now rebranding the existing Carmen Sandra / Tarot de Sandra Page. Use the approved brand assets from the conversation. Keep Sandra named as the current confirmed reader. Do not list Irish Gypsy or Pachatarotspiritual as staff/readers; they are only candidate content formats until rights/relationships are confirmed.
+
+### Page name
+La Tienda Lunar
+
+### Short description (recommended for immediate use)
+Tarot, astrología y autoconocimiento 🌙  
+Lecturas por signo y lecturas personales con Sandra.  
+Guías y productos seleccionados muy pronto.  
+Atención online en español.
+
+### Long About
+La Tienda Lunar es un espacio para explorar el tarot, la astrología y el autoconocimiento. Compartimos lecturas por signo, interpretaciones de cartas, lecturas de mesa y contenido para aprender. También ofrecemos lecturas personales realizadas por Sandra. Cada servicio indica qué incluye, quién lo realiza, cómo se entrega y cuál es su precio antes de reservar. Pronto ampliaremos la selección con guías, barajas, libros y recursos digitales.
+
+### Suggested Facebook page category
+Choose the closest current category accurately available in Meta's picker. While personalized readings are the main live service, use an appropriate tarot reader/astrologer category if available. Add a shop/retail category only when real products are available to buy; don't select unrelated categories.
+
+### Contact / details
+- Public service location: "Servicio online" / "Atención online en español", if Meta offers a service-area option.
+- Keep the Romanian +40 number only if it is actively monitored as central support. Do not imply it is a local number for every market.
+- Remove/replace the current website value "www.me" only when the official website URL is live.
+- The CTA should point to the real working website or support channel only after verification.
+
+### Three pinned posts
+1. Conoce La Tienda Lunar.
+2. Cómo funcionan las lecturas personales con Sandra.
+3. Cómo interpretar una carta / lectura de mesa — educational, not sales-heavy.
+
+### Profile update order
+1. Apply brand avatar.
+2. Rename Page to La Tienda Lunar.
+3. Update short and long descriptions.
+4. Update category accurately.
+5. Remove the invalid/obsolete website field until official URL is live.
+6. Keep the real monitored support channel.
+7. Add cover and check its mobile crop.
+8. Publish the introduction post after the site and offer details are coherent.

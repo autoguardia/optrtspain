@@ -106,7 +106,7 @@ See [QUESTS.md](QUESTS.md). A quest is complete only when acceptance criteria ar
 - `docs/06-metrics-and-experiments.md` — KPI definitions and experiments.
 - `docs/07-video-engineering.md` — editor and automation evaluation.
 - `docs/08-lovable-mvp-spec.md` — website build specification.
-- `docs/09-windows-video-setup.md` — Windows local video workflow.\n- `docs/10-social-profile-and-launch-copy.md` — bios, pinned post and launch captions.\n- `docs/11-lovable-initial-build-prompt.md` — copy-ready prompt for the first Lovable project.\n- `docs/12-market-research-and-growth-plan.md` — LATAM/Europe market study, competitor benchmarks, platform policy and growth plan.\n- `docs/13-social-profiles-and-launch-kit.md` — approved bio drafts, pinned introduction and social rollout checklist.
+- `docs/09-windows-video-setup.md` — Windows local video workflow.\n- `docs/10-social-profile-and-launch-copy.md` — bios, pinned post and launch captions.\n- `docs/11-lovable-initial-build-prompt.md` — copy-ready prompt for the first Lovable project.\n- `docs/12-market-research-and-growth-plan.md` — LATAM/Europe market study, competitor benchmarks, platform policy and growth plan.\n- `docs/13-social-profiles-and-launch-kit.md` — approved bio drafts, pinned introduction and social rollout checklist.\n- `docs/14-content-diversification-and-multi-reader-model.md` — five content formats, 43k Reel hypotheses, multi-reader/SKU model and Facebook rebrand details.\n- `docs/15-brazil-proof-point-and-multi-reader-business-model.md` — Brazilian market proof point, multi-reader benchmark and LATAM price references.
 - `QUESTS.md` — prioritized RPG launch board.
 - `templates/` — safe blank CSV templates. Never put customer data in Git.
 

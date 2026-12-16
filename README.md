@@ -75,7 +75,7 @@ A lead is not a sale. A checkout link sent is not a payment. A payment is not a 
 ## Roles
 
 - Founder/operator: offer, economics, channel strategy, access and final decisions.
-- Editorial/content operator: content queue, edits, Spanish copy, metadata, schedule and performance.
+- Content operator: content queue, edits, Spanish copy, metadata, schedule and performance.
 - Sales operator: WhatsApp inbox, qualification, offer explanation, CRM updates and escalation.
 - Reader/Sandra: performs and signs off the contracted reading.
 - Engineering/automation: integrations, CRM, payment webhooks, media pipeline, monitoring and backups.
@@ -101,7 +101,7 @@ See [QUESTS.md](QUESTS.md). A quest is complete only when acceptance criteria ar
 - `docs/01-brand-and-positioning.md` — brand and identity.
 - `docs/02-offers-and-unit-economics.md` — product ladder and pricing.
 - `docs/03-whatsapp-sales-playbook.md` — sales scripts and handoff.
-- `docs/04-content-engine-sexy-canvas.md` — editorial system and hooks.
+- `docs/04-content-engine-sexy-canvas.md` — content system and hooks.
 - `docs/05-operations-and-automation.md` — CRM, workflows and tooling.
 - `docs/06-metrics-and-experiments.md` — KPI definitions and experiments.
 - `docs/07-video-engineering.md` — editor and automation evaluation.

@@ -39,7 +39,7 @@ Build a repeatable operation in which distinct Spanish-language tarot content st
 
 1. Founder selects MUYCAPRI or El Tarot de Laura as the new creator slot.
 2. Build a six-post batch using the briefs in docs/20-first-content-batch.md.
-3. Keep Sandra's presenter format and Pacha's darker, macabre style distinct.
+3. Keep Sandra's presenter format and Pacha's darker, macabre style distinct. Pacha's source is already vertical; preserve her native presentation and do not apply a generic overlay.
 4. Receive representative videos and confirm subtitles, sound, framing, pacing and mobile readability.
 5. Queue posts with a single objective, a clear CTA and a relevant product connection only when the product is ready.
 

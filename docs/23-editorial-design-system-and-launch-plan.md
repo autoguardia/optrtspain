@@ -26,7 +26,7 @@ Desired positioning: premium-feeling but accessible educational field guide / mo
 - Warm parchment, deep burgundy/plum, antique brass and charcoal; use gold selectively.
 - Strong type scale, generous margins, readable line length and editorial grid.
 - Distinct chapter openers and section numbers.
-- Original or properly licensed tarot-inspired illustrations, celestial diagrams and suit symbols; do not use unlicensed deck scans or artwork.
+- Use a consistent Marseille visual reference for the educational illustrations. Include close-up visual observation diagrams for direction, gesture, gaze, composition, suit-symbol patterns and card-to-card relationships.
 - Consistent footer with page number and brand.
 - Different templates for cover, chapter opener, educational spread, Major Arcana profile, Minor Arcana reference, daily exercise and weekly review.
 
@@ -70,7 +70,7 @@ Personal readings are not a default link-in-bio item unless the founder separate
 - [ ] Mobile and desktop checks completed.
 
 ### Product / payment
-- [ ] Diario Lunar reviewed by an experienced tarot reviewer.
+- [ ] Marseille-specific terminology and meanings reviewed by an experienced reader.
 - [ ] Spanish proofread completed.
 - [ ] Final PDF visual preflight and cover approved.
 - [ ] Price and net contribution reviewed.
@@ -97,7 +97,7 @@ Personal readings are not a default link-in-bio item unless the founder separate
 ## Immediate founder decisions
 
 1. Confirm creator delivery cadence and usage rights for each of the three content styles.
-2. Ask an experienced tarot reviewer to validate Diario Lunar; do not presume a creator is available for that role.
+2. Use the Marseille/Conver recommendation as the editorial baseline; confirm exact deck/edition and have an experienced Marseille reader validate terminology and interpretations.
 3. Confirm neutral international Spanish for the first edition.
 4. Approve the three sample editorial page designs before typesetting all 80 pages.
 5. Approve Diario Lunar and a small affiliate shortlist as the first product selection.
